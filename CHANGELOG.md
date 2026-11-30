@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.0 — 2026-11-29
+
+- Research to Skill adds a conditional evaluation procedure for score-driven skill optimization, retirement, or selective loading. It separates selection data from held-out assessment, recommends suitable null comparisons where feasible, and checks task, tool, runtime, and grader changes. Routine focused edits remain exempt. [AGL-SKILL](https://arxiv.org/html/2611.31794v1) · [SkillsBench audit and reanalysis](https://arxiv.org/html/2611.33943v1)
+- Learning Loop checks current tool or API contracts before reusing procedures that may have drifted, reads back consequential writes when supported, and distinguishes idle session events from failed turns or tools. These rules do not authorize writes or install capture integrations. [Agents API events and items](https://developers.openai.com/api/docs/guides/agents-api/sessions/events)
+- Context Loading adds bounded evidence that separates persistent strategy from conditional tactics in a jointly trained system. No operational rule changed. [STRIDE](https://arxiv.org/abs/2611.28907v1)
+- The conditional evaluation safeguards add a compatible capability, so this batch advances from 1.9.0 to 1.10.0. Existing identifiers, inputs, prerequisites, deliverables, defaults, and authorized side effects remain unchanged. Updated cases received source-author walkthroughs and structural checks; independent behavioral execution and downstream effectiveness remain untested.
+
 ## 1.9.0 — 2026-11-22
 
 - Learning Loop checks disputed lessons against authorized evidence and distinguishes replaying a repair from verifying it on a different task.

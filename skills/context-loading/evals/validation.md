@@ -87,3 +87,10 @@ E24–E25 add bounded supporting evidence; operational instructions and the evid
 ## October 19 evidence refresh
 
 E26 adds bounded direct loading evidence; operational instructions and the evidence-to-behavior conclusions remain unchanged. Author review checked that retrieval quality, latency and total-cost accounting already cover these findings; this is not an execution trial. Complete inventory/hash, frontmatter, local-resource, privacy-path, archive CRC and temporary-extraction checks passed for this revision. No comparative performance experiment was run and no effectiveness improvement is claimed.
+
+
+## November 29 evidence refresh
+
+E27 adds provisional evidence for existing shared-guidance and conditional-loading decisions. Author review checked that the evidence does not turn a jointly trained architecture into a universal instruction-layout rule. Operational instructions, synthesis conclusions, fixtures and dependencies remain unchanged. Historical execution trials were not rerun; no new behavior or performance improvement is claimed.
+
+Restricted frontmatter, source identity, relative links and containment, UTF-8 readability, symlink absence and private-path/credential patterns were checked. The rebuilt ZIP passed exact inventory, CRC, temporary extraction and complete SHA-256 equality. Canonical installation staging changes only the frontmatter name and first heading; all remaining bytes match the source. The official validator was not rerun; its previously recorded dependency limitation remains. These are author and structural checks, not a new runtime trial.

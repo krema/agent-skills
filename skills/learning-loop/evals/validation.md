@@ -9,3 +9,8 @@ Structural checks for the published package are recorded in the collection's dis
 2026-11-15: Author walkthrough with both rubrics visible. The export record resolves the condition when available. Removing it leaves the competing scopes unresolved. Replaying the stored label confirms the original case only. No independent execution trial or effectiveness comparison.
 
 2026-11-22: Author walkthrough with expected outcomes visible for the new support-count, cross-stakes scope, and Agents API coverage cases. Confirmed the existing guidance rejects correctness-by-frequency, preserves authorization scope, and distinguishes lifecycle events from observed conversation content. No independent execution trial, adapter test, or effectiveness comparison; behavior remains untested.
+# 2026-11-29 evidence refresh
+
+- Structure: reviewed changed guidance, evidence, integration notes, and synthetic evaluation cases for consistent scope and claims.
+- Author walkthrough: checked that stale interface experience triggers a current-contract check and that an idle event cannot override explicit turn/tool failure. No behavioral execution or host integration test was run.
+- Effectiveness: not measured. The cited study used small synthetic services; the updated skill has no benchmark result.

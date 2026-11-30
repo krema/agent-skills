@@ -33,6 +33,8 @@ When lessons conflict or lack a condition needed now, consult the smallest autho
 
 When turning a recovery into reusable guidance, state the observable failure that makes it applicable and when to stop using it. Keep specialized recovery details in the relevant procedure or conditionally loaded reference; do not make the whole failure history an always-on instruction. Check both a matching failure and a successful case where the trigger is absent. This does not restrict durable user preferences or rules that genuinely apply throughout the task.
 
+If a stored procedure depends on a tool, API, schema, setting, or environment that may have changed since the procedure was learned, inspect the current contract before reuse. Prior success or a version notice alone does not prove compatibility. After a consequential write, read back the resulting state when the interface supports it; otherwise report uncertainty instead of claiming success.
+
 ## Propose, apply, and verify
 
 Create a proposal with evidence IDs, counterevidence, exact target and baseline, before/after text or patch, intended scope, expected observable outcome, validation task, and recovery method. A plausible suggestion is not a validated lesson. Avoid accumulating duplicate or contradictory rules.

@@ -181,6 +181,12 @@ Source: [Workday report](https://arxiv.org/html/2609.35692v1), v1 September 28, 
 
 Bounded primary preprint: 24 activation-code tasks, three seeds, three Qwen models, 32k windows and libraries of 5–100 skills. Totals include extra loading calls. Progressive loading usually improves retrieval and reduces tokens, but latency increases and Qwen3-8B at 20 skills retrieves worse (0.38 versus 0.68). Full-loading failures at 100 skills are context overflows. This tests selecting one skill and reading its code, not executing its workflow or navigating multiple resources. No current-host effectiveness inference follows. Implication: reinforces separate quality, latency and total-cost measurements and retaining upfront loading when appropriate; no universal catalog-size threshold.
 
+## E27 — Persistent strategy and conditional tactics have different roles
+
+Source: Hong et al., [STRIDE](https://arxiv.org/pdf/2611.28907v1), v1 November 21, 2026; accessed November 29. Inspected framework, ablations and training-dynamics interpretation.
+
+Provisional primary preprint: a trained Qwen3 policy combines persistent strategy, a tactic menu, explicit retrieval, event-level feedback and skill-bank evolution on ALFWorld and WebShop. Removing strategy from the trained 4B policy hurts success more than removing tactics. Training-time ablations also show that access to tactics alone does not reproduce the complete system's result. These interventions measure dependence within a jointly trained system, not the isolated effect of moving arbitrary instructions into files. Analyst labels are not independent human judgments; action rounds and training steps are not total tokens or wall-clock cost. Implication: supports the existing separation of shared guidance and conditional prerequisites, without prescribing this hierarchy, training recipe or a retrieval threshold. E10 and E26 remain counterweights against universal performance claims. No new operational rule.
+
 ## Evidence to behavior
 
 The following rules are synthesis unless marked interface requirement. Tests refer to cases in the evaluation file; passing a case is not general validation.
