@@ -1,0 +1,5 @@
+case_id,stratum,arm,accepted,human_minutes,elapsed_minutes,machine_cost_usd,escaped_defects
+synthetic-1,bugfix,baseline,1,10,20,1,0
+synthetic-1,bugfix,candidate,1,8,15,2,0
+synthetic-2,bugfix,baseline,1,20,40,2,0
+synthetic-2,bugfix,candidate,0,12,25,2,1

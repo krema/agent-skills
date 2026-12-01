@@ -23,6 +23,8 @@ Identify the relevant task, failure class, permitted effects, and observable suc
 
 **R05 — When a check authorizes a later action, bind its evidence to the subject and issuer.** Verify the current candidate or resource state, relevant inputs, check specification, and evidence issuer. After relevant changes, recheck or justify which evidence remains valid. Hashes detect changes; they do not authenticate an issuer or prove test quality by themselves. Choose integrity protection appropriate to the actual trust boundary.
 
+For specification-based acceptance, identify every applicable requirement and its source, revision, applicability, predicate, and coverage. Keep subjective or unverified requirements visible; an incomplete inventory, missing validator, or provider error cannot establish satisfaction. Bind qualified checks and current evidence to the exact candidate and specification, and protect the final decision from concurrent changes. Read [specification-acceptance.md](references/specification-acceptance.md) when designing or auditing this boundary.
+
 **R06 — When external verifiers are available, use their results for bounded repair.** Compilers, tests, solvers, and state comparisons check different properties. Do not accept generated tests or formally translated tasks as complete oracles without checking them. Define a stopping condition appropriate to the task; unresolved or unverified candidates remain identifiable. For oracles, search, and context, read [quality-and-optimization.md](references/quality-and-optimization.md).
 
 ## Preserve continuity and improve the harness

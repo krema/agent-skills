@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IGNORED = {"__pycache__", ".DS_Store"}
-SUFFIXES = {".md", ".py", ".json", ".txt", ".yaml", ".yml", ".toml"}
+SUFFIXES = {".md", ".py", ".json", ".txt", ".yaml", ".yml", ".toml", ".csv"}
 
 
 def digest(data):
