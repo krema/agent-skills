@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.0 — 2026-12-01
+
+- Add AI-DLC Engineering for designing and evaluating AI-assisted software development lifecycles, with proportionate verification and measurable pilots.
+- Extend Agentic Harness Engineering with specification-derived acceptance, qualified validators, evidence freshness, and release-boundary guidance.
+- These compatible capabilities warrant a minor release. Existing skill identifiers and authorized effects remain unchanged. Structural checks do not establish behavioral effectiveness.
+
 ## 1.10.0 — 2026-11-29
 
 - Research to Skill adds a conditional evaluation procedure for score-driven skill optimization, retirement, or selective loading. It separates selection data from held-out assessment, recommends suitable null comparisons where feasible, and checks task, tool, runtime, and grader changes. Routine focused edits remain exempt. [AGL-SKILL](https://arxiv.org/html/2611.31794v1) · [SkillsBench audit and reanalysis](https://arxiv.org/html/2611.33943v1)

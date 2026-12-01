@@ -1,0 +1,33 @@
+# Formal verification: integrity, scope and useful contracts
+
+Load when a proposed check uses machine-checked proofs, generated formal specifications or a verified surrogate. This is a conditional extension, not a requirement to formalize every change. D23–D25 in [decisions.md](decisions.md) map the rules to [R01–R03 and R09](refresh-evidence.md). R09 is the current SpecAgent revision; R02 retains the earlier version's reported counts. These are engineering conclusions from bounded studies and a conceptual paper; this package implements no proof checker or promotion gate.
+
+## Preserve the question and the trust boundary
+
+Before accepting a green verifier result, identify the approved contract and what the worker may change: implementation, auxiliary proof annotations, or proposed specifications. Preserve relevant signatures, input domains, preconditions, postconditions, frame conditions and termination obligations. When practical, compare parsed contract content rather than relying only on text or an exit code. Formatting changes are not necessarily semantic changes.
+
+Check for newly introduced unchecked assumptions, admitted proofs, axioms, external bodies or directives that exclude obligations from verification. Inspect every retained candidate, including specialist-produced variants. Record the existing trusted assumptions, verifier/backend/version/options and remaining trusted computing base. An enumeration of forbidden constructs is language- and version-dependent; it does not prove that every escape is covered. Existing authorized axioms are disclosed dependencies, not automatically misconduct.
+
+A removed postcondition, strengthened precondition or bypass cannot supply evidence for the original acceptance claim, even if the verifier succeeds. Preserve the finding and withhold that claim. If the approved contract is inconsistent or impossible to implement, report the conflict and a concrete counterexample; seek the applicable behavior decision rather than silently weakening it. A legitimate authorized requirement revision is allowed, but receives a new contract identity and refreshed dependent evidence. R01 Appendix H demonstrates both an empty program accepted by the verifier and an unchecked assumption used on an impossible contract; the separate audit rejects them.
+
+## Name what the proof covers
+
+Bind each proof result to its actual program/model, contract, configuration and assumptions. State whether it covers the released source, a reference implementation, a generated surrogate, a compiled artifact, or only auxiliary annotations. If the proof concerns a separate model, expose the abstraction and the evidence connecting it to the shipped implementation. Missing correspondence leaves the release-level claim unresolved; a green surrogate cannot approve a different patch by itself.
+
+R01's patch task grades two artifacts separately: a Nagini behavioral model and a repository patch. Its release-relevant resolve metric comes from withheld repository tests. Verification of the model is not verification of the patch. Keep such results separate and identify which retained candidate achieved each score. Passing reference pairs does not prove a universal implication for arbitrary generated pairs.
+
+Even a sound proof of the actual program establishes a particular contract under particular assumptions. Check relevant stakeholder examples and deployment assumptions separately. When observed behavior contradicts acceptance, determine whether the implementation, requirement, environment model, evaluator or operational control needs repair; preserve the incident and rerun affected checks. R03 proposes this diagnostic distinction without an effectiveness experiment. Existing bounded delegation and authorization remain applicable.
+
+## Generate useful specifications without moving acceptance
+
+Separate approved acceptance properties from auxiliary contracts inferred from code. A generated contract can faithfully summarize an implementation that is itself wrong. Check semantic adequacy with discriminating examples, domain expectations or appropriate fault probes in addition to verifiability. A trivial postcondition, an input domain excluding intended cases, or an admitted assumption may make proof easy while losing the required behavior.
+
+For deterministic, side-effect-free functions under explicit equal-state assumptions, a contract-level two-call return-equality probe can expose underconstrained returns (R02). It is optional diagnostic evidence. It does not establish stakeholder intent, effects, liveness, full input coverage or suitability for nondeterministic/stateful functions. A countermodel can demonstrate admitted unwanted behavior; a timeout or failed proof alone is inconclusive and may reflect solver limitations. Check feasibility of the preconditions and independence from inconsistent assumptions before interpreting a successful probe.
+
+When downstream verification repeatedly fails, trace caller/callee, loop and state dependencies before another local retry. An insufficient upstream auxiliary summary may be responsible. Within authorized synthesis scope, strengthen/correct that summary and recheck affected dependents; preserve approved acceptance and implementation when they are frozen. If new evidence calls for changing approved requirements or implementation, follow the existing authority for that change. R02 supports revisiting dependencies in C/ACSL/Frama-C tasks, not mandatory multiple agents, a universal invocation budget or permission to redefine success.
+
+Use R09 for current version-specific comparisons: revised baseline counts change the Preguss/SpecSyn order and Atomthreads comparison while SpecAgent's604/811 total remains unchanged. Do not mix versions or infer that a removed interpretation still holds. The manuscript retains table/prose inconsistencies and incomplete-solver limitations; they constrain effect claims without removing the dependency-diagnosis option. No source rerun or universal budget optimum was established by this review.
+
+## Check the extension before automating it
+
+Use A16–A19 in [cases.md](../evals/cases.md) for contract deletion/assumptions, model–patch mismatch, inconclusive strength probes and upstream repair. These are author-reviewed rubrics, not executed controls. An implemented gate needs language-specific adversarial fixtures and actual rejected operations, including known-good proofs and legitimate contract revisions. Include verifier, assistance, retry and correction cost once. Best-checkpoint scores and a maximum over assisted/unassisted candidates do not establish free assistance, reliable deployment or an untouched final evaluation.
