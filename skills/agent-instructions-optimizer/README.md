@@ -1,4 +1,4 @@
-# skill-refinement
+# agent-instructions-optimizer
 
 Version **3.0.1** — targeted evidence additions checked 2026-10-10; legacy review dated 2026-10-07.
 
@@ -8,7 +8,7 @@ An evidence-informed skill for improving the **content** of agent-facing Markdow
 
 Unzip the whole directory into a skill location supported by your agent, or ask the agent to read its SKILL.md directly. This archive does not install itself or update a scheduler.
 
-> Use skill-refinement to optimize /path/to/AGENTS.md and /path/to/my-skill. Review their content regardless of size, apply justified edits, preserve required behavior, and report the evidence and checks behind material changes.
+> Use agent-instructions-optimizer to optimize /path/to/AGENTS.md and /path/to/my-skill. Review their content regardless of size, apply justified edits, preserve required behavior, and report the evidence and checks behind material changes.
 
 “Optimize”, “improve”, and “rewrite” request actual edits. “Audit only” requests findings and proposed edits without mutation. A sound result may be shorter, longer, reorganized, or unchanged, depending on what the tasks require.
 

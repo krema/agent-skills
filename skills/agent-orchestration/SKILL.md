@@ -1,13 +1,13 @@
 ---
 name: agent-orchestration
-description: Design, review, or simplify agent orchestration by deciding which work belongs in a shared agent loop, a tool, a skill, or a separate subagent. Use for delegation-boundary decisions, costly or lossy handoffs, and migrations that fold specialists into the main loop.
+description: "Designs and reviews boundaries between agent loops, tools, skills, and subagents. Use when choosing delegation, diagnosing lossy handoffs, or simplifying an existing agent workflow. Don't use to mandate multiple agents for routine work."
 ---
 
 # Agent Orchestration
 
 Choose boundaries from context dependencies and task outcomes. A separate team, domain name, or reasoning phase is a candidate module, not sufficient reason for another agent.
 
-## Inspect the actual boundary
+## Step 1: Inspect the actual boundary
 
 Establish the requested outcome and scope: architecture advice, an audit, or an implemented change. Inspect available prompts, tools, traces, and evaluations. For each candidate boundary, identify:
 
@@ -18,7 +18,7 @@ Establish the requested outcome and scope: architecture advice, an audit, or an 
 
 Missing traces mean an architectural hypothesis, not a measured bottleneck. Do not invent usage frequencies or performance gains.
 
-## Choose the least costly adequate arrangement
+## Step 2: Choose the least costly adequate arrangement
 
 | Observable condition | Candidate arrangement | What would change the choice |
 |---|---|---|
@@ -32,7 +32,7 @@ Missing traces mean an architectural hypothesis, not a measured bottleneck. Do n
 
 For new systems, one loop is a useful initial hypothesis when dependencies dominate. Parallel tool calls can handle independent operations without separate reasoning agents. For existing systems, retain the working baseline until a candidate is evaluated. Neither default establishes universal superiority.
 
-## Make a retained worker's boundary usable
+## Step 3: Make a retained worker's boundary usable
 
 When delegation is within the user's scope and the host permits it, give the worker the task, necessary inputs, constraints, allowed effects, completion condition, and expected result. Choose effort and concurrency from the task and available budget; this skill supplies no fixed agent count.
 
@@ -40,10 +40,14 @@ Require a usable result: status, findings or artifact location, supporting sourc
 
 Separate contexts alone do not prove security isolation. Preserve actual restrictions when merging or folding; verify the host's effective permissions and tool behavior. An architecture review does not authorize spawning workers, changing live systems, or expanding access.
 
-## Change and verify
+## Step 4: Change and verify
 
 For migrations or comparisons of measured variants, read [migration-and-evaluation.md](references/migration-and-evaluation.md). It covers obligation preservation, matched evaluations, regression handling, and rollback.
 
 Deliver the proposed or implemented boundaries, their task-specific rationale, what the evidence establishes, and remaining uncertainty. Distinguish a plausible design, an executed test, and a demonstrated improvement.
 
 Read [evidence.md](references/evidence.md) when the recommendation needs source appraisal, conflicting findings, or a refresh. For evaluating this skill, use [requests.md](evals/requests.md); keep [rubric.md](evals/rubric.md) out of a test worker's context.
+
+## Error Handling
+
+If traces or effective permissions are unavailable, label the proposed boundary as a hypothesis and identify the missing check.

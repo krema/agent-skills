@@ -1,5 +1,5 @@
 {
-  "source_name": "skill-refinement",
+  "source_name": "agent-instructions-optimizer",
   "adapted_on": "2026-10-09",
   "changes": [
     "Generalized historical conversation and originating-user references; operational rules and evaluation outcomes unchanged.",

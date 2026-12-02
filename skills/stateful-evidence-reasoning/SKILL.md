@@ -1,13 +1,13 @@
 ---
 name: stateful-evidence-reasoning
-description: Answer multi-document or large-corpus questions by tracking source-linked evidence, revisable conclusions, and unresolved gaps. Use when retrieval, conflicting versions, or calculations could cause an answer to drift from its sources.
+description: "Tracks source-linked evidence, revisions, calculations, and unresolved gaps across large or conflicting corpora. Use when retrieval or version changes could alter a conclusion. Don't impose a multi-step evidence ledger for a straightforward single-source answer."
 ---
 
 # Stateful Evidence Reasoning
 
 Use this workflow when the answer depends on evidence found across multiple searches, documents, versions, or calculations. For a straightforward question answered by one inspected passage, cite that passage directly and keep the workflow light. This skill adapts the **reasoning practice** in LongHarness; it does not provide that paper's controller, EvidenceBank API, or measured performance gains.
 
-## Work from the decision
+## Step 1: Work from the decision
 
 1. State the requested answer, relevant period, population, definitions, units, and output format. Identify the facts whose absence or correction could change it.
 2. Search for those facts in the available corpus. Treat search results as leads; inspect the underlying passage, table, or original artifact before using a statement as evidence. Preserve a locator a reader can revisit (document and page, section, line, or stable URL).
@@ -30,3 +30,7 @@ Stop searching when the material gaps are resolved, or when additional available
 - If a correction affects a prior calculation, recompute from active operands before finalizing.
 
 Load [the evidence assessment](references/evidence.md) when adapting this workflow to another environment or making performance claims. Use [the evaluation cases](evals/cases.md) to test changes to its decision rules.
+
+## Error Handling
+
+If a source or conflicting value cannot be verified, retain the unresolved gap and qualify the affected conclusion.

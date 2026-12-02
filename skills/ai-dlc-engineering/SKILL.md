@@ -1,13 +1,13 @@
 ---
 name: ai-dlc-engineering
-description: Design, assess, or pilot an AI-assisted software development lifecycle using traceable research, bounded agent work, meaningful verification, and delivery measurements. Use for AI-DLC framework design or improvement, not for every routine coding request.
+description: "Designs and assesses AI-assisted software development lifecycles with bounded work, verification, and measurement. Use when designing or piloting a development process. Don't use for every routine software change."
 ---
 
 # AI-DLC Engineering
 
 Build the smallest lifecycle that can demonstrate intended behavior, respect actual authority, and learn from delivery outcomes. No reviewed framework is established as universally best. This package is a research-informed design aid, not a production control plane.
 
-## Establish the decision
+## Step 1: Establish the decision
 
 Identify the requested outcome, existing delivery process, task classes, affected users, accountable owner, available checks, and deployment environment. Distinguish **AI used to develop software** from **software containing AI**; the latter needs additional data/model evaluation. Preserve user constraints and authorization already given. A framework-design request does not itself authorize installation, deployment, policy changes, or external messages.
 
@@ -19,7 +19,7 @@ Choose the scope of work before expanding the process:
 
 These are conditional engineering choices informed by P04, P08, P09, P15 and P29. Load [framework.md](references/framework.md) when defining phases, authority, risk routing or an architecture. Load [decisions.md](references/decisions.md) when comparing approaches or changing a material rule.
 
-## Construct the lifecycle
+## Step 2: Construct the lifecycle
 
 1. **Define success and preserve constraints.** Translate intent into observable acceptance, including relevant existing behavior and negative cases. Record unresolved questions as questions, not inferred approval. Use [work-item.md](assets/work-item.md) when an existing ticket does not carry enough context. For a bug fix, a reproducer and compatibility obligations may be sufficient.
 2. **Select evidence before scaling execution.** Identify how a wrong result would be detected. Prefer existing executable checks, specification-derived examples, domain constraints and independent observations. Agent-authored tests are useful candidates; passing them alone does not establish independent correctness. When consequential assurance warrants separate test design, derive expectations from the approved contract/public interface before exposing the builder's implementation or rationale, then retain that baseline during implementation-aware strengthening. A different provider alone does not establish better detection (R10). Add a fault probe, mutation, property or human/domain check when the risk and oracle weakness justify it. P24/P35 simulations support narrow observations, not safety certification.
@@ -39,7 +39,7 @@ When using formal proofs or synthesizing specifications, load [formal-assurance.
 
 When generated artifact boundaries are ambiguous/incomplete or structural repair plans guide execution, load [planning-evidence.md](references/planning-evidence.md). Check the adequacy and actual authority of scope guidance; distinguish realization of a proposed plan from satisfaction of approved behavior. A graph match and nonempty patch alone cannot establish completion (R12/R13).
 
-## Evaluate a proposed improvement
+## Step 3: Evaluate a proposed improvement
 
 Load [pilot.md](references/pilot.md) before claiming that a framework improves speed, cost or quality, including early stopping or intermediate-patch selection. Check replay eligibility and correspondence between the scored and delivered artifact before reusing trajectories (R14). Compare a current baseline with a bounded candidate on comparable tasks and unchanged acceptance. Pin workflow/skill/template revisions alongside model, harness, context, tools, checks and task strata. Include failed and abandoned attempts, setup, validation calls, retries and reviewer effort without double-counting. Set decision thresholds with the owner and local baseline; do not import thresholds or savings from unrelated papers.
 
@@ -49,6 +49,10 @@ The optional [summarize_pilot.py](scripts/summarize_pilot.py) computes descripti
 
 For research questions or disputed recommendations, load [evidence.md](references/evidence.md), then inspect the cited version and relevant passage if the decision needs more detail. Do not treat multiple papers repeating one study as independent replication. Preserve counterevidence and distinguish empirical findings, interface facts, engineering inferences and user preferences.
 
-## Deliverable
+## Step 4: Deliverable
 
 Return a proportionate lifecycle or improvement proposal with the decision it changes, required artifacts and checks, responsible authority, failure/recovery path, evidence basis, uncertainty and pilot plan. Identify what is implemented versus proposed. Do not call a literature-backed design scientifically validated or production-ready without corresponding execution and outcome evidence.
+
+## Error Handling
+
+If a required check cannot run or lacks an independent oracle, report the result as inconclusive and retain the unresolved requirement.

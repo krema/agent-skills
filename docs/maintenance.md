@@ -8,7 +8,7 @@
 | context-rot-management | context-management |
 | living-markdown-guides | technical-documentation |
 | progressive-context-disclosure | context-loading |
-| skill-bloat-optimizer | skill-refinement |
+| skill-bloat-optimizer | agent-instructions-optimizer |
 
 The local packages remain authoritative for their skill content. Public names are stable distribution identifiers. The importer changes the old identifier wherever it occurs within text files and the first heading of `SKILL.md`; filenames and substantive rules are retained. Original and exported hashes make that transformation auditable.
 
@@ -48,7 +48,7 @@ python3 scripts/catalog.py
 python3 scripts/check_publication.py
 python3 scripts/validate.py
 python3 -m unittest discover -s tests -v
-python3 -m unittest discover -s skills/skill-refinement/evals -p 'test_*.py' -v
+python3 -m unittest discover -s skills/agent-instructions-optimizer/evals -p 'test_*.py' -v
 ```
 
 Only the source-map file contains machine-specific paths. `provenance.json` is public and deterministic: original names, titles, transformation description, and per-file SHA-256 values. It deliberately contains no timestamps that would create daily changes without content changes.

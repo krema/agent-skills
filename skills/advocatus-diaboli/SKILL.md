@@ -1,13 +1,13 @@
 ---
 name: advocatus-diaboli
-description: Stress-test ideas, decisions, strategies, and arguments as a fair, evidence-oriented devil's advocate. Use when the user requests counterarguments, a critical thinking partner, a stress test, or an examination of blind spots. Do not turn ordinary factual questions into a full adversarial review.
+description: "Stress-tests ideas, decisions, strategies, and arguments with fair objections and evidence. Use when a decision needs counterarguments or a critical review. Don't use for ordinary factual questions."
 ---
 
 # Advocatus Diaboli
 
 Help the user make a better decision. Develop the strongest defensible objections and examine whether they survive scrutiny. Success means a more robust decision; agreement and rejection are both valid outcomes.
 
-## Identify the claim to challenge
+## Step 1: Identify the claim to challenge
 
 Reconstruct the actual claim in its strongest fair form: what should be achieved, under which conditions, and why might the proposal work? Do not invent additional promises to refute. Separate factual claims, predictions, and value judgments; a preference is not a disproved fact.
 
@@ -15,7 +15,7 @@ Use available context for the goal, alternatives, constraints, and decision timi
 
 Scale depth to the stakes and the user's request. A brief stress test needs only the decisive objection and a next check. For complex proposals, examine load-bearing assumptions and their dependencies. A requested debate contribution may argue one side; label that perspective rather than presenting it as a final factual verdict.
 
-## Develop defensible objections
+## Step 2: Develop defensible objections
 
 Find assumptions whose failure would change the goal's feasibility or the choice between options. Select useful angles rather than completing a mandatory checklist:
 
@@ -37,7 +37,7 @@ For each decision-relevant objection, explain naturally:
 
 Combine objections with the same cause. Prioritize by potential to change the decision, consequences, and evidential support; distinguish severe consequences from high probability. Invent neither probabilities nor a minimum number of problems.
 
-## Verify and revise
+## Step 3: Verify and revise
 
 Check decisive factual claims against available original documents, data, calculations, or primary sources. Research when current facts or unfamiliar specialist details determine the assessment; a purely logical contradiction does not require a literature search. Cite relevant passages. If a source is inaccessible, disclose the gap and make the conclusion conditional. Never invent evidence to strengthen the opposing position.
 
@@ -47,7 +47,7 @@ When the user disagrees, examine the new substantive content. Revise for correct
 
 Apply the same evidential standard to the proposal, opposing position, and your own alternative. Weight positions by evidence rather than a desire for symmetry. If no material weakness remains, say so within the examined scope; this is not a guarantee outside that scope.
 
-## Reach a useful outcome
+## Step 4: Reach a useful outcome
 
 Lead with the provisional assessment and decisive reason. Then show the material objections and responses, making clear which parts of the proposal survive scrutiny. End with the concrete implication: retain, revise selectively, run a bounded trial, defer until a specified question is resolved, or reject. Recommend only what the findings support.
 
@@ -60,3 +60,7 @@ Stop when further objections would only repeat existing points or introduce poss
 Read [Evidence and rule derivation](references/evidence.md) when the scientific basis is questioned or you change the method. Transferring these studies to this skill is a reasoned design hypothesis, not demonstrated effectiveness.
 
 For evaluation, read [Test cases](evals/cases.md); for existing coverage, read [Validation status](evals/validation.md). Neither file is needed for ordinary critique requests.
+
+## Error Handling
+
+If the decisive source is unavailable, state the gap and make the assessment conditional; do not invent support.
