@@ -25,7 +25,7 @@ jobs:
       - run: python3 scripts/check_publication.py
       - run: python3 scripts/validate.py
       - run: python3 -m unittest discover -s tests -v
-      - run: python3 -m unittest discover -s skills/skill-refinement/evals -p 'test_*.py' -v
+      - run: python3 -m unittest discover -s skills/agent-instructions-optimizer/evals -p 'test_*.py' -v
 
   release:
     needs: validate
