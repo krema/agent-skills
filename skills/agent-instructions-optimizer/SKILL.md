@@ -1,9 +1,9 @@
 ---
-name: skill-refinement
+name: agent-instructions-optimizer
 description: Optimize the content of agent skills, AGENTS.md, CLAUDE.md, and other agent-facing Markdown using research and task evidence. Use for minimal sufficient instructions, semantic audits, and applied rewrites at any file size.
 ---
 
-# Skill Refinement
+# Agent Instructions Optimizer
 
 Produce the smallest sufficient instructions for the intended tasks. Review content at every size; neither a length target nor a clean analyzer report establishes quality or reliability.
 For “optimize”, “improve”, or “rewrite”, edit the requested files. For an audit-only request, return findings and proposed edits.

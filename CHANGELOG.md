@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0 — 2026-12-02
+
+- Rename `skill-refinement` to `agent-instructions-optimizer` to reflect its coverage of skills and other agent-facing instructions. Explicit invocations and paths using the old name must be updated. This incompatible identifier change requires a major version.
+
 ## 1.11.0 — 2026-12-01
 
 - Add AI-DLC Engineering for designing and evaluating AI-assisted software development lifecycles, with proportionate verification and measurable pilots.
