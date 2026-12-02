@@ -1,19 +1,19 @@
 ---
 name: copilot-usage-baseline
-description: 'Analyze historical GitHub Copilot CLI session usage. Use when asked to search prior sessions, calculate token-consumption baselines, compare usage by session or model, or estimate AIU/AIC credits.'
+description: "Analyzes historical GitHub Copilot CLI session usage and token baselines. Use when comparing available usage records by model or estimating credits with explicit assumptions. Don't claim full account coverage from partial local history."
 ---
 
 # Copilot Usage Baseline
 
 Help users quantify historical Copilot CLI usage without overstating coverage or treating estimated AIU as billed AI Credits.
 
-## When to Use This Skill
+## Step 1: When to Use This Skill
 
 - The user asks to search prior Copilot CLI sessions for token or credit usage.
 - The user asks for an average, median, trend, or comparison by session, model, or period.
 - The user asks how `total_nano_aiu` maps to AIC / GitHub AI Credits.
 
-## Workflow
+## Step 2: Workflow
 
 1. Establish the requested period, timezone, session population, grouping, and metric. State whether the period filters usage timestamps or session start dates; sessions crossing a boundary can produce different totals. If unspecified, analyze all sessions available in the accessible history source and report its actual date and source coverage; do not imply it includes every cloud or local session.
 2. Prefer structured usage records over scanning conversation text. Discover the available history interface or local store and inspect its schema before querying. Some runtimes expose `session_usage` or `assistant_usage_events`; these names are examples, not required interfaces. Follow the source's time-bound query and pagination requirements. For an all-available-history request, use its documented retention boundary or paginate to the earliest accessible record, and state that lower bound. If the boundary cannot be established, describe the queried interval as partial. When an SDK session is accessible, `session.usage.getMetrics` can provide accumulated totals; these do not establish cross-session or period-specific coverage.
@@ -45,3 +45,7 @@ Include:
 
 - See [evidence and source limits](./references/evidence.md) for claim-level support and search coverage.
 - Evaluation requests and separate grading criteria are in [evals/requests.md](./evals/requests.md) and [evals/rubrics.md](./evals/rubrics.md); publication checks and their limits are in [evals/validation.md](./evals/validation.md).
+
+## Error Handling
+
+If session records or pricing inputs are unavailable, report the actual coverage and leave unsupported totals or credit estimates unresolved.

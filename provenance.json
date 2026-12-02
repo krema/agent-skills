@@ -1,7 +1,7 @@
 {
   "advocatus-diaboli": {
     "published_sha256": {
-      "SKILL.md": "24897de17d41120b41be845970bdecc32ebc84541283840905d88b6de3ccb431",
+      "SKILL.md": "f084cb0095d4aa0162ee901ad02db3a0ffc9e5059652c1b69135a1eab0cf698b",
       "evals/cases.md": "2db9e59a889761e6dc525f3c77876815ccb9b7631c757dea0deaeb5e9bde4d35",
       "evals/validation.md": "e1a205ae2ea2292873126307294fbf17ac269ac7b84dc7cee6bf776c75dc903d",
       "references/evidence.md": "16c1ab03413240523ae0ef6d4a4fc063f08a8fb7a689ac4f6238683f44998036"
@@ -14,11 +14,11 @@
       "references/evidence.md": "16c1ab03413240523ae0ef6d4a4fc063f08a8fb7a689ac4f6238683f44998036"
     },
     "title": "Advocatus Diaboli",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "agent-instruction-reliability": {
     "published_sha256": {
-      "SKILL.md": "04956d2deeee8ffebc4e809b4ee214d33e0facd612724821fbc1d5901e584a17",
+      "SKILL.md": "e5a91f67c1338221a10167ae161655f6edc8c6b9599e925691696e9ccc7cf0f3",
       "evals/cases.md": "ecc854cd2a2a5710dc01d0e007e749be23efd96a68329d20cc338efeff69e3ac",
       "evals/validation.md": "0c3a25b63fd4be678419097d8e5d4e78f9138d28d1dc0dad916882446a46b7b2",
       "references/cross-framework.md": "26ad11725cadd958dde2205427bfeec2777a4fdca0d927d86d4869385327e415",
@@ -35,11 +35,11 @@
       "references/issue-index.md": "e88585c20a126b0764ff5b36e6b7eb0137d07ce0e30c15e327e2278c8e7de421"
     },
     "title": "Agent Instruction Reliability",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "agent-instructions": {
     "published_sha256": {
-      "SKILL.md": "892755da91709e69f0e38a0ce22d8c44056f616dc7594f5a12a71744be2366e8",
+      "SKILL.md": "aa3b49938d750b7a44d335be9e569d555ec19a3c022ce8a5ae38a4532f609f49",
       "evals/cases.md": "9aed1e30bfa9e8f14231344633eb9660e2efbdc65a0a82a4b37cab2900e64f8a",
       "evals/validation.md": "2a394eaff945cf9f17108aec9efadc738b9de5cffae9cfdafb79af47152cf005",
       "references/evidence.md": "757cab6df4a5fb199d0221dd6c53097e6a64b14a1019e0b4946f6ba079ae84a0",
@@ -54,13 +54,13 @@
       "references/runtime-notes.md": "83d5447db5757fc084a88d1f03d54ef7cfc4750ca424b5490805d6cb794c411c"
     },
     "title": "Agent Instructions",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "agent-instructions-optimizer": {
     "published_sha256": {
       "CHANGELOG.md": "5279ccf655a4e6b5b03b7a188703fa5cc576f6a764a0709f74413320d58234f0",
       "README.md": "bc59ec886ded0cf96ff03e8676d4bdabc69ce519f60aca3dc9b53e15ee63a3dd",
-      "SKILL.md": "a8c0cefb9ea85d9aa906efff9680be07b5284ec73e5630b747551283ba5b6e70",
+      "SKILL.md": "89af51682d32743f553cda50df642af32a66ca803beac23d73c4c5ba054fbb11",
       "VALIDATION.md": "bc1d57e8a7220973d3ab1cd336ba01833a756e984ae451a41999e55a138fb135",
       "evals/cases.json": "fac77cbbec7ce7903b629ddfd4a2974b9894d2eae678675ef68d3ffa8c828a36",
       "evals/cases.md": "ad2d3a2e2723fe03ab870cac34109be55b3cd0fcf4ab7714d618d37c5176cfcf",
@@ -101,11 +101,11 @@
       "scripts/analyze_skill.py": "f01c04affcc5aeffa9612628183d78aa689e6b46706e26dc230b04e0a8acad5e"
     },
     "title": "Agent Instructions Optimizer",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "agent-orchestration": {
     "published_sha256": {
-      "SKILL.md": "18f1d20c2cbd911d00432b5bdef85a539ced4f1e370b88ef9579cd4fdd9564c8",
+      "SKILL.md": "786cea723885be3354834a79145a9d6463430e2d2513a5e53e9ccdcaa2452b30",
       "evals/fixtures/access.json": "158f812dd9988dc140e1bc9adfb0f6e10f0fc4fa2e3135feb2a68da014eef212",
       "evals/fixtures/comparison.json": "68411a5b1ae0ae4e9dc4f299abaa4357d70b9f1d591d3b2feb691a3041a52ca3",
       "evals/fixtures/research.json": "28b6f8bc814052d304aa753a35e74e99b0d26b6793a9725b8e0f70688c235459",
@@ -140,11 +140,11 @@
       "references/migration-and-evaluation.md": "cdf060ef2bd1595d9cff88d89b92472754ca184f78d2431ed3a245bc92f344c9"
     },
     "title": "Agent Orchestration",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "agentic-harness-engineering": {
     "published_sha256": {
-      "SKILL.md": "669f87ed9f12c4b041170fb64d97241fcc4f778f0d05e9391a57fadd5f754e73",
+      "SKILL.md": "b97940535407be8e7db38cec693ccacc951e6842161c9d408ccc137196d70c16",
       "evals/author-review.md": "1c1a2edaf8ed2d52f1ff50dcfd85edddc8fb117a3bf51f69d45890c8c92868df",
       "evals/criteria.json": "26db2fed93b7e0d9b3838d2fd91c59358bdba661d2d6e7853cdf0843b168dd37",
       "evals/fixture-observations.json": "04789ef59cbe200a0634f10deb81454f318a91867d6cbf534f4c059c93e18a61",
@@ -191,12 +191,12 @@
       "references/specification-evidence.md": "a81d32d5cbd8452e758b385fb53c7a928b938958995e3c786364b1fd404cec47"
     },
     "title": "Agentic Harness Engineering",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "ai-dlc-engineering": {
     "published_sha256": {
       "README.md": "b65ffe1b501c0ccd89006dab6d39baaa422172164d8daa9f8da866c302444d88",
-      "SKILL.md": "97454ee4ba445b7b2eee4e116ae041982b30a690fb27f535d4cc72438f84f5b4",
+      "SKILL.md": "864557e659ae8ef029e555f32b0d10a2794d329566e0d3f847578f91a04077d0",
       "assets/gate-observations.csv": "9a7f562e1b974e04a102728ff3f3285cae11969208c48dcc5e3ed8b9e7dd517f",
       "assets/review-packet.md": "777d6225bd2b604b7301f12183ba2092c3c850d62b68d9f914e8fada3c9f59c6",
       "assets/work-item.md": "59ec59aa6a899104f5fbf32070d945570691d9b468ab82320e31a818bf84b15e",
@@ -358,11 +358,11 @@
       "scripts/summarize_pilot.py": "2cfd2cc2bc431f14762ad3ac2b5dd6ec901ad2621881f833ab4737fe59fd5352"
     },
     "title": "AI-DLC Engineering",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "context-loading": {
     "published_sha256": {
-      "SKILL.md": "df95e784f841bd7de431e17376e4a8b7f80308ca25f768436dffb94991ca97cb",
+      "SKILL.md": "2cdcf4d6f686327d8f978a7c002766141854a0c3b748f7672a7dfeec0aa6fc66",
       "evals/cases.md": "b298226a63f685b081b9eee2b794acba4bbd1cda648c843362169feb70bf576b",
       "evals/fixtures/rag/corpus.md": "940fac4bb92f7e45c3babe3b03e1e6095599cf1e87a9c6b0c7f49b45dd14ceb7",
       "evals/fixtures/refactor/database.md": "f432094dde5565b174b52c8243dbd4a11645c806ea509a92925ccbb3c92b9c33",
@@ -391,12 +391,12 @@
       "references/retrieval-design.md": "eb2336121215adede0bba5d6ebc3947b35b77c98533dc8d8ed2be9353896f790"
     },
     "title": "Context Loading",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "context-management": {
     "published_sha256": {
       "RESEARCH.md": "6b9219ec91ceda06e173b3bb196acdc877b63a2ae8856a9e13cec7bf624c9c8d",
-      "SKILL.md": "127bbc3bb4ad0a984f6e7552d290a4019854f979c125161e413e8ad799515b70",
+      "SKILL.md": "ac08a03aaec69eece863e82a847ac73764b33aa74bad7b9f39f090558ffbfe75",
       "VALIDATION.md": "b04137fa53db1c86d5baf77481f54a5ffa88be550adeed71397edc2ee775cdd0",
       "origin.json": "d44beff12fc4d624b398f6c48708a359db12477f91c83c2db638c1c4eac78746",
       "references/evaluation.md": "fdac44393bbcdd61e8c8a53ea2363b0d79e07b30fda7423458e74ca9ab62009b",
@@ -412,11 +412,11 @@
       "references/evidence.md": "0844b6292cb1c37aeb638536c4867ff68b9ae42af842c1e32b7ff67924591076"
     },
     "title": "Context Management",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "copilot-usage-baseline": {
     "published_sha256": {
-      "SKILL.md": "4c6ca1c222dd5e97171d6ba95944018bda0e4211a55217bc4738e2b6c352429f",
+      "SKILL.md": "060282ad1952346d2c0df6a6ac4cbe11d8a4f08762d84b2f90d2c46c35594e0f",
       "evals/requests.md": "34c6b42d2e83d661cf725841188c706b84d38bdba591e87554dee59270bf7a8f",
       "evals/rubrics.md": "2f428ff92d8c92bb9e0639e64cdf46a0cc2506a187345236ed5a7065b4d829e5",
       "evals/validation.md": "17aaf40448807bd710447793dac804fdadf11c263b90107b19ee6641557b2508",
@@ -433,11 +433,11 @@
       "references/evidence.md": "19f7516d20a16e7fecdaa354d1b61ca3075a15967b849954bae47e50cc4954ea"
     },
     "title": "Copilot Usage Baseline",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "learning-loop": {
     "published_sha256": {
-      "SKILL.md": "f6599c3dfe5d26c12051cb456915a6d959641422d2090b36e2b2199587b42a10",
+      "SKILL.md": "c3e40157001a572ebf470c1dfd7b36215e9f8139fd86afe196d0417ecd1228c4",
       "evals/cases.md": "880e17e48345499abb3fb0e9d5d9424c809bd8501331c6821cf711c10dca89df",
       "evals/validation.md": "980dd34bf3a89c07788023b2024ef7fbad91e708e08ff74d3b19a350c61d1806",
       "origin.json": "4a71da95e567f3eaec36c5b0ce470bb5b79f578600202a072baa7d4b0b96833f",
@@ -456,11 +456,11 @@
       "references/record-format.md": "f392c04f2ef7e0ed55f89b91a3c915b396a2673a2efcc885e6be7cbdbe2a99d9"
     },
     "title": "Learning Loop",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "research-to-skill": {
     "published_sha256": {
-      "SKILL.md": "661ba2953c4a9de3ebc822248c4ecacbaee559cc4113cc34ac047e17058c2b5d",
+      "SKILL.md": "9fa9c38b7996a9f0aafa7d2e453be940381ac52074252728b4bd98064b4365c3",
       "agents/openai.yaml": "209b4c11b6d999f21261b85a8ac73fee3cc5471bb65e897bdb55c01ded4137c1",
       "assets/evidence-template.md": "60f97e89f844bf982fdbabe7900cbe7de22bf2e4664b649ba6d716fe1508a139",
       "evals/cases.md": "6a0f4b4b16c7601f70e7070d20e095858ad91314afb96cf7242d5e58a56d9176",
@@ -481,11 +481,11 @@
       "references/research-method.md": "3ed64f38fe513a386ea08a54a23ef94ac71d4820a23a7ff0fef723f502902e65"
     },
     "title": "Research to Skill",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "stateful-evidence-reasoning": {
     "published_sha256": {
-      "SKILL.md": "2479cc2626a2962898db337d59681b6b3bc938bace969578d7a54009c7dc5e8e",
+      "SKILL.md": "f8ad02102a4ae0b487aff17ae3e2dafd8d50628bc115ec49ceed902dde4096f2",
       "evals/cases.md": "9e07713308aa7883358b5460944394551d2b4948de0e6b81572a5c3d058ab8f5",
       "references/evidence.md": "37561fbe9e2e8625750715cd839d5863995c01d623cee33baa9177992a8ec4d9",
       "references/validation.md": "81257f59ef301236a25450f1784db28195bee3e80f66d31d373949d1be33c4e0"
@@ -498,11 +498,11 @@
       "references/validation.md": "81257f59ef301236a25450f1784db28195bee3e80f66d31d373949d1be33c4e0"
     },
     "title": "Stateful Evidence Reasoning",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "technical-documentation": {
     "published_sha256": {
-      "SKILL.md": "e3426be836a3d3f0a8fbd095111fc1a153be91dd19638a4c9bbd219e75899715",
+      "SKILL.md": "a50e5b48b799fe4489a6f2d50eca5514dfe298a05fa3b3390723d236d4c753a4",
       "evals/requests.md": "809f0be49a95fc550af91d18f40c47100047cb4165aa0174d598b078ec9ec82c",
       "evals/rubric.md": "9a94ed1bd73741f6cc71e6562b73c5f1e8e2edc6206ec73a606df1d3bae435f4",
       "origin.json": "08ac6e6c13794f51018bebe5a5fc66c4cde4a5000580c1d7c41ccc24fb366a40",
@@ -525,11 +525,11 @@
       "references/writing.md": "bcfe4c40ddc604ad181acedd651ba6952330fc22d28931bbeb0d57c874910b48"
     },
     "title": "Technical Documentation",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
   "ticket-craft": {
     "published_sha256": {
-      "SKILL.md": "3b604634829494fbb19fba2401d5dbe77110edefd3485b34fa4d3b131b3d39a5",
+      "SKILL.md": "147b41c9fc4228dfef138cb83726c35df9071a3d10b944618a0f78f6c7ff5d68",
       "assets/templates.md": "15fea9667bd9dc8aae82a461ca6d85151da8b6df7f636a1c39985dd78b9fee77",
       "evals/cases.md": "9728c53014ce0a9a7d3d3faaf3838a0207b97b888b17ae45ccdb3dde2a1ebbc5",
       "evals/validation.md": "8565ffef3543f11b11a0aa8b07cfdd6a537693a59d48cb9186cf897ce87bd7a9",
@@ -550,6 +550,6 @@
       "references/review.md": "d724399ada219ebfcd10d9713ee0e7575102d81c5cfcd46676af7079f9585dba"
     },
     "title": "Ticket Craft",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   }
 }

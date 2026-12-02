@@ -1,13 +1,13 @@
 ---
 name: context-management
-description: Diagnose and mitigate context-related failures during long research, coding, and tool-use tasks. Use when preparing a compaction or handoff, selecting evidence for a large task, or recovering from repeated work, stale state, or lost constraints. Preserve recoverable evidence and verify continuation; do not treat every agent error as context rot.
+description: "Diagnoses and mitigates context-related failures in long agent tasks. Use when preparing a handoff, preserving task state, or recovering lost constraints. Don't treat every agent failure as context loss."
 ---
 
 # Context Management
 
 Improve the next task decision while retaining the information needed to finish. This is a conditional workflow informed by 2026 research, not a guarantee of better performance or a model-independent token limit. Read [evidence](references/evidence.md) when assessing support or transfer to another model. Read [evaluation](references/evaluation.md) when changing a context policy or claiming an improvement.
 
-## 1. Diagnose the observable problem
+## Step 1: Diagnose the observable problem
 
 Identify the current objective, binding constraints, next action, and its required evidence. For a short, progressing task, continue without adding a context-management routine.
 
@@ -24,7 +24,7 @@ When progress stalls, classify the evidence before intervening:
 
 Repeated searches, user corrections, and unsupported early stopping are diagnostic cues, not proof of a mechanism. An uncertainty statement can be correct. Never force a confident answer to make a run appear recovered. [E01, E06, E08, E13]
 
-## 2. Select evidence for the next decision
+## Step 2: Select evidence for the next decision
 
 For a large corpus, start with relevant files or passages and retain their source locators. Expand when dependencies, contradictory evidence, or corpus-wide coverage require it. Preserve counterevidence that bears on the question even when it complicates the answer. Do not equate low lexical similarity with irrelevance.
 
@@ -38,7 +38,7 @@ For aggregation, absence claims, or cross-document synthesis, cover the relevant
 
 Use bounded tool output where feasible, while retaining access to the original. Keep action/result associations and exact values needed for execution. Choose among full retention, selection, offloading, or summarization based on the task; no fixed percentage, token count, or number of recent turns is prescribed. [E01, E04–E06, E11]
 
-## 3. Preserve state before compression or handoff
+## Step 3: Preserve state before compression or handoff
 
 When history actually needs to be condensed, construct a working record containing only applicable fields:
 
@@ -61,7 +61,7 @@ When evaluating or configuring an exposed context-editing policy, account for ca
 
 Compare the proposed record with the original constraints and consequential state before replacement when both are available. If the host compacts automatically, perform this check against surviving originals when resuming. Use only capabilities actually exposed by the host: writing a summary file does not clear earlier model context. Preserve ongoing authorization; compaction grants no new permission. [E12; environment constraint; engineering inference]
 
-## 4. Verify continuation and recover
+## Step 4: Verify continuation and recover
 
 When choosing a compaction trigger, treat recent errors or prior writes as unvalidated cues. Compare both harm frequency and total recovery burden at matched opportunities; observe runtime limits. [E20; engineering inference]
 
@@ -77,6 +77,10 @@ If no evidence-preserving recovery is possible, state the missing dependency and
 
 For an authorized transcript-review task, keep exact action evidence and consider checks at meaningful intermediate states; do not rely solely on a final compressed narrative. This specialized precaution is supported by monitoring studies, not proof that periodic reminders improve all tasks. [E09]
 
-## Deliverable
+## Step 5: Deliverable
 
 Return the requested task result. When intervention materially affects confidence or continuity, briefly identify the state preserved, the check performed, and any unresolved limitation. Provide a handoff record only when useful or requested. Do not add installation, new chats, delegation, or recurring monitoring as an automatic consequence of this skill.
+
+## Error Handling
+
+If lost state cannot be recovered, state the missing evidence and unresolved constraints before continuing dependent work.

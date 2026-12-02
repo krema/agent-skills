@@ -1,13 +1,13 @@
 ---
 name: agent-instructions
-description: Audit or refine AGENTS.md, CLAUDE.md, and related repository instructions. Use when asked to address instruction bloat, conflicts, stale rules, missed guidance, or task-specific context loading.
+description: "Audits and refines repository guidance such as AGENTS.md and CLAUDE.md. Use when inherited rules conflict, are stale, or load at the wrong scope. Don't use for unrelated prose or unsupported assumptions about runtime behavior."
 ---
 
 # Agent Instructions
 
 Improve the decisions instructions produce while preserving project requirements. File length, authorship, and position alone do not establish a defect.
 
-## Inspect the actual problem
+## Step 1: Inspect the actual problem
 
 Identify the requested repository, runtime, and audit-versus-edit scope. Inspect relevant entry files, inherited guidance, imports, and referenced material. Use reported failures or representative tasks to identify what should improve. Do not broaden a repository edit into global configuration changes.
 
@@ -15,7 +15,7 @@ Before changing loading or file placement, read [runtime-notes.md](references/ru
 
 Check disputed claims against project scripts, CI, manifests, maintained documentation, and explicit owner decisions. For each consequential edit, retain enough provenance to explain what was changed and why; a compact change summary is usually sufficient.
 
-## Choose a disposition
+## Step 2: Choose a disposition
 
 | Observed condition | Action | If evidence is insufficient |
 |---|---|---|
@@ -29,7 +29,7 @@ Check disputed claims against project scripts, CI, manifests, maintained documen
 
 Do not infer a defect merely because text was generated, is long, or sits in the middle. Resolve contradictions using applicable authority and scope, not emphasis or recency alone. If competing policies remain unresolved, name both and continue unrelated improvements.
 
-## Defer only when discoverable
+## Step 3: Defer only when discoverable
 
 Before removing detail from an entry file, verify the destination exists and preserves the procedure's preconditions, exceptions, exact commands, and recovery steps. State the triggering task and the action required before proceeding. Reuse existing documentation rather than multiplying copies.
 
@@ -37,7 +37,7 @@ For example: “Before editing schema migrations, read `docs/migrations.md` and 
 
 Check both that a relevant task finds the detail before its affected action and that an unrelated task avoids unnecessary loading. A reachable link alone does not establish retrieval. When execution is unavailable, retain important constraints visibly and describe routing as unverified. If a trial misses the guidance, repair the trigger or restore the essential instruction inline.
 
-## Validate and deliver
+## Step 4: Validate and deliver
 
 For ordinary edits, inspect the diff, preserved requirements, command references, and links. Do not run full comparative benchmarks merely because a rewrite is large. When uncertain routing or interpretation could change behavior, exercise the affected task in an isolated fixture when feasible and inspect the resulting actions or artifacts.
 
@@ -46,3 +46,7 @@ Claim performance improvement only with matched baseline/revised tasks and repor
 Deliver the edited files or audit findings, reasons for material changes, unresolved decisions, and checks actually performed. Label static checks, walkthroughs, execution trials, and performance comparisons separately. Revisit rules when the underlying constraint changes or a concrete failure demonstrates a gap.
 
 Read [evidence.md](references/evidence.md) to inspect research support and limits. Read [cases.md](evals/cases.md) only when evaluating this skill; withhold its rubrics from test workers. [validation.md](evals/validation.md) records this version's tests and limitations.
+
+## Error Handling
+
+If loading behavior or project authority cannot be verified, preserve the affected rule and report the unresolved boundary.

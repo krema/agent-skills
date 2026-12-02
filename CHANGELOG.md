@@ -3,6 +3,7 @@
 ## 2.0.0 — 2026-12-02
 
 - Rename `skill-refinement` to `agent-instructions-optimizer` to reflect its coverage of skills and other agent-facing instructions. Explicit invocations and paths using the old name must be updated. This incompatible identifier change requires a major version.
+- Clarify positive and negative use cases, number workflow phases, and add explicit failure handling across all 15 skill entrypoints. These changes refine discovery and recovery; they do not establish measured improvements in agent behavior.
 
 ## 1.11.0 — 2026-12-01
 

@@ -1,13 +1,13 @@
 ---
 name: technical-documentation
-description: Create, review, and rewrite human-readable onboarding tutorials, architecture explanations, developer how-to guides, and supporting reference in living Markdown files. Use when readers get lost in project documentation or need practical guides; applies Diátaxis, Google documentation guidance, and Canonical writing conventions.
+description: "Creates and improves human-readable developer guides, tutorials, explanations, and references. Use when readers need maintainable documentation grounded in project evidence. Don't use to publish or deploy without authorization."
 ---
 
 # Technical Documentation
 
 Help a person find a starting point, understand a system, and finish real work. Use Diátaxis to distinguish reader needs, Google guidance to maintain Markdown, and Canonical guidance to write clearly. This independent synthesis needs no framework installation, website, generator, or companion skill. Source links support the rules; normal use does not require browsing them.
 
-## Establish the reader and scope
+## Step 1: Establish the reader and scope
 
 Determine whether the request is review, targeted improvement, new documentation, or complete replacement. Review-only and future planning requests do not authorize edits. Preserve a narrow scope; honor an explicitly requested rewrite without adding another approval gate. Documentation work does not itself authorize running deployments or other consequential commands described in the text.
 
@@ -17,7 +17,7 @@ When audiences differ in task-specific knowledge, offer a guided first path and 
 
 For a rewrite, load [migration and maintenance](references/maintenance.md). Preserve unique operational knowledge and required notices in a recoverable source before removing old files. Verify facts against current configuration, supported commands, tests, or maintainers; do not trust old prose merely because it is detailed. Keep uncertain behavior and inferred rationale visibly qualified.
 
-## Choose the kind of help
+## Step 2: Choose the kind of help
 
 Classify the reader's immediate need, not the filename:
 
@@ -30,7 +30,7 @@ Classify the reader's immediate need, not the filename:
 
 For the chosen form, load [guide patterns](references/guide-patterns.md). Split material when the audience or purpose changes enough to interrupt the journey. Short context needed to perform a step can stay with it. Do not enforce four directories, fill empty categories, or fragment a small coherent guide just to satisfy a taxonomy.
 
-## Build a readable journey
+## Step 3: Build a readable journey
 
 Create or improve a clear entry point within scope. State what the system does, who the guides serve, and where a new reader should begin. Name links by the task or question they answer. Offer a recommended first path rather than an undifferentiated catalog. Existing readers should also reach common tasks directly.
 
@@ -40,7 +40,7 @@ For architecture, build a mental model from a user scenario through the major re
 
 For procedures, distinguish commands, expected observations, and recovery. Identify working directory, required access, relevant environment, and user-supplied values when needed. Do not invent commands, exact output, compatibility, timings, or setup requirements. If facts are missing, write the supported portion and record the specific gap instead of producing a confident runnable recipe.
 
-## Verify and deliver
+## Step 4: Verify and deliver
 
 Read the result in the intended order. Check whether the reader knows why they are here, what to do or understand next, and how to recognize completion. Check file links and relevant anchors in the intended Markdown renderer; avoid requiring website navigation or extensions.
 
@@ -55,3 +55,7 @@ Deliver the requested files or review findings, the entry point and reading orde
 - Read [evidence](references/evidence.md) when assessing a rule's basis or refreshing the sources.
 - Read [validation](references/validation.md) for this package's tested scope and limits.
 - When evaluating the skill itself, use [requests](evals/requests.md); reserve [rubric](evals/rubric.md) for the evaluator.
+
+## Error Handling
+
+If a command or project fact cannot be verified, document only the supported portion and name the missing check.
