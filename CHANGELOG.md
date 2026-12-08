@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1 — 2026-12-08
+
+- Add the Krema Skills icon to the Codex Plugins Directory listing and composer.
+
 ## 2.1.0 — 2026-12-08
 
 - Agent Instructions checks that a revised command actually selects the intended tests. Technical Documentation routes suspected drift reviews to the maintenance reference even when no rewrite is requested. Context Loading adds evidence about deferred discovery and clarifies how to diagnose missed requirements. Context Management checks original records for consequential details or authorization after compaction.

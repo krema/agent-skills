@@ -11,8 +11,13 @@ from sync_skills import snapshot, digest
 def validate(root=ROOT):
     version = (root / "VERSION").read_text().strip()
     assert re.fullmatch(r"\d+\.\d+\.\d+", version), "Expected semantic version"
-    for name, expected in manifests(root).items():
+    expected_manifests = manifests(root)
+    for name, expected in expected_manifests.items():
         assert json.loads((root / name).read_text()) == expected, f"Stale manifest: {name}"
+    codex_interface = expected_manifests[".codex-plugin/plugin.json"]["interface"]
+    for field in ("logo", "composerIcon"):
+        icon = root / codex_interface[field]
+        assert icon.is_file(), f"Missing Codex {field}: {codex_interface[field]}"
     registry = json.loads((root / "provenance.json").read_text())
     actual = {p.name for p in (root / "skills").iterdir() if p.is_dir()}
     assert actual == set(registry), "Skill inventory differs from provenance"
