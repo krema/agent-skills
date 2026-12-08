@@ -11,7 +11,8 @@
     "2026-10-10: Added conditional recovery guidance and contrasting evaluation cases after assessing Sentry v1; engineering adaptation, behaviorally untested. Original ancestor fingerprints retained.",
     "2026-11-15: Clarified evidence use for disputed lessons and distinguished replay from transfer during validation.",
     "2026-11-22: Clarified that recurrence is not evidence of correctness; added scope/provenance and lifecycle-coverage evaluation cases, and documented the official Agents API session-webhook boundary. Original source fingerprints remain unchanged.",
-    "2026-11-29: Added conditional current-contract checks for stored procedures after interface changes, read-back guidance for consequential writes, and explicit turn/tool outcome checks for Agents API lifecycle events. Added synthetic evaluation cases and documented evidence limits; original source fingerprints remain unchanged."
+    "2026-11-29: Added conditional current-contract checks for stored procedures after interface changes, read-back guidance for consequential writes, and explicit turn/tool outcome checks for Agents API lifecycle events. Added synthetic evaluation cases and documented evidence limits; original source fingerprints remain unchanged.",
+    "2026-12-08: Added a scoped check of dependent learning artifacts and ordinary reuse after an authorized record change, with supporting evidence and a synthetic case. Original source fingerprints are unchanged."
   ],
   "source_sha256": {
     "SKILL.md": "3e708e6bef0483e6a567e089651a8fb47f94a75b30ee13006794094a27332e41",

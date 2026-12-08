@@ -98,3 +98,10 @@ The disposition rules now expose conditions, actions, and uncertainty fallbacks.
 ## Remaining uncertainty and refresh triggers
 
 No universal optimal length, file architecture, authorship rule, or compression percentage is established. These studies measure different things and cannot be combined into one effect estimate. Real monorepos, native loaders, long sessions, and difficult semantic constraints remain outside the local trials. Refresh the affected rule when a loader changes, a reference breaks, a constraint changes, or task traces show a concrete failure; no schedule is created.
+
+
+## V3 decision refinement
+
+The audit/edit boundary makes the existing audit contract explicit. The description excludes ordinary tasks that only consume repository instructions. These are authoring decisions, not empirical discovery claims.
+
+[When Instruction Files Go Stale](https://arxiv.org/html/2611.09802v1) (November 6, 2026, reviewed November 15) compares stale, corrected and removed guidance across 22 tasks and 732 trajectories involving three historical stale instructions. Agents often attempted the obsolete test command, while aggregate task success obscured some failed checks and extra work. The tasks did not exercise the stale location. The narrow implication for a changed check command is to verify that it selected the intended checks before treating its result as evidence. The paper does not establish that every stale reference affects every task. T4 specifies the expected response when a command can succeed without selecting the intended tests.

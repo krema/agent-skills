@@ -1,6 +1,6 @@
 # Evidence and design decisions
 
-Reviewed through 2026-10-17. Revision 4. Intended use: agent-authored human onboarding, architecture explanations, task guides, and supporting lookup material in ordinary Markdown repositories. Independent synthesis of Diátaxis, Google, and Canonical; not an official package from those organizations. Required instructions are included locally as original paraphrases; upstream websites and their publishing stacks are not runtime dependencies.
+Evidence reviewed through 2026-10-17. Package revision 5 clarifies discovery and links drift reviews to the existing E09 guidance. Intended use: agent-authored human onboarding, architecture explanations, task guides, and supporting lookup material in ordinary Markdown repositories. Independent synthesis of Diátaxis, Google, and Canonical; not an official package from those organizations. Required instructions are included locally as original paraphrases; upstream websites and their publishing stacks are not runtime dependencies.
 
 ## Coverage and search limits
 

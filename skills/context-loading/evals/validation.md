@@ -94,3 +94,17 @@ E26 adds bounded direct loading evidence; operational instructions and the evide
 E27 adds provisional evidence for existing shared-guidance and conditional-loading decisions. Author review checked that the evidence does not turn a jointly trained architecture into a universal instruction-layout rule. Operational instructions, synthesis conclusions, fixtures and dependencies remain unchanged. Historical execution trials were not rerun; no new behavior or performance improvement is claimed.
 
 Restricted frontmatter, source identity, relative links and containment, UTF-8 readability, symlink absence and private-path/credential patterns were checked. The rebuilt ZIP passed exact inventory, CRC, temporary extraction and complete SHA-256 equality. Canonical installation staging changes only the frontmatter name and first heading; all remaining bytes match the source. The official validator was not rerun; its previously recorded dependency limitation remains. These are author and structural checks, not a new runtime trial.
+
+
+## December 2 authoring review
+
+The entrypoint now states its activation boundary in the description, orders the workflow, and distinguishes missing guidance from guidance that was read and then ignored. The author walked through case D with the expected outcome visible and checked the read-but-ignored branch against the existing trace review. Missing prerequisites still block the dependent action. A trace showing that the prerequisite was read sends the review toward instruction-following and execution. This review did not execute either scenario with a fresh agent or measure activation accuracy.
+
+Both package layouts passed the metadata validator and relative link checks. The research archive passed inventory, CRC, temporary extraction and SHA-256 checks. The curated package retains its provenance, wording adjustment and evaluation fixtures. Earlier execution trials remain historical.
+
+
+## December 8 evidence refresh
+
+E28 adds bounded counterevidence for tool discovery. The author reviewed the existing case B trace criteria and comparative effectiveness protocol against the distinction between discovery, schema loading and grounded task success. The existing operational instructions and evaluation cases already cover these checks. No independent execution or effectiveness comparison was run.
+
+The metadata validator passed for both source layouts. Relative resources, containment, inventory and privacy patterns were checked. The research ZIP passed CRC, exact inventory, temporary extraction and full hash comparison. Curated provenance and the previous wording adaptation were preserved.

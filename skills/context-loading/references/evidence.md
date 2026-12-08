@@ -187,6 +187,12 @@ Source: Hong et al., [STRIDE](https://arxiv.org/pdf/2611.28907v1), v1 November 2
 
 Provisional primary preprint: a trained Qwen3 policy combines persistent strategy, a tactic menu, explicit retrieval, event-level feedback and skill-bank evolution on ALFWorld and WebShop. Removing strategy from the trained 4B policy hurts success more than removing tactics. Training-time ablations also show that access to tactics alone does not reproduce the complete system's result. These interventions measure dependence within a jointly trained system, not the isolated effect of moving arbitrary instructions into files. Analyst labels are not independent human judgments; action rounds and training steps are not total tokens or wall-clock cost. Implication: supports the existing separation of shared guidance and conditional prerequisites, without prescribing this hierarchy, training recipe or a retrieval threshold. E10 and E26 remain counterweights against universal performance claims. No new operational rule.
 
+## E28 — A deferred tool can remain undiscovered
+
+Source: Nama et al., [Harness Sensitivity Audit](https://arxiv.org/html/2612.06911v1), v1 submitted December 4, 2026. Accessed December 8. Reviewed the benchmark protocol, the registry intervention and limitations.
+
+Provisional primary evidence. On SOP-Bench with 30 look-alike tools added, keeping the ten best-matching tools immediately visible and deferring the rest did not establish equivalence to clean success rates in any of the three tested configurations. Agents rarely loaded a deferred tool they needed. The share of successes without supporting observations increased by 2.5–5.9 percentage points in the reported comparison. This result is bounded to that ranking, discovery interface, models and deterministic lookup benchmark. It neither measures live provider search nor supports a universal shortlist size. E11 describes a different discovery interface with reported benefits. Implication: in the existing tool evaluation, inspect whether needed tools were discovered and whether successful answers used their outputs. Compare against direct visibility for the same tasks before attributing a gain to deferral.
+
 ## Evidence to behavior
 
 The following rules are synthesis unless marked interface requirement. Tests refer to cases in the evaluation file; passing a case is not general validation.
@@ -199,7 +205,7 @@ The following rules are synthesis unless marked interface requirement. Tests ref
 | Ambiguous or cross-domain query → allow multiple candidates and expansion | E06/E07; inference | Exclusive routing loses recall | B, required-source coverage |
 | Empty or incomplete retrieval → diagnose, broaden, or full-source fallback | E06/E08; inference | Absence of results is not evidence of absence | B/D, failure-state reporting |
 | Global/exhaustive question → coverage plan rather than top-k completeness claim | E06; inference | Full context itself has E02/E04 limits | B, enumerate known source set |
-| Deferred tool selected → load schema before invocation | E11 interface pattern | Host protocol differs | B, trace/schema correctness |
+| Deferred tool selected → load schema before invocation | E11 interface pattern and E28 counterevidence | Host protocol and discovery recall differ | B, discovery trace/schema correctness |
 | External content selected → keep authority and access boundaries | E14/E18/E23 plus host requirements | Additional gates can also exclude permitted evidence | B/I, exposure and evidence-preservation checks |
 | Long task/compaction → retain source handles and completed actions | E03/E13/E22; inference | Re-reading may be necessary after change | E, no duplicated side effect |
 | Efficiency claim → matched quality and total-cost evaluation | E02/E06/E09/E10/E12/E13/E21/E26; synthesis | Tokens alone confound results | Comparative protocol |

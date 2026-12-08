@@ -1,5 +1,9 @@
 # Validation record
 
+## Research refresh 2026-12-08
+
+Added the conditional joint-constraint synthesis rule and case E. Existing A–D execution results below apply to the earlier revision only. The new case has not been run as an independent behavioral trial; structural checks and author review do not establish effectiveness.
+
 Date: 2026-10-26. Status: structurally validated and independently exercised on four synthetic architecture-decision tasks. Production migrations, runtime worker orchestration, and downstream performance improvement remain untested.
 
 ## Revision and environment

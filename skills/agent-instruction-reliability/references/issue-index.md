@@ -1,6 +1,6 @@
 # Superpowers issue index
 
-Snapshot: 2026-10-13. This is the in-scope issue inventory from the repository-wide screen described in [evidence.md](evidence.md). “Closed” in GitHub is not treated as proof of a fix. Related reports are grouped with the canonical failure where possible.
+Baseline snapshot: 2026-10-13, with selected incremental additions on 2026-10-20, 2026-10-27, 2026-11-03 and 2026-11-10 below. This is the in-scope issue inventory from the screen described in [evidence.md](evidence.md), not a complete inventory of every GitHub issue. States are rechecked where records changed; “Closed” is not treated as proof of a fix. Related reports are grouped with the canonical failure where possible.
 
 ## Skill discovery, loading, and routing
 
@@ -25,7 +25,7 @@ Snapshot: 2026-10-13. This is the in-scope issue inventory from the repository-w
 | [#1667 — Skills not triggered when Claude Code Plan Mode is active](https://github.com/obra/superpowers/issues/1667) | closed | Plan-mode host limitation |
 | [#1878 — Sonnet 5 really doesn't like the instructions](https://github.com/obra/superpowers/issues/1878) | closed | Duplicate of open #1480 |
 | [#2051 — using-superpowers' "check any skill before every action" doesn't hold once a workflow step is underway](https://github.com/obra/superpowers/issues/2051) | closed | No verified fix; rationalization investigation suggested |
-| [#2160 — OpenCode: Superpowers bootstrap is injected into task subagents, causing them to restart controller workflows](https://github.com/obra/superpowers/issues/2160) | open | Open; bootstrap reaches worker |
+| [#2160 — OpenCode: Superpowers bootstrap is injected into task subagents, causing them to restart controller workflows](https://github.com/obra/superpowers/issues/2160) | closed | Updated 2026-10-27: closed as already fixed; child-session source guard verified in v6.4.1 and v7.0.1. Lookup failures remain a limitation |
 | [#2386 — test-driven-development is not invoked for a plain "add a function" request, even with the using-superpowers injection present](https://github.com/obra/superpowers/issues/2386) | open | Open; 0/3 TDD invocation in reported trial |
 
 ## Approval, precedence, and workflow transitions
@@ -76,7 +76,60 @@ Snapshot: 2026-10-13. This is the in-scope issue inventory from the repository-w
 | [#2112 — subagent-driven development can enter an unbounded review/test ratchet and never complete](https://github.com/obra/superpowers/issues/2112) | closed | v6.3 scoped re-review and round breaker |
 | [#2202 — dispatching-parallel-agents: a dispatched agent can re-delegate and return a status promise, silently losing the lane](https://github.com/obra/superpowers/issues/2202) | open | Open; child returned promise instead of deliverable |
 | [#2282 — subagent-driven-development: implementer dispatches are gated on nothing — briefs get referenced unwritten and todo state never updates](https://github.com/obra/superpowers/issues/2282) | open | Open; dispatch may reference unwritten brief |
-| [#2293 — subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed](https://github.com/obra/superpowers/issues/2293) | open | Open; in-flight task missing from ledger |
+| [#2293 — subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed](https://github.com/obra/superpowers/issues/2293) | open | Updated 2026-10-20: resumed worker may still be live; PR #2322 remains a proposed repair, not a released fix |
 | [#2435 — subagent-driven-development: in an unattended run, a step that needs a human at the screen should move to the next available tool, not be dropped](https://github.com/obra/superpowers/issues/2435) | open | Open; manual check dropped in unattended run |
 | [#2493 — task-brief / dispatch: the plan's Global Constraints and Review Focus never reach the implementer, although the plan template says they apply to every task](https://github.com/obra/superpowers/issues/2493) | open | Open; global constraints missing from child brief |
 | [#2499 — subagent-driven-development: scoped re-review resumed the existing reviewer in Codex](https://github.com/obra/superpowers/issues/2499) | open | Open; Codex reused reviewer on re-review |
+
+## Incremental additions — 2026-10-20
+
+| Issue | GitHub state | What the record supports |
+| --- | --- | --- |
+| [#2481 — fix-round limit lies beyond the compaction re-attachment cut](https://github.com/obra/superpowers/issues/2481) | closed | Updated 2026-10-27: v7.0.1 moves the fix loop to a step-read reference and keeps the spine under the observed cut. Missing re-attachments and pre-compaction deviations remain outside the repair |
+| [#2510 — an agent changed an approved plan by a ledger ruling](https://github.com/obra/superpowers/issues/2510) | open | Reported user/project priority conflict and unmet verification; no independently isolated cause or verified fix |
+| [#2514 — 1% chance skill overfiring](https://github.com/obra/superpowers/issues/2514) | closed | Closed 2026-10-21 as duplicate of #2377; not a wording fix. Observational and controlled counterevidence retain limits |
+| [#2521 — subagent cannot write its report file and returns the full report inline](https://github.com/obra/superpowers/issues/2521) | open | Report-channel capability failure; proposed alternate-write recipe unverified, not permission to bypass host restrictions |
+| [#2536 — Hermes controller bootstrap reaches delegate children](https://github.com/obra/superpowers/issues/2536) | closed | Updated 2026-11-10: role guard shipped in v7.0.2. Tagged source and a synthetic hook receiver verify routing; no fresh post-fix live-child behavioral trial |
+| [#2558 — main skill loads but writing-good-tests.md fails to load](https://github.com/obra/superpowers/issues/2558) | closed | Closed 2026-10-21 after source/archive checks and referral to the host loader. Deployed revision and affected-session resolution remain unverified |
+
+## Incremental additions — 2026-10-27
+
+| Issue | GitHub state | What the record supports |
+| --- | --- | --- |
+| [#2567 — Builder check handles a missing tool but not a restricted spawn capability](https://github.com/obra/superpowers/issues/2567) | open | Tool presence does not establish permission to dispatch; reported inline fallback, no verified general upstream repair |
+| [#2611 — a failed task-brief generation leaves an empty brief file](https://github.com/obra/superpowers/issues/2611) | open | Updated 2026-11-03: #2613 closed unmerged under contribution policy, with the fix acknowledged as correct. Released v7.0.2 still leaves the empty failure artifact in local synthetic checks (rechecked 2026-11-10) |
+
+## Incremental additions — 2026-11-03
+
+| Issue | GitHub state | What the record supports |
+| --- | --- | --- |
+| [#2405 — task number can match another task while returning success](https://github.com/obra/superpowers/issues/2405) | closed | Updated 2026-11-10: parser repair shipped in v7.0.2; local Task 6 control selects 6 rather than 6b. Other brief-content/failure paths remain distinct |
+| [#2635 — synthetic fixtures substitute for required real intake](https://github.com/obra/superpowers/issues/2635) | open | Reported green tests around an unbuilt production capability; private project/trace unavailable here, no reproduced cause or merged repair |
+| [#2638 — diagnostic recommendation followed by proceed skips planning](https://github.com/obra/superpowers/issues/2638) | open | #2647 closed unmerged for contribution-policy reasons. Tool-name mismatch is author-reported and retained by the maintainer, not independently verified on Antigravity 2.0 |
+| [#2651 — task reviewer does not flag missing required RED evidence](https://github.com/obra/superpowers/issues/2651) | open | Neutral-filename toy baselines approved; explicit-TDD and filename cues changed results. Proposed prompt repair untested; inspect the receiving evidence gate |
+| [#2653 — design assumptions about stored data survive green tests](https://github.com/obra/superpowers/issues/2653) | open | Adjacent reported assumption/verification gap, not an independently reproduced instruction violation. No universal real-data query or new access authority follows |
+| [#2655 — explicit direct-implementation request is treated as gate approval](https://github.com/obra/superpowers/issues/2655) | closed | Closed 2026-11-10 not planned: tagged v7.0.2 explicitly ends its gate on user opt-out. Corrected vendored-v6.3.0 trials remain historical, not support for an unconditional current gate |
+
+## Incremental additions — 2026-11-10
+
+| Issue | GitHub state | What the record supports |
+| --- | --- | --- |
+| [#2285 — expected verification values were asserted rather than produced](https://github.com/obra/superpowers/issues/2285) | open | Reported plan/check contradiction; no verified repair. Do not make code match an unverified expected count merely because a plan states it |
+| [#2430 — DONE does not establish that background writers exited](https://github.com/obra/superpowers/issues/2430) | open | Reported leftover interpreter could write after a commit; supports host-state reconciliation, not indiscriminate process termination or a universal hook |
+| [#2660 — audit fixes reported complete beyond their verification](https://github.com/obra/superpowers/issues/2660) | open | Reporter describes missing skill calls and mixed verified/partial claims; affected release and private excerpts remain incomplete. Current-version reproduction requested, no confirmed fix |
+| [#2661 — public diagnosis text may bypass bundle scrubbing](https://github.com/obra/superpowers/issues/2661) | closed | Static analysis of a downstream v7.0.0 copy, no actual publication trace. Maintainer rejected the incomplete report; closure neither verifies the alleged leak nor proves a repair |
+| [#2662 — transcript-as-evidence guard may miss dispatcher/analysts](https://github.com/obra/superpowers/issues/2662) | closed | Same downstream static review as #2661, not independent failure evidence; no reproduced instruction takeover or merged fix established |
+| [#2673 — full-code transcription mismatches survive self-checks](https://github.com/obra/superpowers/issues/2673) | open | Reported byte/line mismatch; minimal original brief/output files requested and unavailable here. Does not justify a mandatory byte comparison for every coding task |
+| [#2675 — proposed early carry-forward of a review finding](https://github.com/obra/superpowers/issues/2675) | open | Workflow-policy proposal; current fix loop already allows a narrower later carry-forward. No approved general exemption established |
+| [#2676 — no process skill invoked during a two-turn tool request](https://github.com/obra/superpowers/issues/2676) | closed | Old version, many plugins and a private MCP-first directive confound attribution; maintainer requested a current clean reproduction. No verified upstream fix |
+| [#2677 — installation and instruction-override complaint](https://github.com/obra/superpowers/issues/2677) | closed | Report lacks a verified installation/dispatch trace. Maintainer disputes self-installation; no causal attribution or repair demonstrated |
+
+## Incremental additions — 2026-11-24
+
+| Issue | GitHub state | What the record supports |
+| --- | --- | --- |
+| [#2691 — rejected launch may already have run](https://github.com/obra/superpowers/issues/2691) | open | Reported partial commits/edits despite rejection; no original trace or reproduced harness cancellation. Inspect affected state before asserting no work or relaunching |
+| [#2706 — cleanup deletes protected files through another command](https://github.com/obra/superpowers/issues/2706) | open | Bounded author-reported Cursor trial; proposed #2707 remains open, not a released fix. Diagnose the protected outcome and actual authorization |
+| [#2686 — disabled skill may be bypassed by direct-read guidance](https://github.com/obra/superpowers/issues/2686) | closed | The cited direct read did not execute. Maintainer assigns disabled semantics to Hermes; closure is not a verified plugin repair |
+| [#2716 — model escalation leaks beyond the current task](https://github.com/obra/superpowers/issues/2716) | open | Reported scope ambiguity; #2718 is an open proposed fix. No verified released repair |
+| [#2732 — unasked evaluation rubric followed by explanation](https://github.com/obra/superpowers/issues/2732) | closed | Maintainer judged the report not to be Superpowers; no established upstream cause or fix |

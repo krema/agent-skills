@@ -1,6 +1,26 @@
 # Actual validation and limitations
 
-## Current revision — 2026-11-29
+## Current revision — 2026-12-08
+
+R16 adds 25 fully read PDF pages, including methods, results, discussion, the embedded supplement and bibliography. Figures, tables and formulas were inspected on the rendered PDF. Coverage totals 395 pages across 16 version records. The original snapshot and prior refresh reading records are preserved.
+
+Checks cover the package metadata, relative resources, source and case IDs, PDF hashes, prior snapshot, privacy projection and unchanged helper behavior. Nine helper tests run in each package and after relocating it. Skill authoring guidance applies to the existing numbered procedures and conditional references. Existing nested appraisals, the evaluation directory and README retain their contracts.
+
+A37 received author walkthrough with the rubric visible. A known-answer invoice tests the shared rate input and the comparison first aligns rounding definitions. This does not establish agent followability or measured efficacy. No source experiment was reproduced. The local integration remains optional in the research source and is excluded from the curated package. The targeted evidence screening remains partial.
+
+## Previous revision — 2026-12-02
+
+R15 adds 12 fully read PDF pages, including methods, results, limitations, footnotes and bibliography; no embedded appendix. Both figures, all seven tables, formulas and the listing were visually inspected on pages3–7. The PDF was retrieved2026-11-29 and read2026-12-02; its primary submission page still exposes v1. Post-snapshot coverage is 370 pages across fifteen version records: twelve additional unique papers and three revisions. All43 original immutable files and all fourteen earlier refresh appraisals/reading records retain exact bytes/content.
+
+The requested authoring workflow's metadata validator passes. Existing numbered lifecycle steps, conditional references, templates, failure handling and resource contracts are retained. The generic new-skill template is adapted to the existing package: historical nested appraisals, its evaluation directory and existing README are preserved. This does not claim unchanged conformance with every new-skill layout preference. Structural checks cover identity/metadata, all relative resources, known source/decision/case IDs, PDF hashes/reading records, retained history and absence of private paths/prompts. The new twelve-page extraction is checked for nonempty complete pages. Existing helper tests execute nine methods in place and nine after relocating each complete package; test results do not establish agent followability.
+
+A35/A36 receive an author walkthrough with visible rubrics: an accepted workaround is rechecked against actual acceptance, ordinary unspecified choices remain possible, advisory framing stays transparent, real authorized revisions remain valid, and diagnostic reports do not replace behavioral checks. The transparent adaptation differs from R15's fictitious maintainer-origin framing; its efficacy and later trust effects are unmeasured. No fresh-agent execution, source benchmark, model/API intervention, production control or human study is performed. No new runtime helper or dependency is introduced. Earlier Git and installer fixtures remain dated results rather than new trials.
+
+The research package and curated distributable are checked separately. Reconciliation preserves the complete pre-existing privacy transformation, including its excluded local integration material. Full source/curated backups and SHA-256 inventories remain outside portable packages. No installation or publication is part of this validation. Original37 coverage and its historical validation remain unchanged; preserved curation differences are not source-reading changes.
+
+R15's limited repeats, incomplete setup/pricing detail, self-reported timing, report-only model annotations, selected subgroup harm and unmeasured origin-framing effects constrain transfer. Bulk known/queued revision metadata is inaccessible with HTTP403; a limited primary-page check does not establish complete freshness. Other manuscripts/revisions and artifacts remain open, with the last complete screening watermark unchanged at2026-10-15. Original P26 raster/P34 external-supplement limits persist.
+
+## Previous revision — 2026-11-29
 
 R14 adds 22 fully read PDF pages, including methods, results, limitations, footnotes, bibliography and Appendices A–T. All six figures and principal equations were visually inspected, with additional correction/coverage table checks. The wide historical Table3 was reread after a truncated display. Post-snapshot coverage is 358 pages across fourteen version records: eleven additional unique papers and three revisions. All 43 immutable original files and all thirteen earlier refresh appraisals/reading records retain exact bytes/content. The new pilot guidance distinguishes eligible stop/select replay, behavior-changing interventions, stopping cost, later selection and actual scored/delivered artifact definitions.
 

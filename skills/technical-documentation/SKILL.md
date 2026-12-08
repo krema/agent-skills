@@ -15,7 +15,7 @@ Inspect the existing entry point, relevant guides, and authoritative project evi
 
 When audiences differ in task-specific knowledge, offer a guided first path and direct access for readers who already meet its prerequisites. Do not infer product familiarity from seniority or job title. Keep essential access requirements and correctness checks on both paths. This is a conditional design recommendation, not a proven improvement for every team; avoid extra routes when one coherent guide serves the audience.
 
-For a rewrite, load [migration and maintenance](references/maintenance.md). Preserve unique operational knowledge and required notices in a recoverable source before removing old files. Verify facts against current configuration, supported commands, tests, or maintainers; do not trust old prose merely because it is detailed. Keep uncertain behavior and inferred rationale visibly qualified.
+For a rewrite, load [migration and maintenance](references/maintenance.md). Preserve unique operational knowledge and required notices in a recoverable source before removing old files. For a review or update prompted by suspected drift, read the living documentation guidance in the same reference even when no rewrite is requested. Verify facts against current configuration, supported commands, tests, or maintainers; do not trust old prose merely because it is detailed. Keep uncertain behavior and inferred rationale visibly qualified.
 
 ## Step 2: Choose the kind of help
 
