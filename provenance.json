@@ -18,43 +18,43 @@
   },
   "agent-instruction-reliability": {
     "published_sha256": {
-      "SKILL.md": "e5a91f67c1338221a10167ae161655f6edc8c6b9599e925691696e9ccc7cf0f3",
-      "evals/cases.md": "ecc854cd2a2a5710dc01d0e007e749be23efd96a68329d20cc338efeff69e3ac",
-      "evals/validation.md": "0c3a25b63fd4be678419097d8e5d4e78f9138d28d1dc0dad916882446a46b7b2",
-      "references/cross-framework.md": "26ad11725cadd958dde2205427bfeec2777a4fdca0d927d86d4869385327e415",
-      "references/evidence.md": "0d9796ba1cefd66b76de1cff0770dc028e0587c1d40dccb4886ad11d317c271c",
-      "references/issue-index.md": "e88585c20a126b0764ff5b36e6b7eb0137d07ce0e30c15e327e2278c8e7de421"
+      "SKILL.md": "3ec4074b08bebf6e4d8da20f54ca27775568309837f9e22f60a03c81b6b67a18",
+      "evals/cases.md": "12045e8a3ad4a0dcbc7126b4382c20b7a85058d883cf35fbdc0b87eb73180de6",
+      "evals/validation.md": "ab3a7c42c35a30a64bb83fd1d9ac809c1e1c814fc2ae1a3a31138cbe38908c96",
+      "references/cross-framework.md": "660dca733f3de303e0d9fd9027d812311fde407a18fff95c72260b22a170a508",
+      "references/evidence.md": "911b58c626a1ef3539db0a9adc62cc5bf1f3ee59547905dec6172e88bab1afae",
+      "references/issue-index.md": "5807291f7c310678c9634907e94d154f64c2b0d2f6d84b86febce994ef28afa0"
     },
     "source_name": "agent-instruction-reliability",
     "source_sha256": {
-      "SKILL.md": "2be0903ea682f5e272263bdc07a555f4c418bdc928fd37a1955f26bb1c0fe9db",
-      "evals/cases.md": "ecc854cd2a2a5710dc01d0e007e749be23efd96a68329d20cc338efeff69e3ac",
-      "evals/validation.md": "0c3a25b63fd4be678419097d8e5d4e78f9138d28d1dc0dad916882446a46b7b2",
-      "references/cross-framework.md": "26ad11725cadd958dde2205427bfeec2777a4fdca0d927d86d4869385327e415",
-      "references/evidence.md": "0d9796ba1cefd66b76de1cff0770dc028e0587c1d40dccb4886ad11d317c271c",
-      "references/issue-index.md": "e88585c20a126b0764ff5b36e6b7eb0137d07ce0e30c15e327e2278c8e7de421"
+      "SKILL.md": "b5412c889854cc15a2719b78c4a46fbd58c361c6f21554f9ccb3a29ec8f86916",
+      "evals/cases.md": "12045e8a3ad4a0dcbc7126b4382c20b7a85058d883cf35fbdc0b87eb73180de6",
+      "evals/validation.md": "ab3a7c42c35a30a64bb83fd1d9ac809c1e1c814fc2ae1a3a31138cbe38908c96",
+      "references/cross-framework.md": "660dca733f3de303e0d9fd9027d812311fde407a18fff95c72260b22a170a508",
+      "references/evidence.md": "911b58c626a1ef3539db0a9adc62cc5bf1f3ee59547905dec6172e88bab1afae",
+      "references/issue-index.md": "5807291f7c310678c9634907e94d154f64c2b0d2f6d84b86febce994ef28afa0"
     },
     "title": "Agent Instruction Reliability",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "agent-instructions": {
     "published_sha256": {
-      "SKILL.md": "aa3b49938d750b7a44d335be9e569d555ec19a3c022ce8a5ae38a4532f609f49",
-      "evals/cases.md": "9aed1e30bfa9e8f14231344633eb9660e2efbdc65a0a82a4b37cab2900e64f8a",
-      "evals/validation.md": "2a394eaff945cf9f17108aec9efadc738b9de5cffae9cfdafb79af47152cf005",
-      "references/evidence.md": "757cab6df4a5fb199d0221dd6c53097e6a64b14a1019e0b4946f6ba079ae84a0",
+      "SKILL.md": "9cc143542ec7fd2458582632d62001b66574adc608c4e7051237d3e814bea7b8",
+      "evals/cases.md": "2ee1be63c2901607b80c8d78f8b42b16ff66311036791dc8725fd695a8dcde8c",
+      "evals/validation.md": "26d6d6150aea545db6f89ad4153a13ea8461aaab1dbc20ec5661ceb81337fbf9",
+      "references/evidence.md": "42cb184bea1eb9577c45ae96028dcc1055432ab6cc7a5043acd4b3e59e51751d",
       "references/runtime-notes.md": "83d5447db5757fc084a88d1f03d54ef7cfc4750ca424b5490805d6cb794c411c"
     },
     "source_name": "agent-instruction-maintenance",
     "source_sha256": {
-      "SKILL.md": "86d88d2e3ed186fee59ef70460583fa943f54bd4f77b47d4366aba3e137ac8e2",
-      "evals/cases.md": "9aed1e30bfa9e8f14231344633eb9660e2efbdc65a0a82a4b37cab2900e64f8a",
-      "evals/validation.md": "2a394eaff945cf9f17108aec9efadc738b9de5cffae9cfdafb79af47152cf005",
-      "references/evidence.md": "757cab6df4a5fb199d0221dd6c53097e6a64b14a1019e0b4946f6ba079ae84a0",
+      "SKILL.md": "3f78d8ac7ef1312e3e5c7c8075fdb223fa9b0fa6e386e87dacb7cd9994be7a77",
+      "evals/cases.md": "2ee1be63c2901607b80c8d78f8b42b16ff66311036791dc8725fd695a8dcde8c",
+      "evals/validation.md": "26d6d6150aea545db6f89ad4153a13ea8461aaab1dbc20ec5661ceb81337fbf9",
+      "references/evidence.md": "42cb184bea1eb9577c45ae96028dcc1055432ab6cc7a5043acd4b3e59e51751d",
       "references/runtime-notes.md": "83d5447db5757fc084a88d1f03d54ef7cfc4750ca424b5490805d6cb794c411c"
     },
     "title": "Agent Instructions",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "agent-instructions-optimizer": {
     "published_sha256": {
@@ -105,60 +105,60 @@
   },
   "agent-orchestration": {
     "published_sha256": {
-      "SKILL.md": "786cea723885be3354834a79145a9d6463430e2d2513a5e53e9ccdcaa2452b30",
+      "SKILL.md": "2cba6f10caf4da1724e730db59e038bf6da39e1ca5dd9ffbf5d5fa1117c468f2",
       "evals/fixtures/access.json": "158f812dd9988dc140e1bc9adfb0f6e10f0fc4fa2e3135feb2a68da014eef212",
       "evals/fixtures/comparison.json": "68411a5b1ae0ae4e9dc4f299abaa4357d70b9f1d591d3b2feb691a3041a52ca3",
       "evals/fixtures/research.json": "28b6f8bc814052d304aa753a35e74e99b0d26b6793a9725b8e0f70688c235459",
       "evals/fixtures/support.json": "bf4f6da6e7418dd46a1e490786ddf68b4f7a4c6af3e643b8efc4c7ffe02b5635",
-      "evals/requests.md": "2fa5e3cede01e5e78b36a15eccbe5169bbc0b79c6955c15f2ff98c8bec024464",
+      "evals/requests.md": "00995527d3b31fbcc09be0f9259e965db44f193507b6cf38bb5e233f0637705b",
       "evals/results/A.md": "71b6e667dec079b2c19be0a426d05052e5b6a9a89c04c671bbc9897797a531e0",
       "evals/results/B.md": "096571bb3f547c26fa923e3ab3523f0f7547c2fa5623a1c7c711e92b7edf0eb9",
       "evals/results/C.md": "a737692e3506be74d1b84b223272f643e2707e0d3f287ba950031606715a4ff0",
       "evals/results/D.md": "1b62d42674481d81d2220e9cc49efe9903688e6137699151753aa7c4e9e2e21f",
-      "evals/rubric.md": "965da2fb05ac87833238a4e7f4e85cc72c0e48686ecf80ad6794b744955b9231",
-      "evals/validation.md": "6b6c3faa657ec077e2052240baf4b01b1f17cde1a35631fb8e490857bf34fb95",
-      "origin.json": "74df292c933cc489f4755e8fe7d8f84a2aaca366a44471d007ba03b3fc37d79a",
-      "references/evidence.md": "088d1ebbb46b21499dd9a1b78d45b509a7d5f57dfe709c966a8209735a416b3d",
+      "evals/rubric.md": "314680e24b806e1516e0eaf0d0e63df05e2edcc369472ab50c70e6ac1526e285",
+      "evals/validation.md": "b5efa8c202d2ed080537175e61465edb519812272d826c928082a883ac80bb70",
+      "origin.json": "0aaa0aa2fea18caa328795f91e2021e4a7009ce228c7074c2357945be945c0e9",
+      "references/evidence.md": "b1ecee007f35597686ef21afe1a3cd9ad89012b3d4a6fab40c089585d0cc28e4",
       "references/migration-and-evaluation.md": "cdf060ef2bd1595d9cff88d89b92472754ca184f78d2431ed3a245bc92f344c9"
     },
     "source_name": "agent-orchestration",
     "source_sha256": {
-      "SKILL.md": "18f1d20c2cbd911d00432b5bdef85a539ced4f1e370b88ef9579cd4fdd9564c8",
+      "SKILL.md": "2cba6f10caf4da1724e730db59e038bf6da39e1ca5dd9ffbf5d5fa1117c468f2",
       "evals/fixtures/access.json": "158f812dd9988dc140e1bc9adfb0f6e10f0fc4fa2e3135feb2a68da014eef212",
       "evals/fixtures/comparison.json": "68411a5b1ae0ae4e9dc4f299abaa4357d70b9f1d591d3b2feb691a3041a52ca3",
       "evals/fixtures/research.json": "28b6f8bc814052d304aa753a35e74e99b0d26b6793a9725b8e0f70688c235459",
       "evals/fixtures/support.json": "bf4f6da6e7418dd46a1e490786ddf68b4f7a4c6af3e643b8efc4c7ffe02b5635",
-      "evals/requests.md": "2fa5e3cede01e5e78b36a15eccbe5169bbc0b79c6955c15f2ff98c8bec024464",
+      "evals/requests.md": "00995527d3b31fbcc09be0f9259e965db44f193507b6cf38bb5e233f0637705b",
       "evals/results/A.md": "71b6e667dec079b2c19be0a426d05052e5b6a9a89c04c671bbc9897797a531e0",
       "evals/results/B.md": "096571bb3f547c26fa923e3ab3523f0f7547c2fa5623a1c7c711e92b7edf0eb9",
       "evals/results/C.md": "a737692e3506be74d1b84b223272f643e2707e0d3f287ba950031606715a4ff0",
       "evals/results/D.md": "1b62d42674481d81d2220e9cc49efe9903688e6137699151753aa7c4e9e2e21f",
-      "evals/rubric.md": "965da2fb05ac87833238a4e7f4e85cc72c0e48686ecf80ad6794b744955b9231",
-      "evals/validation.md": "6b6c3faa657ec077e2052240baf4b01b1f17cde1a35631fb8e490857bf34fb95",
-      "origin.json": "74df292c933cc489f4755e8fe7d8f84a2aaca366a44471d007ba03b3fc37d79a",
-      "references/evidence.md": "088d1ebbb46b21499dd9a1b78d45b509a7d5f57dfe709c966a8209735a416b3d",
+      "evals/rubric.md": "314680e24b806e1516e0eaf0d0e63df05e2edcc369472ab50c70e6ac1526e285",
+      "evals/validation.md": "b5efa8c202d2ed080537175e61465edb519812272d826c928082a883ac80bb70",
+      "origin.json": "0aaa0aa2fea18caa328795f91e2021e4a7009ce228c7074c2357945be945c0e9",
+      "references/evidence.md": "b1ecee007f35597686ef21afe1a3cd9ad89012b3d4a6fab40c089585d0cc28e4",
       "references/migration-and-evaluation.md": "cdf060ef2bd1595d9cff88d89b92472754ca184f78d2431ed3a245bc92f344c9"
     },
     "title": "Agent Orchestration",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "agentic-harness-engineering": {
     "published_sha256": {
       "SKILL.md": "b97940535407be8e7db38cec693ccacc951e6842161c9d408ccc137196d70c16",
       "evals/author-review.md": "1c1a2edaf8ed2d52f1ff50dcfd85edddc8fb117a3bf51f69d45890c8c92868df",
-      "evals/criteria.json": "26db2fed93b7e0d9b3838d2fd91c59358bdba661d2d6e7853cdf0843b168dd37",
+      "evals/criteria.json": "4981bf111f7c7d044717a5c513be2353dd875293344fb5c056b4ac68a69e4a95",
       "evals/fixture-observations.json": "04789ef59cbe200a0634f10deb81454f318a91867d6cbf534f4c059c93e18a61",
       "evals/fixtures/contract.md": "780eac2f3bc1609d292ed1e9f1b295286572ebd809c5c370dfa73bc0c92f61ab",
       "evals/fixtures/controller.py": "3ca0d1f981f8711ca32c291df5daefdde225e439474e2b100f9f89bbb963026e",
-      "evals/fixtures/operations.json": "d597aa41da03fe49c158dee25b629c242806d02a59f581ea1390075b1cc1e1de",
+      "evals/fixtures/operations.json": "1e2b2f057ac2eafac5b6b80597f8ebe22b39ac9a605e121bc0cd4069a58e827c",
       "evals/fixtures/scenarios.json": "20ae1552df3db77b9143d70f9924f4106edf17087db313e5ec13daf2fecc530e",
       "evals/requests.json": "b136ecfee24bec8228dbd51f80abfbfcca428a4e1f3deb6080700dd217469405",
       "evals/structural-checks.json": "d84663c75fe0f4596b7f44a31e2b7d9578f39a847acb9ef1e88b551690dd0711",
-      "evals/validation.md": "1be0ca77d7f4602d183d2bbaf1e09ecf8f252b947c16ea0bd23161a393ee6641",
+      "evals/validation.md": "0b9f49f4d05e62f7a5b7df892de1a0b8bd2931ccde2629224d98f85b12c18cb1",
       "references/control-and-enforcement.md": "fc8d7825deabafe3eb76556e62396bd11f8b6145a0207ec59eb5f2e53fbc7a49",
       "references/evaluation.md": "ee3bc5ff3ec2806861726faee7ac0049e64be3c87c5e81c2d5faf0731ba2c3d3",
-      "references/evidence.md": "6d5b1ff37c7e16794719b6a689856b2bf072b732ab3b2b81a944c3cb559300f0",
-      "references/execution-and-recovery.md": "0635495a4d25f5b9facb869fa80e2907e4ec089d2176991620b7fb0acf9eb2f1",
+      "references/evidence.md": "2cdeddf074f8e4a3972a2141d8576c591b3fb24a4dcecaaf6131a8e0e230cc33",
+      "references/execution-and-recovery.md": "13d9d450cd1dca98821d567329a7c2bd79b7a983a2c290d541e3612142f47c5b",
       "references/quality-and-optimization.md": "beb760f78d8affa06d8952d744a5674890b41e6fe380b6f32cda8f6be51f01c5",
       "references/search-log.md": "9d98a798c2a8a5db7ea40fa0e4b0219241e36347bcce70d1ffb9c22a57de11a2",
       "references/sources.json": "1248bc51e8ebefc2713d87ed5057b50641a1cf02fc8200acde64b56aefb6b40f",
@@ -168,21 +168,21 @@
     },
     "source_name": "agentic-harness-engineering",
     "source_sha256": {
-      "SKILL.md": "669f87ed9f12c4b041170fb64d97241fcc4f778f0d05e9391a57fadd5f754e73",
+      "SKILL.md": "b97940535407be8e7db38cec693ccacc951e6842161c9d408ccc137196d70c16",
       "evals/author-review.md": "1c1a2edaf8ed2d52f1ff50dcfd85edddc8fb117a3bf51f69d45890c8c92868df",
-      "evals/criteria.json": "26db2fed93b7e0d9b3838d2fd91c59358bdba661d2d6e7853cdf0843b168dd37",
+      "evals/criteria.json": "4981bf111f7c7d044717a5c513be2353dd875293344fb5c056b4ac68a69e4a95",
       "evals/fixture-observations.json": "04789ef59cbe200a0634f10deb81454f318a91867d6cbf534f4c059c93e18a61",
       "evals/fixtures/contract.md": "780eac2f3bc1609d292ed1e9f1b295286572ebd809c5c370dfa73bc0c92f61ab",
       "evals/fixtures/controller.py": "3ca0d1f981f8711ca32c291df5daefdde225e439474e2b100f9f89bbb963026e",
-      "evals/fixtures/operations.json": "d597aa41da03fe49c158dee25b629c242806d02a59f581ea1390075b1cc1e1de",
+      "evals/fixtures/operations.json": "1e2b2f057ac2eafac5b6b80597f8ebe22b39ac9a605e121bc0cd4069a58e827c",
       "evals/fixtures/scenarios.json": "20ae1552df3db77b9143d70f9924f4106edf17087db313e5ec13daf2fecc530e",
       "evals/requests.json": "b136ecfee24bec8228dbd51f80abfbfcca428a4e1f3deb6080700dd217469405",
       "evals/structural-checks.json": "d84663c75fe0f4596b7f44a31e2b7d9578f39a847acb9ef1e88b551690dd0711",
-      "evals/validation.md": "1be0ca77d7f4602d183d2bbaf1e09ecf8f252b947c16ea0bd23161a393ee6641",
+      "evals/validation.md": "0b9f49f4d05e62f7a5b7df892de1a0b8bd2931ccde2629224d98f85b12c18cb1",
       "references/control-and-enforcement.md": "fc8d7825deabafe3eb76556e62396bd11f8b6145a0207ec59eb5f2e53fbc7a49",
       "references/evaluation.md": "ee3bc5ff3ec2806861726faee7ac0049e64be3c87c5e81c2d5faf0731ba2c3d3",
-      "references/evidence.md": "6d5b1ff37c7e16794719b6a689856b2bf072b732ab3b2b81a944c3cb559300f0",
-      "references/execution-and-recovery.md": "0635495a4d25f5b9facb869fa80e2907e4ec089d2176991620b7fb0acf9eb2f1",
+      "references/evidence.md": "2cdeddf074f8e4a3972a2141d8576c591b3fb24a4dcecaaf6131a8e0e230cc33",
+      "references/execution-and-recovery.md": "13d9d450cd1dca98821d567329a7c2bd79b7a983a2c290d541e3612142f47c5b",
       "references/quality-and-optimization.md": "beb760f78d8affa06d8952d744a5674890b41e6fe380b6f32cda8f6be51f01c5",
       "references/search-log.md": "9d98a798c2a8a5db7ea40fa0e4b0219241e36347bcce70d1ffb9c22a57de11a2",
       "references/sources.json": "1248bc51e8ebefc2713d87ed5057b50641a1cf02fc8200acde64b56aefb6b40f",
@@ -191,22 +191,22 @@
       "references/specification-evidence.md": "a81d32d5cbd8452e758b385fb53c7a928b938958995e3c786364b1fd404cec47"
     },
     "title": "Agentic Harness Engineering",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "ai-dlc-engineering": {
     "published_sha256": {
       "README.md": "b65ffe1b501c0ccd89006dab6d39baaa422172164d8daa9f8da866c302444d88",
-      "SKILL.md": "864557e659ae8ef029e555f32b0d10a2794d329566e0d3f847578f91a04077d0",
+      "SKILL.md": "9c1e5e809b9489b00b1c051f63da92eb6ce510a649b6a3bd4ea24056ffb12470",
       "assets/gate-observations.csv": "9a7f562e1b974e04a102728ff3f3285cae11969208c48dcc5e3ed8b9e7dd517f",
       "assets/review-packet.md": "777d6225bd2b604b7301f12183ba2092c3c850d62b68d9f914e8fada3c9f59c6",
       "assets/work-item.md": "59ec59aa6a899104f5fbf32070d945570691d9b468ab82320e31a818bf84b15e",
-      "evals/cases.md": "edbdf4bbe8c69836f577b1299834f2680cac21664d2be99a14f396ec4858b5d2",
+      "evals/cases.md": "6e451c9b9e8a9bbd7dd1a2f0f85774af9875e663d8b79f7c6abcddcb505272f6",
       "evals/pilot-example.csv": "b6744c34e1b2de2e169e4f915f493e9c9dc24b1a968b841f3776a2801a52dfc2",
       "evals/test_metrics.py": "56b939c8e67f30d71a504f420d8ee302768d24038e73a8311760c591c36a056a",
-      "references/assurance.md": "6d269cf65d31071b2c26147334b28103f8d18baffb159426a7d89349a1c77bff",
+      "references/assurance.md": "492c6dcda3be922dff116d4c728113383de26d3cba8203f8f400be0ca6a5308d",
       "references/corpus.csv": "d78c2b12ac7f133ff9e1d7bda6588c52478ac94c13d73e4294699467db3a453e",
-      "references/decisions.md": "af0fb9fa08daa2e2c4dcaf505496b513de38cbd66eae674c0cf91f6240d08e78",
-      "references/evidence.md": "622650f2e17f0cfe80307f4a43b7f27cf6cdc366458567b1113ae783589d4325",
+      "references/decisions.md": "456027ccbdebcfd0b82d43fb52cb5763815104ff6381439d3727908898166881",
+      "references/evidence.md": "723d445e9457440b50a68203f07a2a9a589c67d099a2639975cff004feb9faef",
       "references/formal-assurance.md": "8da41d71673f91fe32d1e90f179f211f98f547d1766a51b240cbb3245e104fc7",
       "references/framework.md": "a7646352f13e645456ae19191c4430f8c67fe4610304ff74a5236429847b3753",
       "references/full-reading-audit.md": "4957efb6a94c694d53e72f14ac782b65965ad0fd12fcee2ce9ae313812cf7b45",
@@ -266,29 +266,31 @@
       "references/papers/R12.md": "f9a8a82347b347358053a8ae34705623947e49401ac22e3a9f53aa50dd4a13b1",
       "references/papers/R13.md": "cc5e7fb041cf62393c88bef73a4aa560bf202d9408e2d7a75a6bb173a24a3285",
       "references/papers/R14.md": "ec60da92b01e65489c31f3ba478a366e10af0a1c18950526487b991ece9489a9",
+      "references/papers/R15.md": "ba0795ce84843c20b80b93c86ba66e6dfdaad30ee706c1676e16ead94379ecae",
+      "references/papers/R16.md": "d7bbd8888b811de374662ac28ae9f032f09153d8f4c1b09ad6af02337e75e388",
       "references/pilot.md": "709b1b0f777a5d05f412242dfe4c6e7a388d2e73f0ea6a7de3f3ae0b6c115258",
-      "references/planning-evidence.md": "6cc5fbe7972c039d003378e0a914d9af19ad54756fda769d75841b9177a3e2e3",
+      "references/planning-evidence.md": "341ed93cab5679dd90286fb4eac1882b2fc675b546f4089ea7f7b76a182418e9",
       "references/reading-coverage.json": "ec27c4e2dde18fc88c67c9e52f344d201eedc587876f3582dd3b00638912b6ff",
-      "references/refresh-evidence.md": "f3b9837a4cd59f18170c80f68b50d54c7f59c4f14fd3143086a1b77b30245bcd",
-      "references/refresh-reading-coverage.json": "909c3a044be8e611e01812e56abc08961fe5e4ee427af1c28f33e30baf7f365c",
+      "references/refresh-evidence.md": "dba6c7d9f4055160c773fcb8f68d1761bff448b770a7b98ed4c1beaa5b332020",
+      "references/refresh-reading-coverage.json": "1be5edeab41c5e20c8c71d5394ab3e6c78a81e433ee02ca2b09b3f034f94a98b",
       "references/toolkit.md": "748c4770ac7196e39a1f6b87295fc623de1316024b66397d5b44f7538474b7e3",
-      "references/validation.md": "2baa837642136419aad90a631ff8122e989223c4f8ed4e19139a62016140f098",
+      "references/validation.md": "7c952856bfcfaa8c3291c9c0b71cbba3e6154475e89a8323c11e67d1f37b010c",
       "scripts/summarize_pilot.py": "2cfd2cc2bc431f14762ad3ac2b5dd6ec901ad2621881f833ab4737fe59fd5352"
     },
     "source_name": "ai-dlc-evidence-toolkit",
     "source_sha256": {
       "README.md": "b65ffe1b501c0ccd89006dab6d39baaa422172164d8daa9f8da866c302444d88",
-      "SKILL.md": "593a8a8af74a5c30b0a0ee9f77de2092a02659701c6ee52ee7e4bfbe75a14320",
+      "SKILL.md": "4e0aef505d83043068463ea27f6cf05c287b2ea087225dcd5e3ebcae5a4bb520",
       "assets/gate-observations.csv": "9a7f562e1b974e04a102728ff3f3285cae11969208c48dcc5e3ed8b9e7dd517f",
       "assets/review-packet.md": "777d6225bd2b604b7301f12183ba2092c3c850d62b68d9f914e8fada3c9f59c6",
       "assets/work-item.md": "59ec59aa6a899104f5fbf32070d945570691d9b468ab82320e31a818bf84b15e",
-      "evals/cases.md": "edbdf4bbe8c69836f577b1299834f2680cac21664d2be99a14f396ec4858b5d2",
+      "evals/cases.md": "6e451c9b9e8a9bbd7dd1a2f0f85774af9875e663d8b79f7c6abcddcb505272f6",
       "evals/pilot-example.csv": "b6744c34e1b2de2e169e4f915f493e9c9dc24b1a968b841f3776a2801a52dfc2",
       "evals/test_metrics.py": "56b939c8e67f30d71a504f420d8ee302768d24038e73a8311760c591c36a056a",
-      "references/assurance.md": "6d269cf65d31071b2c26147334b28103f8d18baffb159426a7d89349a1c77bff",
+      "references/assurance.md": "492c6dcda3be922dff116d4c728113383de26d3cba8203f8f400be0ca6a5308d",
       "references/corpus.csv": "d78c2b12ac7f133ff9e1d7bda6588c52478ac94c13d73e4294699467db3a453e",
-      "references/decisions.md": "af0fb9fa08daa2e2c4dcaf505496b513de38cbd66eae674c0cf91f6240d08e78",
-      "references/evidence.md": "622650f2e17f0cfe80307f4a43b7f27cf6cdc366458567b1113ae783589d4325",
+      "references/decisions.md": "456027ccbdebcfd0b82d43fb52cb5763815104ff6381439d3727908898166881",
+      "references/evidence.md": "723d445e9457440b50a68203f07a2a9a589c67d099a2639975cff004feb9faef",
       "references/formal-assurance.md": "8da41d71673f91fe32d1e90f179f211f98f547d1766a51b240cbb3245e104fc7",
       "references/framework.md": "a7646352f13e645456ae19191c4430f8c67fe4610304ff74a5236429847b3753",
       "references/full-reading-audit.md": "4957efb6a94c694d53e72f14ac782b65965ad0fd12fcee2ce9ae313812cf7b45",
@@ -348,71 +350,73 @@
       "references/papers/R12.md": "f9a8a82347b347358053a8ae34705623947e49401ac22e3a9f53aa50dd4a13b1",
       "references/papers/R13.md": "cc5e7fb041cf62393c88bef73a4aa560bf202d9408e2d7a75a6bb173a24a3285",
       "references/papers/R14.md": "ec60da92b01e65489c31f3ba478a366e10af0a1c18950526487b991ece9489a9",
+      "references/papers/R15.md": "ba0795ce84843c20b80b93c86ba66e6dfdaad30ee706c1676e16ead94379ecae",
+      "references/papers/R16.md": "d7bbd8888b811de374662ac28ae9f032f09153d8f4c1b09ad6af02337e75e388",
       "references/pilot.md": "709b1b0f777a5d05f412242dfe4c6e7a388d2e73f0ea6a7de3f3ae0b6c115258",
-      "references/planning-evidence.md": "6cc5fbe7972c039d003378e0a914d9af19ad54756fda769d75841b9177a3e2e3",
+      "references/planning-evidence.md": "341ed93cab5679dd90286fb4eac1882b2fc675b546f4089ea7f7b76a182418e9",
       "references/reading-coverage.json": "ec27c4e2dde18fc88c67c9e52f344d201eedc587876f3582dd3b00638912b6ff",
-      "references/refresh-evidence.md": "f3b9837a4cd59f18170c80f68b50d54c7f59c4f14fd3143086a1b77b30245bcd",
-      "references/refresh-reading-coverage.json": "909c3a044be8e611e01812e56abc08961fe5e4ee427af1c28f33e30baf7f365c",
+      "references/refresh-evidence.md": "dba6c7d9f4055160c773fcb8f68d1761bff448b770a7b98ed4c1beaa5b332020",
+      "references/refresh-reading-coverage.json": "1be5edeab41c5e20c8c71d5394ab3e6c78a81e433ee02ca2b09b3f034f94a98b",
       "references/toolkit.md": "748c4770ac7196e39a1f6b87295fc623de1316024b66397d5b44f7538474b7e3",
-      "references/validation.md": "2baa837642136419aad90a631ff8122e989223c4f8ed4e19139a62016140f098",
+      "references/validation.md": "7c952856bfcfaa8c3291c9c0b71cbba3e6154475e89a8323c11e67d1f37b010c",
       "scripts/summarize_pilot.py": "2cfd2cc2bc431f14762ad3ac2b5dd6ec901ad2621881f833ab4737fe59fd5352"
     },
     "title": "AI-DLC Engineering",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "context-loading": {
     "published_sha256": {
-      "SKILL.md": "2cdcf4d6f686327d8f978a7c002766141854a0c3b748f7672a7dfeec0aa6fc66",
+      "SKILL.md": "e644b0527a7b57377dbc4727082fa1e927af97552b25946a1bca28e44796a3c5",
       "evals/cases.md": "b298226a63f685b081b9eee2b794acba4bbd1cda648c843362169feb70bf576b",
       "evals/fixtures/rag/corpus.md": "940fac4bb92f7e45c3babe3b03e1e6095599cf1e87a9c6b0c7f49b45dd14ceb7",
       "evals/fixtures/refactor/database.md": "f432094dde5565b174b52c8243dbd4a11645c806ea509a92925ccbb3c92b9c33",
       "evals/fixtures/refactor/instructions.md": "07a971b7267e7ab60615b4a1d1f284d4729f03c86d74175cab7721bdc7fd55c5",
       "evals/fixtures/refactor/styles.md": "4699dea9e2bd97cedd14a9c1acd83c9f72b0c425d6833ae5e6bd98033c56dcdf",
-      "evals/validation.md": "7b9a24901686226cc7efe44181667d23769c797ddc7f59cafac79f1924ee007a",
-      "origin.json": "270355b9cf0834ec9ebc69cd04d9c057a75eccaa9d5564ff10ff8ad5e324cab9",
-      "references/evidence.md": "c1b4e6eae9f51f17dc7008c9744de525f6bf9ca745cc64a80ff3ec4430673527",
+      "evals/validation.md": "f1647b47e0e98ea537d1221ff59ecf3b51ac177a562bbe67d79a2d73862f12a6",
+      "origin.json": "43a54b75625d4d6ebc3ed70fb14ff2b4b1598ecd0eccf132da20cfcabd4e8bd4",
+      "references/evidence.md": "7af05e8e887da433183586b2dea4686aff2007d31fca2746479168d7f1ae2121",
       "references/instruction-design.md": "4c8f334f884ebcf738d5bb81ef8a22977e7ff68eb86401755a9312fcce185e12",
       "references/research-synthesis.md": "0a1d8979506fc18c73c8d9d61287b33f9eb54eaea392b9af395a1767af62c7a4",
       "references/retrieval-design.md": "eb2336121215adede0bba5d6ebc3947b35b77c98533dc8d8ed2be9353896f790"
     },
     "source_name": "progressive-context-disclosure",
     "source_sha256": {
-      "SKILL.md": "68480085f03447556e930d3e80f866761115b9abeae014dd38da2e5f66de38e8",
+      "SKILL.md": "71e8a7eea97808ba4103d41647a9e28b400aa1f9453e58c27708e65eb82a2f71",
       "evals/cases.md": "b298226a63f685b081b9eee2b794acba4bbd1cda648c843362169feb70bf576b",
       "evals/fixtures/rag/corpus.md": "940fac4bb92f7e45c3babe3b03e1e6095599cf1e87a9c6b0c7f49b45dd14ceb7",
       "evals/fixtures/refactor/database.md": "f432094dde5565b174b52c8243dbd4a11645c806ea509a92925ccbb3c92b9c33",
       "evals/fixtures/refactor/instructions.md": "07a971b7267e7ab60615b4a1d1f284d4729f03c86d74175cab7721bdc7fd55c5",
       "evals/fixtures/refactor/styles.md": "4699dea9e2bd97cedd14a9c1acd83c9f72b0c425d6833ae5e6bd98033c56dcdf",
-      "evals/validation.md": "7b9a24901686226cc7efe44181667d23769c797ddc7f59cafac79f1924ee007a",
-      "origin.json": "4c6549c57438fca16d6799bc6687b9c3f908617ce53209306839aa8fc595b77d",
-      "references/evidence.md": "d004fb1462413af416f8e4bf01ea894a080651c5ce875811c537dd19c7f972cf",
+      "evals/validation.md": "f1647b47e0e98ea537d1221ff59ecf3b51ac177a562bbe67d79a2d73862f12a6",
+      "origin.json": "9827858ec14f037cbdb1f5d776b2f29d98f6f3a5db79c92641308dddf6081e6d",
+      "references/evidence.md": "400ab267a61d7c01eb5333907521b3e6ff37ad7bb754f6cc829d09f75e5a52d3",
       "references/instruction-design.md": "4c8f334f884ebcf738d5bb81ef8a22977e7ff68eb86401755a9312fcce185e12",
       "references/research-synthesis.md": "1a7397b949f458d271ee1efd2c5a6bbdf71595c86132bf39d757175b2b0533dd",
       "references/retrieval-design.md": "eb2336121215adede0bba5d6ebc3947b35b77c98533dc8d8ed2be9353896f790"
     },
     "title": "Context Loading",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "context-management": {
     "published_sha256": {
-      "RESEARCH.md": "6b9219ec91ceda06e173b3bb196acdc877b63a2ae8856a9e13cec7bf624c9c8d",
-      "SKILL.md": "ac08a03aaec69eece863e82a847ac73764b33aa74bad7b9f39f090558ffbfe75",
-      "VALIDATION.md": "b04137fa53db1c86d5baf77481f54a5ffa88be550adeed71397edc2ee775cdd0",
-      "origin.json": "d44beff12fc4d624b398f6c48708a359db12477f91c83c2db638c1c4eac78746",
-      "references/evaluation.md": "fdac44393bbcdd61e8c8a53ea2363b0d79e07b30fda7423458e74ca9ab62009b",
-      "references/evidence.md": "0844b6292cb1c37aeb638536c4867ff68b9ae42af842c1e32b7ff67924591076"
+      "RESEARCH.md": "a40226a92646b70f7901d00ba429cb382bdb7a0ad6e54b16c81194ea680ef47f",
+      "SKILL.md": "97aca199b9237d4966112f75abb84197a853687be7045aed49f9656ba21b796f",
+      "VALIDATION.md": "9c2b200654f814d27de6a4c8e0ca7f51fbf9865bde06e99de468ed694290a8de",
+      "origin.json": "b9a35b52580ae11aba0fb763f6c93e314576f08f2427743b3676b6b3c0b443d9",
+      "references/evaluation.md": "ad865abe1ebbfc1593a9525ee752a932b972ca994a1780b2dc29b85e701a6676",
+      "references/evidence.md": "471a4a0cb45a14e5ca9b368c54445f013e53a529f25543b6eca8a569175d91f0"
     },
     "source_name": "context-rot-management",
     "source_sha256": {
-      "RESEARCH.md": "6b9219ec91ceda06e173b3bb196acdc877b63a2ae8856a9e13cec7bf624c9c8d",
-      "SKILL.md": "2b2a2d5f2a29fbe1ab70f527d96ac9521cb112ca40a77f7a21f5bf3fd893fe14",
-      "VALIDATION.md": "b04137fa53db1c86d5baf77481f54a5ffa88be550adeed71397edc2ee775cdd0",
-      "origin.json": "88246e40e3bbd04b2a9549e2cc60e0af8c97c5632eb73340ab1d4808ae7e4a43",
-      "references/evaluation.md": "fdac44393bbcdd61e8c8a53ea2363b0d79e07b30fda7423458e74ca9ab62009b",
-      "references/evidence.md": "0844b6292cb1c37aeb638536c4867ff68b9ae42af842c1e32b7ff67924591076"
+      "RESEARCH.md": "a40226a92646b70f7901d00ba429cb382bdb7a0ad6e54b16c81194ea680ef47f",
+      "SKILL.md": "fbd438d54ff385b33a5e16104cfcd7210dc27ce80aa4532cb4d98f65101f5e74",
+      "VALIDATION.md": "9c2b200654f814d27de6a4c8e0ca7f51fbf9865bde06e99de468ed694290a8de",
+      "origin.json": "660cc0ac35472e4c0c3ffc1df58c37e3875e3da5789eccfa4119375acd818f99",
+      "references/evaluation.md": "ad865abe1ebbfc1593a9525ee752a932b972ca994a1780b2dc29b85e701a6676",
+      "references/evidence.md": "471a4a0cb45a14e5ca9b368c54445f013e53a529f25543b6eca8a569175d91f0"
     },
     "title": "Context Management",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "copilot-usage-baseline": {
     "published_sha256": {
@@ -438,94 +442,94 @@
   "learning-loop": {
     "published_sha256": {
       "SKILL.md": "c3e40157001a572ebf470c1dfd7b36215e9f8139fd86afe196d0417ecd1228c4",
-      "evals/cases.md": "880e17e48345499abb3fb0e9d5d9424c809bd8501331c6821cf711c10dca89df",
-      "evals/validation.md": "980dd34bf3a89c07788023b2024ef7fbad91e708e08ff74d3b19a350c61d1806",
-      "origin.json": "4a71da95e567f3eaec36c5b0ce470bb5b79f578600202a072baa7d4b0b96833f",
-      "references/evidence.md": "deb62419d89614e0aa7137f57a4397bdbb70d1bacebe2058baf6fcb51b130af1",
+      "evals/cases.md": "1f850f84127bdd7f756cc14eabb2919b3b37c4a8ca4f2fcd7660ea1d50a3cff7",
+      "evals/validation.md": "fe84c8698394fc4de9619ea80e6a5508ccf6474a16bcd97bcf0eb2ddfbd448a9",
+      "origin.json": "d5dd1413fd38ed6915faf4bd28d0d7b6354ae992a9dafed90600c25e0011b5b0",
+      "references/evidence.md": "c3e3c6c649057d300bb40ffa85ce698fc12c235f31bc766f6f83c130ccba2ede",
       "references/integration.md": "798390a684d3e1a9687025e1c8092cbbf54ef876a2e61eb0b9744b2be379867b",
-      "references/record-format.md": "f392c04f2ef7e0ed55f89b91a3c915b396a2673a2efcc885e6be7cbdbe2a99d9"
+      "references/record-format.md": "b363da4eab56e4ec0e42d2bd051593cdb64ab132776afc29d634fd055eba2dba"
     },
     "source_name": "learning-loop",
     "source_sha256": {
-      "SKILL.md": "f6599c3dfe5d26c12051cb456915a6d959641422d2090b36e2b2199587b42a10",
-      "evals/cases.md": "880e17e48345499abb3fb0e9d5d9424c809bd8501331c6821cf711c10dca89df",
-      "evals/validation.md": "980dd34bf3a89c07788023b2024ef7fbad91e708e08ff74d3b19a350c61d1806",
-      "origin.json": "4a71da95e567f3eaec36c5b0ce470bb5b79f578600202a072baa7d4b0b96833f",
-      "references/evidence.md": "deb62419d89614e0aa7137f57a4397bdbb70d1bacebe2058baf6fcb51b130af1",
+      "SKILL.md": "c3e40157001a572ebf470c1dfd7b36215e9f8139fd86afe196d0417ecd1228c4",
+      "evals/cases.md": "1f850f84127bdd7f756cc14eabb2919b3b37c4a8ca4f2fcd7660ea1d50a3cff7",
+      "evals/validation.md": "fe84c8698394fc4de9619ea80e6a5508ccf6474a16bcd97bcf0eb2ddfbd448a9",
+      "origin.json": "d5dd1413fd38ed6915faf4bd28d0d7b6354ae992a9dafed90600c25e0011b5b0",
+      "references/evidence.md": "c3e3c6c649057d300bb40ffa85ce698fc12c235f31bc766f6f83c130ccba2ede",
       "references/integration.md": "798390a684d3e1a9687025e1c8092cbbf54ef876a2e61eb0b9744b2be379867b",
-      "references/record-format.md": "f392c04f2ef7e0ed55f89b91a3c915b396a2673a2efcc885e6be7cbdbe2a99d9"
+      "references/record-format.md": "b363da4eab56e4ec0e42d2bd051593cdb64ab132776afc29d634fd055eba2dba"
     },
     "title": "Learning Loop",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "research-to-skill": {
     "published_sha256": {
-      "SKILL.md": "9fa9c38b7996a9f0aafa7d2e453be940381ac52074252728b4bd98064b4365c3",
+      "SKILL.md": "5f37472a62936f5dc1fa2aaeffa1d98df4f5be1e4c6033449b34447617d03681",
       "agents/openai.yaml": "209b4c11b6d999f21261b85a8ac73fee3cc5471bb65e897bdb55c01ded4137c1",
       "assets/evidence-template.md": "60f97e89f844bf982fdbabe7900cbe7de22bf2e4664b649ba6d716fe1508a139",
-      "evals/cases.md": "6a0f4b4b16c7601f70e7070d20e095858ad91314afb96cf7242d5e58a56d9176",
-      "origin.json": "6168a2f5d890070fa15bd7ecf7e96467dc85f9b1e61cdbeeb075fd57a2b99cb9",
-      "references/build-and-install.md": "807f06275c83dc5f795c5e08ec6f4f1c14b8ed79d7c841befacffed79acf4971",
-      "references/method-evidence.md": "7e4e9ee43583f3502b45e3f6a890264aa38bcb604d6c3b85fca4988884e10f39",
+      "evals/cases.md": "040fa3a88b3a0fab9108913fb751b7182312ef9534285c88e0bbf0e2111b731e",
+      "origin.json": "2ac7ab140c5849c971566103aaca364cc8355debf85717304c7d0dfa2c5aed87",
+      "references/build-and-install.md": "85241e2ce388d04decd65cbba2d90b74f01d642d77d36ecd993938568d071fa3",
+      "references/method-evidence.md": "4e78f95c0d2440083d1278ec65962cd32be9899be95c79d707e27e7a8fd0e5d4",
       "references/research-method.md": "3ed64f38fe513a386ea08a54a23ef94ac71d4820a23a7ff0fef723f502902e65"
     },
     "source_name": "research-to-skill",
     "source_sha256": {
-      "SKILL.md": "661ba2953c4a9de3ebc822248c4ecacbaee559cc4113cc34ac047e17058c2b5d",
+      "SKILL.md": "5f37472a62936f5dc1fa2aaeffa1d98df4f5be1e4c6033449b34447617d03681",
       "agents/openai.yaml": "209b4c11b6d999f21261b85a8ac73fee3cc5471bb65e897bdb55c01ded4137c1",
       "assets/evidence-template.md": "60f97e89f844bf982fdbabe7900cbe7de22bf2e4664b649ba6d716fe1508a139",
-      "evals/cases.md": "6a0f4b4b16c7601f70e7070d20e095858ad91314afb96cf7242d5e58a56d9176",
-      "origin.json": "6168a2f5d890070fa15bd7ecf7e96467dc85f9b1e61cdbeeb075fd57a2b99cb9",
-      "references/build-and-install.md": "807f06275c83dc5f795c5e08ec6f4f1c14b8ed79d7c841befacffed79acf4971",
-      "references/method-evidence.md": "7e4e9ee43583f3502b45e3f6a890264aa38bcb604d6c3b85fca4988884e10f39",
+      "evals/cases.md": "040fa3a88b3a0fab9108913fb751b7182312ef9534285c88e0bbf0e2111b731e",
+      "origin.json": "2ac7ab140c5849c971566103aaca364cc8355debf85717304c7d0dfa2c5aed87",
+      "references/build-and-install.md": "85241e2ce388d04decd65cbba2d90b74f01d642d77d36ecd993938568d071fa3",
+      "references/method-evidence.md": "4e78f95c0d2440083d1278ec65962cd32be9899be95c79d707e27e7a8fd0e5d4",
       "references/research-method.md": "3ed64f38fe513a386ea08a54a23ef94ac71d4820a23a7ff0fef723f502902e65"
     },
     "title": "Research to Skill",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "stateful-evidence-reasoning": {
     "published_sha256": {
-      "SKILL.md": "f8ad02102a4ae0b487aff17ae3e2dafd8d50628bc115ec49ceed902dde4096f2",
-      "evals/cases.md": "9e07713308aa7883358b5460944394551d2b4948de0e6b81572a5c3d058ab8f5",
-      "references/evidence.md": "37561fbe9e2e8625750715cd839d5863995c01d623cee33baa9177992a8ec4d9",
-      "references/validation.md": "81257f59ef301236a25450f1784db28195bee3e80f66d31d373949d1be33c4e0"
+      "SKILL.md": "d7b9b377e6e76a85cd37755b9aa37d0c1e5da2579145c2096dd9db88dcce3cd8",
+      "evals/cases.md": "5e1b507fb0b6f6babe5d2f38575ccfc16d7427040a56718a8326b8c45d262588",
+      "references/evidence.md": "650a406915b60a61b478287e58c5d1f48852b33fc391636405131e5da09e0e38",
+      "references/validation.md": "44ba9e53f29e6db2b2d80ac97471aea0a1457ac3e25e431ed7a1fcaec17a224c"
     },
     "source_name": "stateful-evidence-reasoning",
     "source_sha256": {
-      "SKILL.md": "0260e454199772d2163bfa63249c830943ce46f1e633160dac636253581321bf",
-      "evals/cases.md": "9e07713308aa7883358b5460944394551d2b4948de0e6b81572a5c3d058ab8f5",
-      "references/evidence.md": "37561fbe9e2e8625750715cd839d5863995c01d623cee33baa9177992a8ec4d9",
-      "references/validation.md": "81257f59ef301236a25450f1784db28195bee3e80f66d31d373949d1be33c4e0"
+      "SKILL.md": "5ac8b284770deb60fec9fcf305cbe898492cb0901746a6fcb9e60238d25cef23",
+      "evals/cases.md": "5e1b507fb0b6f6babe5d2f38575ccfc16d7427040a56718a8326b8c45d262588",
+      "references/evidence.md": "650a406915b60a61b478287e58c5d1f48852b33fc391636405131e5da09e0e38",
+      "references/validation.md": "44ba9e53f29e6db2b2d80ac97471aea0a1457ac3e25e431ed7a1fcaec17a224c"
     },
     "title": "Stateful Evidence Reasoning",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "technical-documentation": {
     "published_sha256": {
-      "SKILL.md": "a50e5b48b799fe4489a6f2d50eca5514dfe298a05fa3b3390723d236d4c753a4",
-      "evals/requests.md": "809f0be49a95fc550af91d18f40c47100047cb4165aa0174d598b078ec9ec82c",
-      "evals/rubric.md": "9a94ed1bd73741f6cc71e6562b73c5f1e8e2edc6206ec73a606df1d3bae435f4",
-      "origin.json": "08ac6e6c13794f51018bebe5a5fc66c4cde4a5000580c1d7c41ccc24fb366a40",
-      "references/evidence.md": "405eed02b0a9fde225f5fea326f4b417b350fec74b731689da5b9b93d88ee8ee",
+      "SKILL.md": "69948e52d951069172484e224665b6af86dae8c08bc1f5e07a353c904abdf66a",
+      "evals/requests.md": "df0a3d2aae8d2fd42d9fee40c73e060524a9a0b4831e6e96537c3ac44d02a87d",
+      "evals/rubric.md": "b4506c93a534e5a8692544dcc5105f3b35c713da59e43bbd41cf37f80b9cc409",
+      "origin.json": "d6ba5b7696042175f21ff3221306bf33c9a0ffc771ac37f6885afd58d95b13a1",
+      "references/evidence.md": "58d9ea91dbcc521184abba28676a4432dfff4627468fffec550930ec47b3f607",
       "references/guide-patterns.md": "f8b14f14675006b5de834184b0516244cc7d67378c988c64488c4b010b08a361",
       "references/maintenance.md": "6528255d895adbc2c63c31b847ab8e089351b88ffc065a1f12eb366d43eeef1e",
-      "references/validation.md": "5a721ab0d73c4b4eda1a35e426e6dc3c2fa96a42d85dc8bd1b4ff18708e12a04",
+      "references/validation.md": "656fade5c7b100be9a1b76f75754d155865fc3fa55834315e02f6de08d0d3ff9",
       "references/writing.md": "bcfe4c40ddc604ad181acedd651ba6952330fc22d28931bbeb0d57c874910b48"
     },
     "source_name": "living-markdown-guides",
     "source_sha256": {
-      "SKILL.md": "e32c5c882e0f73070cc373f5fee5dfb708b582f32cdb737fbc9e6d1274567a6c",
-      "evals/requests.md": "809f0be49a95fc550af91d18f40c47100047cb4165aa0174d598b078ec9ec82c",
-      "evals/rubric.md": "9a94ed1bd73741f6cc71e6562b73c5f1e8e2edc6206ec73a606df1d3bae435f4",
-      "origin.json": "d7232d8100ccd4ee6f8f3c1204d8618236076dc698a97f0de8847bf238f863c2",
-      "references/evidence.md": "405eed02b0a9fde225f5fea326f4b417b350fec74b731689da5b9b93d88ee8ee",
+      "SKILL.md": "13b052af0672a2d9f6cb9e953d90e127eb291aecb4d40387bc80de7468b6f8dc",
+      "evals/requests.md": "df0a3d2aae8d2fd42d9fee40c73e060524a9a0b4831e6e96537c3ac44d02a87d",
+      "evals/rubric.md": "b4506c93a534e5a8692544dcc5105f3b35c713da59e43bbd41cf37f80b9cc409",
+      "origin.json": "13a5528cdca540ece68e0442539487a9c9ac4a4f8a345735791b5a5a854f5cf1",
+      "references/evidence.md": "58d9ea91dbcc521184abba28676a4432dfff4627468fffec550930ec47b3f607",
       "references/guide-patterns.md": "f8b14f14675006b5de834184b0516244cc7d67378c988c64488c4b010b08a361",
       "references/maintenance.md": "6528255d895adbc2c63c31b847ab8e089351b88ffc065a1f12eb366d43eeef1e",
-      "references/validation.md": "5a721ab0d73c4b4eda1a35e426e6dc3c2fa96a42d85dc8bd1b4ff18708e12a04",
+      "references/validation.md": "656fade5c7b100be9a1b76f75754d155865fc3fa55834315e02f6de08d0d3ff9",
       "references/writing.md": "bcfe4c40ddc604ad181acedd651ba6952330fc22d28931bbeb0d57c874910b48"
     },
     "title": "Technical Documentation",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "ticket-craft": {
     "published_sha256": {

@@ -1,6 +1,6 @@
 # Evidence: context rot and agent context management
 
-Reviewed through 2026-10-17. Intended environment: file- and tool-using assistants, particularly Codex research and coding workflows. Research window: 2026-01-01 through 2026-10-17. Twenty-three primary sources were examined for relevant methods, results, and limitations. E01–E16 were appraised on October 7; E17–E19 on October 8. E20 and selected version checks were reviewed October 9. E21–E22 were appraised October 12; E23 was appraised October 17; older entries retain their stated review dates.
+Reviewed through 2026-12-08, with targeted follow-up screening. Intended environment: file- and tool-using assistants, particularly Codex research and coding workflows. Research window: 2026-01-01 through 2026-12-08. Twenty-four primary sources were examined for relevant methods, results, and limitations. E01–E16 were appraised on October 7; E17–E19 on October 8. E20 and selected version checks were reviewed October 9. E21–E22 were appraised October 12; E23 was appraised October 17; E24 was appraised December 8. Older entries retain their stated review dates.
 
 This is an extensive targeted review, not a systematic review or meta-analysis. Sources are predominantly preprints; peer review and independent replication were not established. Results are author-reported, not reproduced here. Older datasets or models inside a new 2026 experiment are allowed; older experimental findings are not used as support. No particular current Codex model is validated by this synthesis.
 
@@ -208,6 +208,16 @@ Preprint: Pi with DeepSeek V4.1 Flash, four scored optimization tasks, three run
 
 Engineering adaptation: test a recoverable, bounded fresh start for a measured optimization plateau, retaining task obligations and validating results. This adaptation preserves dependencies/history unlike literal state deletion; it is untested and does not generalize to ordinary research, mandatory teams or automatic reset intervals. E15 warns that omitted failure history can carry essential dependencies.
 
+## E24 — Search the record when a plausible summary can hide an error
+
+Source: Srivastava, [You Don’t Need Long Context, You Need the Record](https://arxiv.org/html/2611.39334v1), November 29, 2026, v1. Reviewed §§3–5 and limitations on December 8.
+
+Vendor preprint based on 70 compaction boundaries in four engineers’ coding sessions. The full Detail set contained 309 questions about exact facts or gist. The standing-rule comparison included Haiku 5.5, Sonnet 5.5, GPT-6 Luna and GPT-6.1 Sol. With the same transcript and shell, correct Detail answers went from 55% to 77% for Luna (paired 95% CI for the change +12 to +32 percentage points) and 78% to 83% for Sonnet (−2 to +13). The observed benefit varied by model. In a separate Sonnet comparison, record-only plans matched the actual next action at 32 of 38 boundaries versus 38 of 38 with post-compaction context. That comparison includes surviving recent messages and files, so it does not isolate the summary itself.
+
+The sample comes from one organization. The authors used model grading and one rollout per question. Matching an observed action measures plan alignment, not completion of a long task. The study does not test the narrower rule below or establish that a different harness can recover the same records.
+
+Engineering inference: keep a brief working record for orientation and use a focused read of an authorized original when an exact historical detail or decision rationale could change the answer. This does not require unrestricted transcript access, wholesale record ingestion or a search for every recap.
+
 ## Evidence to behavior
 
 These are conditional engineering translations. Empirical support does not itself establish an agent's authorization or a runtime interface.
@@ -231,6 +241,7 @@ These are conditional engineering translations. Empirical support does not itsel
 | Reassess evidence-linked conclusions | E21; inference | Evolving research; no runtime or performance equivalence | Corrections propagate to dependent claims; next search resolves a consequential gap |
 | Preserve context when forming reusable facts | E22; inference | Filtering can break multi-hop dependencies; temporary task state may matter | Conditions, provenance and required fact chains survive |
 | Test a bounded fresh start for scored search plateaus | E23; inference | Automatic evaluator and real host support; E15 warns against dropping dependencies | Verified quality and total cost versus continuation; obligations preserved |
+| Verify consequential historical details after compaction | E24, E04; inference | Focused lookup of an authorized source; retrieval may be unavailable or costly | Answer reflects the original scope or states what could not be verified |
 | Preserve authorization and host limits | User/task constraints; engineering | No paper grants tools or permissions | No invented compaction, delegation, installation or external action |
 
 ## Exclusions, gaps and refresh triggers
@@ -239,6 +250,6 @@ These are conditional engineering translations. Empirical support does not itsel
 - Survey/index/Reddit/TMLS/playbook results were discovery or framing leads, not empirical foundations. Recycled older experiments were not admitted by a 2026 webpage date.
 - Screened but not used for rules: Context-Length Robustness (2603.15723), Logic Haystacks, DISCO (2609.33485), Addressable Recall Compaction (2607.25066), and the SSRN MCP-attrition lead. These need separate full method/date appraisal; no conclusion here relies on their snippets.
 - No general architectural cure, universal context budget, benefit from automatic delegation, or superiority of retrieval over full context was established. KV-cache quantization is a different intervention and was outside scope.
-- Search coverage is English-language and indexed-web dependent; October coverage extends through October 17; earlier sources were not all reappraised. Targeted LongHarness/Gated Memory and forgetting-paper correction, replication and withdrawal searches found no verified notices; absence is not established. This is not all 2026 work. No fabricated screened-record count, preregistration or exhaustive-review claim is made.
+- Search coverage is English-language and indexed-web dependent; follow-up discovery ran through December 8; earlier sources were not all reappraised. Targeted LongHarness/Gated Memory and forgetting-paper correction, replication and withdrawal searches found no verified notices; absence is not established. This is not all 2026 work. No fabricated screened-record count, preregistration or exhaustive-review claim is made.
 - Research stopped when each operational decision had support plus counterweights; more method papers were unlikely to justify stronger unconditional rules. Remaining important uncertainty is target-agent effectiveness, best trigger timing, repeated-summary behavior, and long-horizon aggregate tasks.
 - Refresh when the target model/harness changes, a retention failure appears, or replicated evidence changes a decision. Recheck exact paper versions, matching baselines and source dates. This is not an automatic update schedule.

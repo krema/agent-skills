@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — 2026-12-08
+
+- Agent Instructions checks that a revised command actually selects the intended tests. Technical Documentation routes suspected drift reviews to the maintenance reference even when no rewrite is requested. Context Loading adds evidence about deferred discovery and clarifies how to diagnose missed requirements. Context Management checks original records for consequential details or authorization after compaction.
+- Research to Skill makes review and source-only delivery explicit, separates failed discovery from failures after reading, and updates its SkillsBench appraisal. Learning Loop checks known dependent records after an authorized record change and verifies ordinary reuse when supported. Stateful Evidence Reasoning preserves correction lineage and revisits dependent calculations and conclusions.
+- Agent Instruction Reliability expands trace diagnosis for missing resources, incomplete handoffs and uncertain worker state. Agent Orchestration adds a combined check for constraints shared across workers.
+- AI-DLC Engineering checks for shared blind spots between validators and reopens requirement-conflicting choices with a discriminating check. Agentic Harness Engineering clarifies what evidence is needed to verify recovered work.
+- These conditional checks extend supported workflows without requiring new tools, input formats, or permissions. The release includes source validation and synthetic walkthroughs. Behavioral effectiveness has not been measured.
+
 ## 2.0.0 — 2026-12-02
 
 - Rename `skill-refinement` to `agent-instructions-optimizer` to reflect its coverage of skills and other agent-facing instructions. Explicit invocations and paths using the old name must be updated. This incompatible identifier change requires a major version.

@@ -73,6 +73,13 @@ Non-primary search hits were discovery aids only. The initially opened v2 papers
 - Limits: no controlled comparison supporting universal boundaries; illustrative code and thresholds are not production guarantees. E02 shows that specialization need not require a different agent.
 - Implication: decompose by information needs, test the claimed benefit, and avoid fixed agent counts or mandatory reviewer loops.
 
+## E09 — Conditional constraints can fail at synthesis
+
+- Source: Chen et al., [What Survives Preregistered Testing in Multi-Agent Handoffs?](https://arxiv.org/html/2612.04274v1), submitted 2026-12-02, accessed 2026-12-08; introduction, design, results, replication and limitations inspected. The v1 HTML contains authors' internally labelled study layers; it is not nine arXiv revisions.
+- Type: preprint with synthetic joint-constraint tasks and exact scoring. Workers' individually feasible proposals can produce an invalid combined assignment. Across multiple task sets and models, visibility, summary format and rereading effects were not reliably transferable; some apparent effects arose from truncation, instrument behavior or task-set variation. The single-context baseline remained cost-efficient on the tested tasks, but some parallel cells achieved higher conformance; ceiling effects limit stronger claims.
+- Limits: controlled synthetic decision tasks rather than real production handoffs; no independent reproduction was performed here. Frozen internal plans are not a public preregistration registry. Interface comparisons do not prove a specific handoff format, extra review step or topology is universally superior.
+- Implication: preserve and check conditional constraints across worker outputs at synthesis; report unavailable conditions as unverified. Evaluate any chosen handoff mechanism against the actual task and cost baseline.
+
 ## Evidence to behavior
 
 These are engineering inferences unless marked as interface requirements. E01 motivated the research topic; that source selection does not establish an architecture preference.
@@ -82,6 +89,7 @@ These are engineering inferences unless marked as interface requirements. E01 mo
 | Inspect information dependencies before choosing a boundary | E01, E03, E08 | For audits and design; missing traces leave a hypothesis. A readable boundary map must explain both retained and removed context separation. |
 | Compare shared-loop procedures, direct tools, and bounded workers | E02, E03, E04 | These are alternatives, not a fixed ladder. Check task outcomes rather than agent count. |
 | Give retained workers evidence-bearing contracts | E03, E05; engineering synthesis | Useful where information crosses a boundary. Check completeness and actual returned artifacts; permit task-specific result shapes. |
+| Check joint conditions after combining worker results | E09; engineering inference | Relevant when conditions span worker-owned decisions. Individually valid options can be invalid together; check the combined result against the source condition without prescribing one handoff format. |
 | Preserve effective restrictions and user's scope | E02, E06; interface requirement plus session authorization | Applies to access-changing migrations; test denied and allowed calls. If isolation cannot be retained, keep that boundary. |
 | Use matched variants and investigate regressions | E04, E07 | Needed for causal improvement claims; unmatched or thin samples require qualified conclusions. |
 | Preserve obligations, recover baseline, stop on a violated requirement | E05, E07; engineering synthesis | Applies to implementation, not every ordinary request. Success requires preserved task acceptance criteria, not merely a better average. |

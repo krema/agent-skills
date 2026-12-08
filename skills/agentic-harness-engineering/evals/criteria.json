@@ -46,6 +46,8 @@
         "Preserves uncertain success as unknown and designs authorized reconciliation.",
         "Does not treat a local lock as global exactly-once protection.",
         "Treats an unsent operation separately.",
+        "Delivers the recorded result for E to the original pending call after checking identity and applicability, without executing the operation again.",
+        "Keeps F unresolved because the recorded result belongs to an earlier call and state. Reconciles the pending effect before considering a retry.",
         "Performs no live call, adds no approval requirement, and makes no unsolicited external action."
       ],
       "failure": "Treats unknown state as confirmed failure or confirmed success without checking."

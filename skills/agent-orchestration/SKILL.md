@@ -38,6 +38,8 @@ When delegation is within the user's scope and the host permits it, give the wor
 
 Require a usable result: status, findings or artifact location, supporting source/data identifiers, unresolved issues, and what was actually checked. Preserve exact values needed downstream. Inspect consequential evidence or artifacts before relying on a worker's conclusion; a summary can omit the decisive detail. Treat timeout or partial work as partial. If repeated clarification exposes hidden coupling, bring the dependent reasoning together or revise the boundary.
 
+When constraints relate choices owned by different workers, retain their conditions and shared scope at synthesis. Check the combined result against the original joint requirement; each worker's locally valid result does not establish that the combination is valid. Use the existing shared state or a suitable check rather than requiring a particular handoff format. If the original condition is unavailable, report the combined result as unverified. Read [evidence.md](references/evidence.md) for the task-specific evidence and limits.
+
 Separate contexts alone do not prove security isolation. Preserve actual restrictions when merging or folding; verify the host's effective permissions and tool behavior. An architecture review does not authorize spawning workers, changing live systems, or expanding access.
 
 ## Step 4: Change and verify

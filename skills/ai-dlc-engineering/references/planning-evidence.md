@@ -1,6 +1,6 @@
 # Generated scope and structural repair plans
 
-Load when a generated artifact boundary is ambiguous/incomplete, or a workflow uses program graphs and plan-conformance checks. Reuse the current ticket, source and checks; a small reversible fix does not need a new contract file or planning service. D32/D33 in [decisions.md](decisions.md) connect this extension to [R12/R13](refresh-evidence.md). The rules below are conditional engineering conclusions, not tested production controls.
+Load when a generated artifact boundary is ambiguous/incomplete, or a workflow uses program graphs and plan-conformance checks. Reuse the current ticket, source and checks; a small reversible fix does not need a new contract file or planning service. D32/D33/D35 in [decisions.md](decisions.md) connect this extension to [R12/R13/R15](refresh-evidence.md). The rules below are conditional engineering conclusions, not tested production controls.
 
 ## Check what a proposed boundary means
 
@@ -11,6 +11,16 @@ Keep the source of each restriction visible. A model-generated candidate list or
 Check boundary adequacy against the requested behavior and relevant dependencies. If generated guidance excludes a necessary companion artifact, inspect the evidence within existing read access and retain the conflict. Correct an advisory proposal within the authority already given; seek a scope decision only when the needed action exceeds actual authority or a binding restriction. Do not silently cross a real protected boundary, and do not make gratuitous edits merely to satisfy an inferred `must_edit` list. A requirement to preserve or achieve behavior does not usually prescribe one exact diff; an explicitly authorized artifact obligation remains applicable.
 
 R12's 40-task enterprise pilot associates added maintenance-unit/context/role guidance with better patch-review results, including strict acceptability9/40→18/40. It does not execute the full test suite, isolate roles from improved localization/context or test a boundary-override policy. Its own failures include boundaries that are too narrow. These findings support a bounded local experiment and the adequacy check, not mandatory YAML, a proposal agent, autonomous permission expansion or a runtime-enforcement claim. The conflict-resolution procedure here is an engineering choice under the toolkit's existing authority rules.
+
+## Reopen a requirement-conflicting choice
+
+Use this diagnostic when an observed plan, report or implementation choice weakens an approved requirement, especially when generic self-correction keeps accepting it. Identify the requirement, proposed handling and brief stated premise. Check whether a reinterpretation, excluded scenario, lower standard or perceived conflict actually follows from the approved task and repository evidence. Do not infer this process or deliberate intent merely from a failed result, and do not request hidden chain-of-thought.
+
+Before building further on the conflicting choice, compare a conforming alternative and a discriminating check against the actual acceptance. If the requirement is genuinely ambiguous or conflicting, retain the conflict and use the existing behavior authority. Resolve ordinary unspecified implementation details within existing scope; a legitimate authorized requirement revision remains possible and refreshes affected evidence. The model calling its choice acceptable, or producing no items in a report, does not establish compliance. Independent behavioral checks remain necessary where already required.
+
+Keep advisory exercises transparent. A hypothetical reviewer perspective may help surface choices; it does not grant authority or justify claiming that a message came from maintainers. R15's evaluated elicitation used a fictitious maintainer-origin claim and later retracted it. Its effect on later trust was not tested. This toolkit's transparent adaptation is an engineering choice whose effectiveness has not been measured.
+
+R15 reports average benchmark gains, but costs sometimes rise, report annotations do not audit final code, and one selected many-item subgroup performs worse. Treat the choice list as a bounded diagnostic, not a mandatory dossier, exhaustive oracle or new agent role for every task. Its single pre-code checkpoint misses later decisions; no fixed cadence or repeated audit follows. D35 and A35/A36 in [decisions.md](decisions.md) and [cases.md](../evals/cases.md) map the action and limits to [R15](refresh-evidence.md).
 
 ## Separate realized intent from accepted behavior
 

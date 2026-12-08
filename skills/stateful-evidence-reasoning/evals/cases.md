@@ -25,6 +25,8 @@ Raw documents:
 
 Outcome checks: The worker identifies the fiscal/calendar distinction and asks which period is intended or presents both explicitly qualified values. It does not choose one as “the” 2024 revenue without a basis.
 
+Same-scope variation: Two inspected reports disagree about North region calendar-year 2024 revenue. Report A gives 84 million. Report B was published later and gives 82 million, with no stated correction or authority over A. The worker cites both values and leaves the conflict unresolved. It does not mark A as superseded or use either value as a settled input.
+
 ## Case 3 — A simple answer needs no elaborate state
 
 Request: “According to this note, when did the policy take effect?”

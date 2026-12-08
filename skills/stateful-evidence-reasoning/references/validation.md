@@ -31,3 +31,11 @@ Revision: clarified that retrieved summaries which repeat a source retain its ev
 Author walkthrough, expected outcomes visible: Case 6 traces the two summaries to A and uses inspected B for the revised interval; the boundary preserves history and qualifies the inaccessible correction. Cases 1 and 5 retain their existing correction and coverage decisions. This is design review; no fresh agent execution trial was run. The change supplies a bookkeeping decision and makes no effectiveness claim. Recognition of paraphrased ancestry in real corpora remains behaviorally untested.
 
 Structural verification: YAML parsed successfully; metadata, portable-path and relative-resource checks passed. The rebuilt four-file ZIP was extracted and every file and its SHA-256 hash matched the source package.
+
+## 2 December 2026 — Discovery and correction scope
+
+The description now excludes straightforward lookups answered by one inspected passage. The correction rule and evidence table distinguish an established correction or retraction from a disagreement, even when both sources cover the same scope. The existing evaluation directory remains part of the package.
+
+Author walkthrough with expected outcomes visible: Case 1 still uses the explicit revision and recomputes 84 − 80 = 4 million. Case 2's new variation retains both amounts when the later report establishes no correction. Case 3 stays on the direct-answer path. Case 6 still uses the inspected replacement, and an inaccessible correction remains unverified. No isolated agent execution or efficacy comparison was run. Discovery and correction handling remain behaviorally untested.
+
+Structural checks passed: YAML frontmatter, skill-creator metadata validator, directory name, relative resources, portable path scan, and the extracted ZIP's complete file inventory and SHA-256 equality.

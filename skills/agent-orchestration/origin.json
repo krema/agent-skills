@@ -3,7 +3,8 @@
   "adapted_on": "2026-10-26",
   "changes": [
     "Published as Agent Orchestration (agent-orchestration) to fit the collection naming and cover adding, retaining, merging, and folding agent boundaries; operational rules unchanged.",
-    "Clarified original trial identity and generalized authoring-session phrasing; evidence limitations and recorded results preserved."
+    "Clarified original trial identity and generalized authoring-session phrasing; evidence limitations and recorded results preserved.",
+    "2026-12-08: Clarified joint constraint checks and added E09 with an unexecuted evaluation case; original source fingerprints retained."
   ],
   "source_sha256": {
     "SKILL.md": "3d16b88d5c33521c934365f53c1e0c585d1b98aac5e8f3607f3b363e92cfb8c4",

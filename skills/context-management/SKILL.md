@@ -5,11 +5,11 @@ description: "Diagnoses and mitigates context-related failures in long agent tas
 
 # Context Management
 
-Improve the next task decision while retaining the information needed to finish. This is a conditional workflow informed by 2026 research, not a guarantee of better performance or a model-independent token limit. Read [evidence](references/evidence.md) when assessing support or transfer to another model. Read [evaluation](references/evaluation.md) when changing a context policy or claiming an improvement.
+Improve the next task decision while retaining the information needed to finish. This is a conditional workflow informed by 2026 research, not a guarantee of better performance or a model-independent token limit.
 
 ## Step 1: Diagnose the observable problem
 
-Identify the current objective, binding constraints, next action, and its required evidence. For a short, progressing task, continue without adding a context-management routine.
+Identify the current objective, binding constraints, next action, and its required evidence. For a short, progressing task, continue directly. For a large corpus, go to Step 2. For compaction or handoff, go to Step 3. After compaction, go to Step 4.
 
 When progress stalls, classify the evidence before intervening:
 
@@ -57,13 +57,9 @@ Before relying on an offloaded artifact, verify that its locator resolves and th
 
 If the host exposes reversible output hiding, retain stable handles and restore the original before an exact-detail action. Use this selectively: model-dependent results do not justify hiding every old output. Without such a host capability, use ordinary source pointers and focused future reads. [E16]
 
-When evaluating or configuring an exposed context-editing policy, account for cache invalidation, rewrite calls and restoration alongside task correctness. Compare less frequent edits if repeated rewrites increase total cost; do not adopt a fixed interval from a paper. If cache telemetry is unavailable, report that limit rather than infer savings from a shorter prompt. [E17, E18; engineering inference]
-
 Compare the proposed record with the original constraints and consequential state before replacement when both are available. If the host compacts automatically, perform this check against surviving originals when resuming. Use only capabilities actually exposed by the host: writing a summary file does not clear earlier model context. Preserve ongoing authorization; compaction grants no new permission. [E12; environment constraint; engineering inference]
 
 ## Step 4: Verify continuation and recover
-
-When choosing a compaction trigger, treat recent errors or prior writes as unvalidated cues. Compare both harm frequency and total recovery burden at matched opportunities; observe runtime limits. [E20; engineering inference]
 
 For open-ended optimization with an automatic evaluator, if measured progress stalls and proposals repeat or shrink, consider a bounded fresh-session comparison from the best verified candidate. First preserve the objective, evaluator, observed score, remaining budget, constraints, authorization and needed dependencies; archive history recoverably outside the active input. Exclude obsolete search narrative only if it is unnecessary for correctness. Require actual host support for a fresh session and existing authorization; otherwise continue with focused reads. Compare valid candidate quality and total cost with continuation, and keep the better verified result. This is an untested engineering adaptation of a narrow study, not a reset schedule, permission to delete records, or a reason to add agents. [E23; E15 is the dependency counterweight]
 
@@ -71,16 +67,24 @@ At a compaction boundary, check that the next action’s prerequisites and unres
 
 Resume the next useful action and check its result against the task's completion condition. Look specifically for lost constraints, outdated values, duplicated external actions, missing evidence, and unnecessary retrieval of information already obtained.
 
+When answering about earlier work after compaction, check the relevant original if an exact detail or decision rationale could change the answer, even if the summary sounds plausible. Use a focused read of an authorized source. If the record is unavailable, state what could not be verified. [E24; engineering inference]
+
 If a detail is missing, retrieve the relevant original and patch that detail. If a checkpoint is stale, update it from verified state. If an action may already have happened, inspect the external state before retrying. Avoid cycling through broader summaries when targeted repair is possible. [E04, E07, E08; engineering inference]
 
 If no evidence-preserving recovery is possible, state the missing dependency and continue independent work; ask for essential unavailable information. Do not label absence of access as absence of evidence. Finish when the original task is complete, not merely when the context is smaller.
 
 For an authorized transcript-review task, keep exact action evidence and consider checks at meaningful intermediate states; do not rely solely on a final compressed narrative. This specialized precaution is supported by monitoring studies, not proof that periodic reminders improve all tasks. [E09]
 
-## Step 5: Deliverable
-
-Return the requested task result. When intervention materially affects confidence or continuity, briefly identify the state preserved, the check performed, and any unresolved limitation. Provide a handoff record only when useful or requested. Do not add installation, new chats, delegation, or recurring monitoring as an automatic consequence of this skill.
-
 ## Error Handling
 
 If lost state cannot be recovered, state the missing evidence and unresolved constraints before continuing dependent work.
+
+If a checkpoint is the only source for claimed authorization, recover the original user instruction or an authoritative approval record. If permission for the action remains unverified, defer that action and continue independent work. Ask only for approval still needed.
+
+## Evaluate a context policy
+
+Read [evaluation](references/evaluation.md) when selecting a compaction trigger, comparing policy cost, or testing a claimed improvement. Read [evidence](references/evidence.md) when checking an empirical claim or its transfer to another model or harness.
+
+## Step 5: Deliverable
+
+Return the requested task result. When intervention materially affects confidence or continuity, briefly identify the state preserved, the check performed, and any unresolved limitation. Provide a handoff record only when useful or requested. Do not add installation, new chats, delegation, or recurring monitoring as an automatic consequence of this skill.

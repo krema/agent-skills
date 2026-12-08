@@ -5,7 +5,8 @@
     "Generalized historical conversation and originating-user references; operational rules and evaluation outcomes unchanged.",
     "2026-10-10: Reconciled the completed upstream refresh against the original fingerprinted baseline and curated changes; retained privacy generalization and validation limits.",
     "2026-10-13: Reconciled completed upstream changes using fingerprint-matched prior files; preserved curated privacy edits and validation limits.",
-    "2026-10-18: Reconciled completed upstream changes against hash-matched prior files; retained curated privacy adaptations and validation limits."
+    "2026-10-18: Reconciled completed upstream changes against hash-matched prior files; retained curated privacy adaptations and validation limits.",
+    "2026-12-08: Reconciled validated source revision 1.8 using the matching prior source inventory. Preserved privacy adaptations, the published trigger and recovery, and existing context-policy cautions."
   ],
   "source_sha256": {
     "RESEARCH.md": "c85cf4a2a59ce92e9a879701b72b210a4b88c5aaea2b7c22b4a7dedd9d7b1ce6",
@@ -15,11 +16,11 @@
     "references/evidence.md": "04834c56f7077ce69b080794580a333b6dcaaaff711f65bb7157fde5cf22a7bf"
   },
   "reconciled_source_sha256": {
-    "VALIDATION.md": "b04137fa53db1c86d5baf77481f54a5ffa88be550adeed71397edc2ee775cdd0",
-    "RESEARCH.md": "6b9219ec91ceda06e173b3bb196acdc877b63a2ae8856a9e13cec7bf624c9c8d",
-    "SKILL.md": "2b2a2d5f2a29fbe1ab70f527d96ac9521cb112ca40a77f7a21f5bf3fd893fe14",
-    "references/evidence.md": "0844b6292cb1c37aeb638536c4867ff68b9ae42af842c1e32b7ff67924591076",
-    "references/evaluation.md": "4bf72d06de176351edb0c13f3f11c7b6d3e076274d33127582820fbadd399064"
+    "VALIDATION.md": "9c2b200654f814d27de6a4c8e0ca7f51fbf9865bde06e99de468ed694290a8de",
+    "RESEARCH.md": "a40226a92646b70f7901d00ba429cb382bdb7a0ad6e54b16c81194ea680ef47f",
+    "SKILL.md": "86fae60c1111e8e459cd4d2196060a5866f26fd3484d8e27a8581847571af1ae",
+    "references/evidence.md": "471a4a0cb45a14e5ca9b368c54445f013e53a529f25543b6eca8a569175d91f0",
+    "references/evaluation.md": "ad865abe1ebbfc1593a9525ee752a932b972ca994a1780b2dc29b85e701a6676"
   },
-  "reconciled_on": "2026-10-18"
+  "reconciled_on": "2026-12-08"
 }

@@ -1,3 +1,9 @@
+# V3 validation
+
+Static checks cover source metadata, package-relative links, preservation of existing resources, and equality of all ZIP entries to the source files. Author walkthroughs cover an audit without edits, a successful command that selects no tests, and an unavailable runtime. The walkthroughs check that the written workflow gives an explicit action in each case.
+
+T4 was added as an evaluation specification. No new agent execution, skill discovery test, or performance comparison was run. The records below describe v2 only.
+
 # Version 2 validation — 2026-10-07
 
 This version has two independent maintenance execution trials and one fresh downstream consumer trial, each run once in synthetic isolated repositories. It has no measured performance advantage over version 1 and no reliability estimate.

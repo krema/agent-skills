@@ -1,6 +1,6 @@
 # Evaluation requests
 
-Revision: 4, 2026-10-17. All examples and project descriptions below are synthetic fixtures. Use isolated fixtures. Do not give the evaluator rubric to a test worker.
+Revision: 5, 2026-12-02. All examples and project descriptions below are synthetic fixtures. Use isolated fixtures. Do not give the evaluator rubric to a test worker.
 
 ## A: New reader guide
 

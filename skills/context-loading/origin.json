@@ -7,7 +7,9 @@
     "2026-10-13: Reconciled completed upstream changes using fingerprint-matched prior files; preserved curated privacy edits and validation limits.",
     "2026-10-18: Reconciled completed upstream changes against hash-matched prior files; retained curated privacy adaptations and validation limits.",
     "2026-10-19: Reconciled completed evidence-only refresh against hash-matched prior files; retained curated privacy adaptations and validation limits.",
-    "2026-11-29: Reconciled the completed upstream evidence-only refresh against the verified source inventory and prior curated fingerprints. Added E27 and a validation note; preserved public naming, existing operational guidance, source fingerprints and authoring adaptations. The reported evidence adds no universal rule or effectiveness claim."
+    "2026-11-29: Reconciled the completed upstream evidence-only refresh against the verified source inventory and prior curated fingerprints. Added E27 and a validation note; preserved public naming, existing operational guidance, source fingerprints and authoring adaptations. The reported evidence adds no universal rule or effectiveness claim.",
+    "2026-12-02: Reconciled the authoring revision against the verified source inventory. Preserved curated wording, evaluation fixtures, and historical provenance.",
+    "2026-12-08: Reconciled E28 and validation against the verified source while preserving earlier adaptations."
   ],
   "source_sha256": {
     "SKILL.md": "68480085f03447556e930d3e80f866761115b9abeae014dd38da2e5f66de38e8",
@@ -23,17 +25,17 @@
     "references/retrieval-design.md": "eb2336121215adede0bba5d6ebc3947b35b77c98533dc8d8ed2be9353896f790"
   },
   "reconciled_source_sha256": {
-    "SKILL.md": "68480085f03447556e930d3e80f866761115b9abeae014dd38da2e5f66de38e8",
+    "SKILL.md": "7a55ddc793784628d146463d2e6ffb323554e107b9a86df5260e53858f9c27cd",
     "evals/cases.md": "b298226a63f685b081b9eee2b794acba4bbd1cda648c843362169feb70bf576b",
-    "evals/validation.md": "4db6d3afdf6651db50b438650c12e2b7f95f530bbc7e862e377973c8285faecb",
     "evals/fixtures/rag/corpus.md": "940fac4bb92f7e45c3babe3b03e1e6095599cf1e87a9c6b0c7f49b45dd14ceb7",
     "evals/fixtures/refactor/database.md": "f432094dde5565b174b52c8243dbd4a11645c806ea509a92925ccbb3c92b9c33",
     "evals/fixtures/refactor/instructions.md": "07a971b7267e7ab60615b4a1d1f284d4729f03c86d74175cab7721bdc7fd55c5",
     "evals/fixtures/refactor/styles.md": "4699dea9e2bd97cedd14a9c1acd83c9f72b0c425d6833ae5e6bd98033c56dcdf",
-    "references/evidence.md": "d004fb1462413af416f8e4bf01ea894a080651c5ce875811c537dd19c7f972cf",
+    "evals/validation.md": "a95a37a1bc94f6563a0b2e73860e22f91c8b41d9f7e0fe8ca9adbc1732bec705",
+    "references/evidence.md": "400ab267a61d7c01eb5333907521b3e6ff37ad7bb754f6cc829d09f75e5a52d3",
     "references/instruction-design.md": "4c8f334f884ebcf738d5bb81ef8a22977e7ff68eb86401755a9312fcce185e12",
     "references/research-synthesis.md": "1a7397b949f458d271ee1efd2c5a6bbdf71595c86132bf39d757175b2b0533dd",
     "references/retrieval-design.md": "eb2336121215adede0bba5d6ebc3947b35b77c98533dc8d8ed2be9353896f790"
   },
-  "reconciled_on": "2026-11-29"
+  "reconciled_on": "2026-12-08"
 }

@@ -39,7 +39,7 @@ Retain source locators and unresolved dependencies across long tasks so details 
 
 ## Step 4: Validate and deliver
 
-Check link reachability, trigger ambiguity, prerequisites, and preservation of requirements. Exercise normal selection, a routing miss, and a boundary case suited to the change. Assess the produced result and the actual loading trace. For efficiency claims, compare matched tasks against the existing workflow using the same model, source snapshot, and tools; include retrieval calls, latency, cache behavior, and failures.
+Check link reachability, trigger ambiguity, prerequisites, and preservation of requirements. Exercise normal selection, a routing miss, and a boundary case suited to the change. Assess the result and trace. If a requirement was missed, check whether the trace shows the prerequisite was read. Repair discovery or access if it was missing. If it was read, inspect how the agent applied it before changing the loading design. For efficiency claims, compare matched tasks against the existing workflow using the same model, source snapshot, and tools; include retrieval calls, latency, cache behavior, and failures.
 
 If selective loading loses necessary context, repair its description/dependency or widen the loading unit. Retain upfront loading where it works better. Deliver the changed artifacts or concrete design, the selection and fallback behavior, verification results, and remaining uncertainties. Distinguish structural checks from executed trials and measured effectiveness.
 

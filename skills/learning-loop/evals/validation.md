@@ -14,3 +14,7 @@ Structural checks for the published package are recorded in the collection's dis
 - Structure: reviewed changed guidance, evidence, integration notes, and synthetic evaluation cases for consistent scope and claims.
 - Author walkthrough: checked that stale interface experience triggers a current-contract check and that an idle event cannot override explicit turn/tool failure. No behavioral execution or host integration test was run.
 - Effectiveness: not measured. The cited study used small synthetic services; the updated skill has no benchmark result.
+
+## 2026-12-08 evidence refresh
+
+Skill Creator metadata, relative resource, JSON, privacy pattern, and complete SHA-256 inventory checks passed. In an author walkthrough, a linked summary can bring back the deleted value, so the review checks the authorized summary and normal reuse while retaining unrelated material. The inaccessible copy stays unverified. No independent execution, adapter trial, or effectiveness measurement was performed.

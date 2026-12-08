@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "review_date": "2026-11-29",
+  "review_date": "2026-12-08",
   "historical_snapshot_unchanged": "2026-10-15:37 papers,561 PDF pages",
-  "papers": 14,
-  "pdf_pages": 358,
+  "papers": 16,
+  "pdf_pages": 395,
   "records": [
     {
       "id": "R01",
@@ -646,7 +646,7 @@
         56
       ],
       "appraisal": "papers/R11.md",
-      "coverage_limit": "Full accessible manuscript including appendices A\u2013K read. All12 figures rendered; tables read from complete layout extraction, selected tables/equation checked visually. External repository, data, images and cited studies not newly inspected or executed. Internal corrections and pending experiment cells retained.",
+      "coverage_limit": "Full accessible manuscript including appendices A–K read. All12 figures rendered; tables read from complete layout extraction, selected tables/equation checked visually. External repository, data, images and cited studies not newly inspected or executed. Internal corrections and pending experiment cells retained.",
       "status": "full_accessible_manuscript_read"
     },
     {
@@ -776,10 +776,114 @@
         22
       ],
       "appraisal": "papers/R14.md",
-      "coverage_limit": "Full accessible manuscript and Appendices A\u2013T read; all6 figures/principal equations inspected visually; other tables read from full extraction, truncated wide Table3 reread. External raw trajectories, dated research logs, result packages and cited studies not newly inspected or reproduced. Internal D/D-prime/P2 correction and incomplete coverage retained.",
+      "coverage_limit": "Full accessible manuscript and Appendices A–T read; all6 figures/principal equations inspected visually; other tables read from full extraction, truncated wide Table3 reread. External raw trajectories, dated research logs, result packages and cited studies not newly inspected or reproduced. Internal D/D-prime/P2 correction and incomplete coverage retained.",
+      "status": "full_accessible_manuscript_read"
+    },
+    {
+      "id": "R15",
+      "version": "2611.16289v1",
+      "url": "https://arxiv.org/abs/2611.16289v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.16289v1",
+      "published_at_utc": "2026-11-12T04:42:55Z",
+      "revised_at_utc": "2026-11-12T04:42:55Z",
+      "retrieved_on": "2026-11-29",
+      "read_on": "2026-12-02",
+      "primary_history_checked_on": "2026-12-02",
+      "pdf_sha256": "10e64366368dc4ab6fa5045468919f9a57c57f9695cae0cc41b1dd88517e03fa",
+      "pdf_pages": 12,
+      "full_text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "bibliography_and_embedded_appendices_read": true,
+      "visual_inspection_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "appraisal": "papers/R15.md",
+      "coverage_limit": "All12 pages read; no embedded appendix. Both figures/all7 tables/formulas/listing inspected visually. Pinned PDF acquiredNov29; reading and primary unversioned history checkDec2. External code/data/cited works not newly inspected or executed. Bulk known-source histories unavailableHTTP403; no overall freshness claim.",
+      "status": "full_accessible_manuscript_read"
+    },
+    {
+      "id": "R16",
+      "version": "2612.04471v1",
+      "url": "https://arxiv.org/abs/2612.04471v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04471v1",
+      "published_at_utc": "2026-12-02T18:30:23Z",
+      "revised_at_utc": "2026-12-02T18:30:23Z",
+      "retrieved_on": "2026-12-08",
+      "read_on": "2026-12-08",
+      "primary_history_checked_on": "2026-12-08",
+      "pdf_sha256": "94cb8f7c06ec8bfdc19ca7974a40bcc03baf36eeba46f5af0f922b25ad80e00f",
+      "pdf_pages": 25,
+      "full_text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "bibliography_and_embedded_appendices_read": true,
+      "visual_inspection_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "appraisal": "papers/R16.md",
+      "coverage_limit": "Full PDF including embedded supplements and bibliography. External code, data archive and cited works not inspected or executed.",
       "status": "full_accessible_manuscript_read"
     }
   ],
   "interpretive_or_experimental_validation": false,
-  "counting_note": "Fourteen post-snapshot version-reading records (358 pages): eleven unique papers outside original37, one P12 revision and two revisions of additional papers (R04 and R02). Revisions are not independent corroboration."
+  "counting_note": "Sixteen post-snapshot version-reading records (395 pages): thirteen additional unique papers and three revisions. Revisions are not independent corroboration."
 }

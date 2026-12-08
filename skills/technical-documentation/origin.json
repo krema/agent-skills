@@ -5,7 +5,8 @@
     "Generalized historical project observations and personal preferences in the evidence ledger; operational rules unchanged.",
     "Removed residual originating-user or author-environment details from supporting records; operational rules unchanged.",
     "2026-10-10: Reconciled the completed upstream refresh against the original fingerprinted baseline and curated changes; retained privacy generalization and validation limits.",
-    "2026-10-18: Reconciled completed upstream changes against hash-matched prior files; retained curated privacy adaptations and validation limits."
+    "2026-10-18: Reconciled completed upstream changes against hash-matched prior files; retained curated privacy adaptations and validation limits.",
+    "2026-12-02: Reconciled discovery metadata and explicit routing for drift reviews against the verified source baseline."
   ],
   "source_sha256": {
     "SKILL.md": "e32c5c882e0f73070cc373f5fee5dfb708b582f32cdb737fbc9e6d1274567a6c",
@@ -18,14 +19,14 @@
     "references/writing.md": "bcfe4c40ddc604ad181acedd651ba6952330fc22d28931bbeb0d57c874910b48"
   },
   "reconciled_source_sha256": {
-    "SKILL.md": "e32c5c882e0f73070cc373f5fee5dfb708b582f32cdb737fbc9e6d1274567a6c",
-    "evals/requests.md": "809f0be49a95fc550af91d18f40c47100047cb4165aa0174d598b078ec9ec82c",
-    "evals/rubric.md": "9a94ed1bd73741f6cc71e6562b73c5f1e8e2edc6206ec73a606df1d3bae435f4",
-    "references/evidence.md": "405eed02b0a9fde225f5fea326f4b417b350fec74b731689da5b9b93d88ee8ee",
-    "references/validation.md": "5a721ab0d73c4b4eda1a35e426e6dc3c2fa96a42d85dc8bd1b4ff18708e12a04",
+    "SKILL.md": "6fa5d8011d13fda183ac4b4885c42efbc49b67078f068ec1a9f69827c4dad8ce",
+    "evals/requests.md": "df0a3d2aae8d2fd42d9fee40c73e060524a9a0b4831e6e96537c3ac44d02a87d",
+    "evals/rubric.md": "b4506c93a534e5a8692544dcc5105f3b35c713da59e43bbd41cf37f80b9cc409",
+    "references/evidence.md": "58d9ea91dbcc521184abba28676a4432dfff4627468fffec550930ec47b3f607",
+    "references/validation.md": "656fade5c7b100be9a1b76f75754d155865fc3fa55834315e02f6de08d0d3ff9",
     "references/guide-patterns.md": "f8b14f14675006b5de834184b0516244cc7d67378c988c64488c4b010b08a361",
     "references/writing.md": "bcfe4c40ddc604ad181acedd651ba6952330fc22d28931bbeb0d57c874910b48",
     "references/maintenance.md": "6528255d895adbc2c63c31b847ab8e089351b88ffc065a1f12eb366d43eeef1e"
   },
-  "reconciled_on": "2026-10-18"
+  "reconciled_on": "2026-12-02"
 }

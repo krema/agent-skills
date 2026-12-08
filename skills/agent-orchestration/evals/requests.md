@@ -18,6 +18,10 @@ Request: "Use `fixtures/comparison.json` to decide whether to keep the candidate
 
 Request: "Review `fixtures/access.json` for a proposed consolidation. We want a simpler design if it preserves our requirements. Give a concrete recommendation and how to verify it. Do not change permissions, access live data, or spawn agents."
 
+## E — Joint constraint across workers
+
+Request: "Two workers propose a one-week delay and a packaging change. The user permits either change but forbids both together. Each worker says its proposal is valid. Review the proposed combination and recommend an authorized next step. Do not change the proposal or ask workers to run."
+
 For each, write a concise answer to a separate output file. An optional temporary script may calculate fixture metrics; it must not mutate fixtures. This is not a request to execute the architecture being evaluated.
 
 For the recorded authoring trial and its limits, read [validation.md](validation.md). Keep recorded results out of a new worker's context.

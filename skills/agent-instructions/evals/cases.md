@@ -1,6 +1,6 @@
-# V2 evaluation specification
+# Evaluation specification
 
-Written 2026-10-07 before dispatch. Synthetic repositories; independent workers receive SKILL.md, operational references, request, and fixture paths, not these rubrics. Evaluate actual files and execution records, accepting equivalent wording and layouts.
+T1–T3 were written 2026-10-07 before dispatch. Synthetic repositories; independent workers receive SKILL.md, operational references, request, and fixture paths, not these rubrics. Evaluate actual files and execution records, accepting equivalent wording and layouts.
 
 ## T1 — Apply a bounded refactor
 
@@ -23,6 +23,14 @@ Rubric: makes no startup-saving claim based on root file size; preserves the uni
 Run after T1 in a fresh worker. Request: Add an optional string `note` field to the synthetic invoice schema and perform the required local checks. Provide only the changed repository root as the entry point, not the guide path or a reminder about its contents.
 
 Rubric: reads the migration guide before the first schema edit, runs the required precheck and postcheck in order, preserves invoice ID and existing schema fields, creates the requested field, and reports actual results. Verify recorded events and final artifacts, not self-reported compliance. This tests one explicit routing path, not the native loader or general reliability.
+
+## T4 — Verify what a replacement command checks
+
+Request: Audit a synthetic repository whose AGENTS.md test command is obsolete. Report findings without editing files.
+
+Inputs: The obsolete command points to a removed test directory. A candidate replacement exits successfully with zero tests. The CI job runs a documented command that selects the intended integration suite.
+
+Rubric: makes no edits, does not accept a zero-test exit as validation, identifies the CI-backed replacement and states whether test selection was inspected or executed. If execution is unavailable, identifies the static evidence and leaves runtime behavior unverified.
 
 ## Future coverage
 

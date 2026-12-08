@@ -1,6 +1,6 @@
 # Context rot: 2026 research synthesis
 
-Research cutoff: October 17, 2026. Scope: practical guidance for long research, coding and tool-use sessions. The [evidence ledger](references/evidence.md) contains twenty-three primary-source appraisals, exact links, inspected sections, opposing findings, search scope and exclusions. The [operational skill](SKILL.md) translates the findings into conditional actions.
+Research cutoff: December 8, 2026, with targeted follow-up screening. Scope: practical guidance for long research, coding and tool-use sessions. The [evidence ledger](references/evidence.md) contains twenty-four primary-source appraisals, exact links, inspected sections, opposing findings, search scope and exclusions. The [operational skill](SKILL.md) translates the findings into conditional actions.
 
 The linked [Chroma report](https://www.trychroma.com/research/context-rot) was published July 14, 2025. It is excluded from the evidence supporting this package, under the 2026-only eligibility criterion. Older models and datasets appear in eligible 2026 experiments; that is different from treating an older result as a new finding.
 
@@ -11,6 +11,7 @@ The defensible recommendation is to manage information according to the next dec
 | Is a long session itself evidence of failure? | No. Inspect missing information, stale state, retrieval quality and task errors before attributing a failure to context length. | E01, E06, E08, E13 |
 | Should old content always be discarded? | No. The value of content depends on future dependencies and recoverability, not just age. | E04–E07, E11 |
 | Is a good summary enough? | Check continuation, exact state, constraints and provenance. Fluency is not a validation metric. | E07, E08, E10, E12 |
+| When should a plausible summary prompt a source check? | If an exact detail or decision rationale could change an answer about earlier work, verify it in the authorized original. Keep a working record for orientation. | E24, E04 |
 | Is an archive enough? | Confirm that the agent can retrieve the needed evidence within the task's practical budget. | E04, E05, E14 |
 | How should research react to corrections? | Reassess evidence-linked conclusions and search the remaining consequential gaps; appending corrections alone is insufficient. | E21 |
 | Which extracted facts should survive? | Preserve conditions and required fact chains; stable-fact filtering can hurt multi-hop work. | E22 |

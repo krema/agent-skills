@@ -21,4 +21,10 @@ Fixture execution validates a synthetic test input, not automatically the decisi
 
 Empirical questions remain about mode/scope separation in new tasks, useful reference selection, tracing real effect paths, actual recovery decisions, and qualified claims under pressure for blanket guarantees. Demonstrating performance gains from the skill would require suitable baseline/revised trials and representative tasks.
 
-Neither the literature nor the fixture establishes universal determinism or accuracy guarantees. The research cutoff remains 2026-10-13; version-dependent implementations must check the actual contract.
+Neither the literature nor the fixture establishes universal determinism or accuracy guarantees. The baseline research cutoff is 2026-10-13. Dated follow-ups appear in the evidence reference. Version-dependent implementations must check the actual contract.
+
+## Recovery clarification, 2026-12-08
+
+- Structural checks passed for the package metadata, 21-file inventory, 21 local Markdown links, seven JSON documents, and six request-to-rubric mappings with their input files. The package introduces no new runtime dependency.
+- The C05 author walkthrough followed the recovery reference against each operation. A preserves confirmed success. B and D require reconciliation of uncertain effects, and D's local lock cannot coordinate both machines. C is reserved and unsent. E can receive the stored result for its pending call without rerunning the tool. F's earlier call and task state cannot settle the pending effect. The fixture check verified the matching and mismatched bindings directly.
+- The walkthrough and data checks did not execute a recovery controller or run an independent agent trial. The earlier fixture execution remains evidence for its original audit case. There is no measured effectiveness claim for this update.

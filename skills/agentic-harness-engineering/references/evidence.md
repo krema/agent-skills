@@ -1,6 +1,6 @@
 # Evidence and operational implications
 
-**Package and English edition: 2026-10-14. Research cutoff and source access: 2026-10-13.** Intended tasks: general design, audit, and improvement of harnesses for agentic software development. No project-specific repository layout, approval sequence, platform, or installation is assumed.
+**Original English edition: 2026-10-14. Baseline research cutoff and source access: 2026-10-13.** E07 includes a dated follow-up. Intended tasks: general design, audit, and improvement of harnesses for agentic software development. No project-specific repository layout, approval sequence, platform, or installation is assumed.
 
 The targeted narrative review covers **95 sources**: 79 scientific works, including surveys/position papers, and 16 engineering/documentation sources. Selected full-text passages were inspected for 36 scientific works; abstracts and metadata for 43; relevant article/documentation passages for the other 16. This is not complete reading, replication, or an exhaustive systematic review. The [catalog](sources.md), [JSON](sources.json), and [search log](search-log.md) record versions, access, and inspection depth.
 
@@ -43,6 +43,8 @@ The targeted narrative review covers **95 sources**: 79 scientific works, includ
 ## E07 — Resumption can repeat operations
 
 [D10](https://docs.langchain.com/oss/python/langgraph/persistence)–[D13](https://docs.temporal.io/activities): live documentation passages inspected on 2026-10-13, API/ENG. Persistence, interrupt/resume, and activity retries have different contracts. Re-execution may require idempotency. **Implication:** check the repeat point in the deployed version; reconcile uncertain remote effects first. Local locks and persisted history alone do not prove global exactly-once semantics.
+
+[Suneja et al., Measuring Session State Recovery for Crashed LLM Agents](https://arxiv.org/html/2612.00477v1) (v1 submitted 2026-11-30, accessed 2026-12-08, §§ III–V, EMP/ENG). On 50 baseline-passing tasks per benchmark, self-hosted Gemma-4-26B-A4B reproduced uninterrupted TauBench and AppWorld runs when the full conversation and recorded tool results were restored. Without a conversation snapshot, 78% and 95% of the respective crash-resume runs passed. The experiment used deterministic inference, a warm cache, and crashes at model-call boundaries. It did not isolate result delivery from conversation restoration or measure recovery from a remote effect whose result never reached the harness. **Implication:** deliver a durably recorded result only when it matches the pending call and resumed state. Reconcile uncertain effects separately. The study does not establish a general recovery rate.
 
 ## E08 — More information or roles do not universally help
 
