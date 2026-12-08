@@ -8,7 +8,7 @@ import subprocess
 
 # Repository tooling and human maintenance docs are not the installed plugin.
 ARTIFACT_PATHS = ('skills', '.claude-plugin', '.codex-plugin', '.agents/plugins',
-                  '.github/plugin', 'LICENSE', 'provenance.json')
+                  '.github/plugin', 'assets/krema-skills.svg', 'LICENSE', 'provenance.json')
 
 
 def git(*args):

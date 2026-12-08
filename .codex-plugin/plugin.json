@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Krema's growing collection of reusable skills for Claude Code, Codex, and GitHub Copilot.",
   "author": {
     "name": "krema",
@@ -13,6 +13,8 @@
   "interface": {
     "displayName": "Krema Skills",
     "shortDescription": "Reusable skills for everyday agent work.",
-    "category": "Productivity"
+    "category": "Productivity",
+    "logo": "./assets/krema-skills.svg",
+    "composerIcon": "./assets/krema-skills.svg"
   }
 }

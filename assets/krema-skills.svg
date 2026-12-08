@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Krema Skills</title>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#222248"/>
+  <rect x="39" y="39" width="63" height="63" rx="15" fill="#A89AF5"/>
+  <rect x="23" y="23" width="70" height="70" rx="17" fill="#FFF2DC" stroke="#222248" stroke-width="4"/>
+  <path d="M43 40v37 M71 40 51 58l21 19" fill="none" stroke="#222248" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

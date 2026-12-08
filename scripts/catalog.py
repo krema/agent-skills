@@ -15,9 +15,10 @@ def manifests(root=ROOT):
     marketplace = dict(name="krema", owner={"name": "krema"},
                        metadata={"description": DESCRIPTION, "version": version},
                        plugins=[dict(name="skills", source="./", description=DESCRIPTION, version=version)])
+    codex_icon = "./assets/krema-skills.svg"
     codex_plugin = dict(plugin, skills="./skills/", interface={
         "displayName": "Krema Skills", "shortDescription": "Reusable skills for everyday agent work.",
-        "category": "Productivity"})
+        "category": "Productivity", "logo": codex_icon, "composerIcon": codex_icon})
     codex_marketplace = dict(name="krema", interface={"displayName": "Krema"}, plugins=[{
         "name": "skills", "source": {"source": "local", "path": "./"},
         "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
