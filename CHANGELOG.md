@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0 — 2026-12-10
+
+- Add `egm-to-superpowers-plan` to turn a reviewed EGM design into a single independently reviewed Superpowers TDD plan.
+
 ## 2.1.1 — 2026-12-08
 
 - Add the Krema Skills icon to the Codex Plugins Directory listing and composer.
