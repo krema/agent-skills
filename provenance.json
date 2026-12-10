@@ -439,6 +439,23 @@
     "title": "Copilot Usage Baseline",
     "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Entrypoint trigger boundaries, numbered phases, and explicit recovery clarified during skill-creator review."
   },
+  "egm-to-superpowers-plan": {
+    "published_sha256": {
+      "SKILL.md": "e7990feb00d95365d8732787fd6c0ff5e01fc430e987a30e8a11ac39a3c2e3b2",
+      "references/agent-assignments.md": "e50e552a07b488358ab99d402b556ad5cb4ae83d56d7ab002a508b39aa7cb814",
+      "references/fidelity-repair.md": "86de0d237a0e5aece8f4776a543c8539fa583c4ec37a5bce6355c1dd34acf0b1",
+      "tests/acceptance.md": "61cbaa8d245e8ac998c8e626f6c0375cbded312844ed413dc042a3a1c9072c27"
+    },
+    "source_name": "egm-to-superpowers-plan",
+    "source_sha256": {
+      "SKILL.md": "e7990feb00d95365d8732787fd6c0ff5e01fc430e987a30e8a11ac39a3c2e3b2",
+      "references/agent-assignments.md": "e50e552a07b488358ab99d402b556ad5cb4ae83d56d7ab002a508b39aa7cb814",
+      "references/fidelity-repair.md": "86de0d237a0e5aece8f4776a543c8539fa583c4ec37a5bce6355c1dd34acf0b1",
+      "tests/acceptance.md": "61cbaa8d245e8ac998c8e626f6c0375cbded312844ed413dc042a3a1c9072c27"
+    },
+    "title": "From reviewed design to one TDD plan",
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+  },
   "learning-loop": {
     "published_sha256": {
       "SKILL.md": "c3e40157001a572ebf470c1dfd7b36215e9f8139fd86afe196d0417ecd1228c4",
