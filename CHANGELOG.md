@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.0 — 2026-12-10
+
+- Add Three-Lens Code Review for production, maintainability, and security review.
+- Research to Skill checks source reuse, license notices, and evidence before delivery.
+- The new skill and guidance have not been independently validated for effectiveness.
+
 ## 2.2.0 — 2026-12-10
 
 - Add `egm-to-superpowers-plan` to turn a reviewed EGM design into a single independently reviewed Superpowers TDD plan.
