@@ -27,9 +27,13 @@ Continue research while an unresolved claim could materially change the design; 
 ## Step 3: Build and test
 
 Read [build-and-install.md](references/build-and-install.md) when synthesizing the package. Write the smallest sufficient `SKILL.md`: clear trigger, necessary decisions, actions, checks, recovery, and deliverable. Keep detailed evidence and specialized patterns in references with explicit loading conditions.
+Before incorporating source material, assess what is copied, adapted, or used only as evidence. Follow the source and license checks in [build-and-install.md](references/build-and-install.md#source-reuse-and-license-notices); preserve required notices in every delivered format, and report unresolved reuse rights.
+
 Translate evidence into decisions an agent can execute: identify the observable condition, the action it changes, and a completion or failure signal. Keep applicability and uncertainty in the rule itself; a caveat buried in evidence does not qualify an unconditional command. Check that the obligation is no stronger than its support warrants. Apply requested improvements, preserve essential constraints, and omit unsupported rituals, arbitrary thresholds, mandatory extra agents, and generic advice that changes no decision.
 Add scripts only for a concrete repeatable operation, then test their actual behavior. Add realistic evaluation requests and outcome-based rubrics before trials. Test important normal, failure, and boundary behavior where feasible. When followability is uncertain, execute realistic tasks and inspect actual actions or artifacts; an author’s description of intended behavior is only a walkthrough. Separate structural validation, walkthroughs, execution trials, and downstream effectiveness. If execution is unavailable, identify the consequential decisions that remain untested.
 Repair demonstrated problems and recheck affected behavior. Favor narrow corrections over new universal rules. Describe a package with only structural checks and walkthroughs as structurally validated, behaviorally untested. A missing behavioral trial can be disclosed; broken required resources or scripts must be repaired or the dependent capability removed before labeling the package ready.
+
+Before delivery, open the exact versions cited and check that each claim central to the skill’s behavior or reported effectiveness is supported by its source or test result. If you used an existing skill or template, compare the relevant passages, record what you reused or rewrote, and verify any required license notices in the delivered package.
 
 ## Step 4: Deliver and install
 

@@ -2,6 +2,12 @@
 
 Reviewed 2026-10-07. This is a targeted design rationale, not a comprehensive study of research methods. The complete research-to-skill workflow has not been experimentally shown to be optimal. Source appraisal, traceability, and installation safeguards are engineering choices; local behavior checks are still needed.
 
+## Source reuse and distribution notices — 2026-12-10
+
+The [MIT license](https://opensource.org/license/mit), inspected 2026-12-10, conditions reuse of copies or substantial portions on inclusion of its copyright and permission notice. The [Apache-2.0 license](https://www.apache.org/licenses/LICENSE-2.0), section 4, inspected the same day, specifies distinct redistribution, modification and conditional NOTICE requirements. Neither license makes a generic research citation a substitute for its required terms. [GitHub's no-license guidance](https://choosealicense.com/no-permission/) cautions that missing license terms generally do not grant permission to copy, modify or share. [WIPO's explanation](https://www.wipo.int/en/web/copyright/protection) distinguishes expression from ideas and methods; application to a particular adaptation depends on facts and jurisdiction. These sources state different legal or explanatory principles; they do not prove compliance for a generated package.
+
+Engineering inference: assess actual reuse and applicable terms before incorporation, keep provenance distinct from legal notices, and verify notices in each distributed form. For ambiguous adaptations, disclose uncertainty and use conservative attribution rather than applying a fixed similarity threshold. This addition follows an observed omission in a generated skill's third-party notices; it has not been validated by a controlled behavioral trial or legal opinion.
+
 ## M01 — Skill format and conditional loading
 
 [Agent Skills specification](https://agentskills.io/specification), live specification, accessed 2026-10-07; relevant format and resource sections inspected. Normative evidence for frontmatter, directory naming, and optional resources. It describes progressive disclosure, but does not experimentally establish an optimal instruction length. This skill uses the format and conditional references without treating the specification's length recommendations as a quality threshold.
