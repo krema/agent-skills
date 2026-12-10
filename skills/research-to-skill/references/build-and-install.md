@@ -14,6 +14,16 @@ For consequential rules, make the decision followable: what observable condition
 
 Review the generated skill from its eventual user's task. Keep research, packaging, and installation procedures in the authoring workflow unless they are part of the generated skill's actual purpose. Do not substitute arbitrary word/line limits for checking omitted requirements, ambiguity, contradiction, repetition, and actual behavior.
 
+## Source reuse and license notices
+
+For each material source, record its author or copyright holder if known, source URL and inspected revision, applicable license and exact license text or notice, and intended use: evidence or ideas only; quotation; copied or adapted expressive text, code, templates, or assets; or a dependency. Distinguish the generated skill's own license from those of incorporated material. A citation documents provenance; it does not itself grant reuse rights. A linked or independently installed dependency is not automatically redistributed. Use the actual source and its applicable license, not a catalog's license label alone; resolve conflicting, absent, or unclear terms before copying or distributing affected material.
+
+When a source is reused as expression, check the exact license and any applicable file-level terms, existing notices, modification requirements, and compatibility with the intended package and distribution. Preserve the required copyright, license, attribution, modification and NOTICE information wherever the governing terms require it. MIT, for example, requires its copyright and permission notices in copies or substantial portions; Apache-2.0 has distinct license, change, and conditional NOTICE obligations. A bibliography or a link alone may not satisfy these requirements. Do not assume that a license for code covers third-party examples, datasets, or images in the same repository.
+
+If the source informs only ideas or factual claims and no expressive content is incorporated, cite the source and describe the influence without asserting that copying occurred or automatically adding the entire license. Whether close adaptation constitutes protected expression can be uncertain and jurisdiction-dependent: flag the uncertainty, preserve a conservative attribution and applicable notices where feasible, and avoid declaring the result legally independent or compliant. A fixed word-count or similarity threshold cannot settle that question.
+
+If rights or compatibility remain unresolved, do not copy, distribute, or install the affected material as cleared. Continue independent work: omit or replace the material where appropriate, document the blocker and assumptions, and seek rights clarification or qualified legal review if needed. Do not invent a license, copyright owner, permission, or universally required notice filename. Record the reuse assessment and choices alongside the evidence; distinguish citations for research from notices required for redistributed material.
+
 ## Validation
 
 Check metadata, relative file links, dependencies, placeholders, and conditional reference loading. Use the target agent's existing skill validator if available; otherwise inspect these directly. Format checks are not a behavioral quality score.
@@ -39,6 +49,8 @@ When measured skill gains drive optimization, retirement, or selective loading, 
 ## Package
 
 Validate required resources and links in the actual delivered layout. When a ZIP is requested or is the agreed delivery format, create it with one top-level skill folder and all its referenced resources. Keep an existing delivered archive consistent with authorized revisions. The following archive checks apply only when delivering an archive: Exclude caches, credentials, test scratch, and unrelated files. Inspect archive entries and extract to a temporary location; verify links and rerun required executable checks from that location. A package is not self-contained if it needs the author's workspace files. Report checks that were omitted and why.
+
+Inspect the actual folder, generated plugin or marketplace, archive, and installed copy when applicable: each independently distributed form must carry the notices its included material requires, not merely a notice in an omitted source repository. Check generated copies against their sources and report unresolved licensing or notice gaps. A passed file check establishes presence, not legal compliance.
 
 ## Install in the target agent when requested
 
