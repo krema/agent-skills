@@ -479,6 +479,27 @@
     "title": "Learning Loop",
     "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
+  "organize-files": {
+    "published_sha256": {
+      "SKILL.md": "a5e5448aad3ee76965d47b3424ed196c67fc0fe0bf5a18838dbcaaa2b8b49988",
+      "evals/cases.md": "719689e2cdc8b87d5e36e7ff7d202c695fc1ed65116fb16acb956ba74f42087d",
+      "evals/test_inventory.py": "7bdf6de7728c3741c415b922120b4eacc26dcdda1b9adda2c2fe7e0048258591",
+      "references/evidence.md": "1718a2b2b2afa6e5f56359af7efc656f0288f4ba268e12c8088bd642eb99ca19",
+      "references/file-types.md": "0d5bf0bf5f2b39ce334f8b21ce6304d67af2b1da2db54c7642da5633608de8cc",
+      "scripts/inventory.py": "574acfe8a73ca5f48a288384aa3681b17343b5606cbc8dd8344ef0b49a5cc356"
+    },
+    "source_name": "organize-files",
+    "source_sha256": {
+      "SKILL.md": "a5e5448aad3ee76965d47b3424ed196c67fc0fe0bf5a18838dbcaaa2b8b49988",
+      "evals/cases.md": "719689e2cdc8b87d5e36e7ff7d202c695fc1ed65116fb16acb956ba74f42087d",
+      "evals/test_inventory.py": "7bdf6de7728c3741c415b922120b4eacc26dcdda1b9adda2c2fe7e0048258591",
+      "references/evidence.md": "1718a2b2b2afa6e5f56359af7efc656f0288f4ba268e12c8088bd642eb99ca19",
+      "references/file-types.md": "0d5bf0bf5f2b39ce334f8b21ce6304d67af2b1da2db54c7642da5633608de8cc",
+      "scripts/inventory.py": "574acfe8a73ca5f48a288384aa3681b17343b5606cbc8dd8344ef0b49a5cc356"
+    },
+    "title": "Organize Files",
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
+  },
   "research-to-skill": {
     "published_sha256": {
       "SKILL.md": "59ab177d76bdaf54b79a00453838591d3d515352de654bf86a4ebeba48b1fd61",

@@ -10,7 +10,7 @@ Install skills globally with [`npx skills`](#global-installation-with-npx-skills
 
 Choose a category for your task and use an example request to get started.
 
-[Agent instructions and context](#agent-instructions-and-context) · [Research and evidence](#research-and-evidence) · [Documentation and work planning](#documentation-and-work-planning) · [Skill and workflow improvement](#skill-and-workflow-improvement) · [GitHub Copilot usage](#github-copilot-usage)
+[Agent instructions and context](#agent-instructions-and-context) · [Research and evidence](#research-and-evidence) · [Documentation and work planning](#documentation-and-work-planning) · [Skill and workflow improvement](#skill-and-workflow-improvement) · [File management](#file-management) · [GitHub Copilot usage](#github-copilot-usage)
 
 ### Agent instructions and context
 
@@ -55,6 +55,14 @@ Refine existing guidance and learn from corrections and verified outcomes.
 | [Agent Instructions Optimizer](skills/agent-instructions-optimizer/SKILL.md) | A skill or agent-facing document needs a substantive review or rewrite. | “Improve this skill: remove redundant guidance and preserve its conditions and recovery steps.” |
 | [Learning Loop](skills/learning-loop/SKILL.md) | Corrections and verified outcomes should improve future workflows. | “Review these supplied logs and propose scoped improvements to our guidance.” |
 | [AI-DLC Engineering](skills/ai-dlc-engineering/SKILL.md) | Designing or assessing an AI-assisted software development lifecycle. | “Design a pilot to evaluate our AI-assisted development workflow against its current baseline.” |
+
+### File management
+
+Organize local files by project and keep track of changes.
+
+| Skill | Use it when… | Example request |
+| --- | --- | --- |
+| [Organize Files](skills/organize-files/SKILL.md) | Mixed folders contain related documents, revisions and possible duplicates. | “Group my downloads by project and show me the proposed moves before changing anything.” |
 
 ### GitHub Copilot usage
 
