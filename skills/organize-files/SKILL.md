@@ -9,13 +9,14 @@ description: Review and organize local files by project and purpose, compare dup
 
 Identify the source, recursion, filters, destination and actions the user authorized. For a review or plan, leave originals in place. A sorting request permits in-scope moves. Renaming and deletion need specific authorization. Apply prior approval only within its original scope. If the user requested execution followed by review, proceed through verification.
 
-Check for cloud placeholders, existing destinations, earlier reports and linked projects before scanning. For a stable local folder run [inventory.py](scripts/inventory.py) from the skill directory with Python 3.
+Check cloud placeholders, prior reports, existing destinations and project boundaries first. Use [inventory.py](scripts/inventory.py) from the skill directory only on a stable local tree where listing all names and metadata is authorized. It requires Python 3 and POSIX directory handles with no-follow support. Reject symbolic links in the source path. Keep repositories, libraries and application packages intact. If the selection cannot be expressed safely, use a scoped listing before any content reads. For changing paths use a stable snapshot or defer affected reads.
 
 ```sh
-python3 scripts/inventory.py "SOURCE"
+python3 scripts/inventory.py "SOURCE" --metadata-only
+python3 scripts/inventory.py "SOURCE" --include '*.png' --include '*.PNG'
 ```
 
-Add `--recursive` only for requested subfolders. Save JSON Lines to a new working file outside the source. The helper lists visible regular files, hashes equal-size groups with SHA-256 and reports skipped entries and errors. It reads file contents for hashing. Use a scoped metadata listing instead if the scan would download cloud files, include excluded folders or traverse project boundaries. Keep repositories, libraries and application packages intact. Avoid following links. Use a stable snapshot if paths may change during scanning.
+Omit --include only for all files in scope. Patterns match basenames case-sensitively. Add --recursive only for approved subtrees. Inspect JSON Lines for errors and skipped entries including dot-prefixed names and symbolic links. The default groups selected files by size in memory and may read every byte to compute SHA-256 for equal-size candidates. Use --metadata-only for large collections or to avoid opening file contents, then examine authorized subsets. Keep saved reports outside the source.
 
 ## 2. Assess content
 
@@ -30,14 +31,24 @@ Group by purpose within existing projects. For example, keep a kitchen invoice, 
 
 ## 3. Plan and execute
 
-Record source path, size, modification time, available digest, contents, category, recommendation, reason, action, planned and actual destination, status and error. Keep a machine-readable journal and a readable summary. Escape formula-like CSV fields. For planning requests, report projected totals, destinations and conflicts and stop here.
+For a small read-only review, summarize in chat. For plans, show source, category, brief description, reason, action, destination, conflicts and projected totals. Stop here for planning requests.
 
-Recheck identity and destination boundaries including links before each authorized action. Account for case and Unicode collisions. Use a move that fails if the destination exists. Skip conflicts. Across volumes, copy exclusively and verify contents and relevant metadata before removing the source within scope. Use recoverable system trash for approved removals. If unavailable, keep the original and report the failure. Never empty the trash.
+Before the first change, create a durable journal outside the input and destination trees. Record scope and authorization, group and operation IDs, paths, size, timestamps, filesystem identity (device and inode where available) and a fresh content digest for each file to change. Keep descriptions minimal and omit private payloads. Escape formula-like CSV fields in summaries.
+
+1. Preflight every companion set together, including sidecars and relative references. If any member lacks authorization, has changed or faces a collision, skip the set. Check case, Unicode and link boundaries. Use exclusive operations that fail on occupied targets. If identity or safe execution cannot be established, leave the set unresolved.
+2. Persist intent before each operation and flush the observed result immediately afterward, including actual paths, identities, digest, status, errors and any restore handle. Stop changes if logging fails. Recheck paths and identity before acting. Stop the group on partial failure and continue independent groups only.
+3. On one volume use a no-clobber move. Across volumes copy each member exclusively, record each copy, then verify every destination against source content and required metadata. Persist each verification separately. An authorized move permits retiring the verified source within that move. If that scope is unclear, preserve both copies. Recheck both identities and digests before each retirement and use recoverable system trash. Log each retirement separately. For separately approved removals use the same trash procedure. If unavailable, keep originals and report the incomplete action. Never empty the trash.
 
 ## 4. Verify and recover
 
-Log intent before each change and record its observed result immediately. After interruptions reconcile both paths and identity before retrying. Skip completed actions, isolate ambiguous states and continue independent work. Reconcile every input with one final status. Report moved, trashed, unchanged and unresolved totals, destinations, journal location and limitations.
+After interruption, reconcile the entire group against the journal before retrying. Check both paths, identities, digests and trash receipts. Matching size and time alone cannot establish identity.
 
-For authorized undo, reverse completed actions in reverse order. Check identity and original path availability, use system restore for trashed entries and record conflicts without overwriting anything.
+- For an unchanged source with an absent target, retry only a pending, authorized action.
+- With both paths present, resume verification only for a recorded copy whose identity still matches. Preserve uncertain or partial copies. Resume retirement only after the whole group passes verification again.
+- With the source gone, require evidence of the intended result, including a matching target or trash receipt. Skip confirmed completions. Flag missing evidence, replacements or unexpected occupants and leave the affected set untouched.
+
+For authorized undo, preflight each group and reverse completed steps in reverse order. Restore trashed originals through the system first. Verify restoration before retiring any created copy within the undo scope. Never overwrite new occupants. Journal undo and reconcile partial outcomes as above.
+
+Count each selected input once as moved, trashed, unchanged or unresolved. Count skipped entries separately and flag scan errors that limit coverage. Report actual destinations, journal location and limitations.
 
 For maintenance, see [evidence](references/evidence.md) and [evaluation cases](evals/cases.md).
