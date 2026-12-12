@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.0 — 2026-12-12
+
+- Add Organize Files for local inventory, content review, duplicate checks and reversible file organization.
+
 ## 2.3.0 — 2026-12-10
 
 - Add Three-Lens Code Review for production, maintainability, and security review.
