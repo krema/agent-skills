@@ -12,6 +12,7 @@ Before submitting:
 python3 scripts/validate.py
 python3 -m unittest discover -s tests -v
 python3 -m unittest discover -s skills/agent-instructions-optimizer/evals -p 'test_*.py' -v
+python3 -B -m unittest discover -s skills/organize-files/evals -p 'test_*.py' -v
 ```
 
 See [maintenance](docs/maintenance.md) for generated files and synchronization. If you change a synchronized skill directly, its provenance checks will intentionally fail until the maintainer reconciles the local source and regenerates the export. Do not fabricate source hashes to make checks pass.

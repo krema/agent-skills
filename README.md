@@ -62,7 +62,7 @@ Organize local files by project and keep track of changes.
 
 | Skill | Use it when… | Example request |
 | --- | --- | --- |
-| [Organize Files](skills/organize-files/SKILL.md) | Mixed folders contain related documents, revisions and possible duplicates. | “Group my downloads by project and show me the proposed moves before changing anything.” |
+| [Organize Files](skills/organize-files/SKILL.md) | You need a content-based plan for a mixed folder, including revisions and possible duplicates. | “Dry-run my downloads by project and flag files that still need review.” |
 
 ### GitHub Copilot usage
 

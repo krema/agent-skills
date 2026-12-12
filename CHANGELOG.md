@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.0 — 2026-12-12
+
+- Organize Files adds resumable content review, a file-by-file dry-run plan and a read-only coverage and conflict checker.
+
 ## 2.4.0 — 2026-12-12
 
 - Add Organize Files for local inventory, content review, duplicate checks and reversible file organization.
