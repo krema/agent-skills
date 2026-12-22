@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6.0 — 2026-12-22
+
+- Research to Skill checks whether sources preserve a claim’s material qualifiers and records mismatches or explicit revisions.
+- This guidance is based on a fact-verification study and an author walkthrough. Its effectiveness in this skill has not been measured.
+
 ## 2.5.0 — 2026-12-12
 
 - Organize Files adds resumable content review, a file-by-file dry-run plan and a read-only coverage and conflict checker.

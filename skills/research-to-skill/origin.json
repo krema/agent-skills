@@ -13,7 +13,9 @@
     "2026-11-29: Added conditional safeguards when measured skill gains drive optimization, retirement, or selective loading: separate selection from held-out assessment, use suitable null comparisons where feasible, and inspect system/grader changes. Added a synthetic evaluation case and documented primary evidence and limits. Original source fingerprints remain unchanged; the recommendation has not been trialed in this package.",
     "2026-12-02: Refreshed the SkillsBench lift reanalysis from arXiv v1 to v2 after corrected data accounting and its held-out loss result; updated the synthetic evaluation case to distinguish selected-group averages from individual harm. Added a scoped review of an anytime-valid registry-admission preprint; clarified the trigger description to exclude standalone research without skill work, consistent with the existing body boundary. No research-derived workflow rule changed. Original source fingerprints remain unchanged; this refresh is evidence maintenance, not a behavioral trial.",
     "2026-12-02 authoring review: Made the review-only exit explicit and tied installation during an evidence refresh to authorization for the current request. Updated both evaluation scenarios. Original source fingerprints are unchanged.",
-    "2026-12-08: Added trace-based diagnosis for failed trials that exercise normal skill discovery, with supporting evidence and a synthetic evaluation case. Preserved original source fingerprints."
+    "2026-12-08: Added trace-based diagnosis for failed trials that exercise normal skill discovery, with supporting evidence and a synthetic evaluation case. Preserved original source fingerprints.",
+    "2026-12-15: Added claim-qualifier alignment guidance, supporting evidence, and a synthetic evaluation case. Original source fingerprints are unchanged; effectiveness has not been measured.",
+    "Reconciled the merged public authoring review and source and license checks with the subsequent evidence refresh. Original source fingerprints are unchanged."
   ],
   "source_sha256": {
     "SKILL.md": "0f7956b8a0b038e7cc9fdcddfa4919b26e6dd77ee869fb593bc7dfcfb1511d42",

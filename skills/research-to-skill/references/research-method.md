@@ -6,6 +6,8 @@ State the research question in terms of agent behavior and intended outcomes. Id
 
 Build a short coverage map of these decisions. Search with topic synonyms, mechanism names, official documentation, relevant papers, original repositories/issues, and first-party engineering reports. Include counterqueries such as failures, limitations, negative results, replications, and alternatives. Source categories are tools for coverage, not a checklist requiring irrelevant sources in every domain.
 
+When verifying a specific claim, retain its decision-relevant qualifiers, such as population, time, quantity, comparison, and negation. Compare each candidate source against the original claim before using it as support. If a qualifier is missing or differs, record the mismatch and seek aligned evidence or leave the claim unresolved. Search queries may broaden for discovery; check the retrieved evidence against the original claim. If the task or claim is intentionally revised, record the revision and assess the revised claim separately.
+
 ## Inspect and classify sources
 
 Prefer a source capable of supporting the particular claim:
