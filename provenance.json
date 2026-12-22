@@ -513,25 +513,25 @@
       "SKILL.md": "59ab177d76bdaf54b79a00453838591d3d515352de654bf86a4ebeba48b1fd61",
       "agents/openai.yaml": "209b4c11b6d999f21261b85a8ac73fee3cc5471bb65e897bdb55c01ded4137c1",
       "assets/evidence-template.md": "60f97e89f844bf982fdbabe7900cbe7de22bf2e4664b649ba6d716fe1508a139",
-      "evals/cases.md": "4ec78b6deaf2e01941d614cb4ca514ee53d629e4c84a017aa9ed3f52006f5471",
-      "origin.json": "2ac7ab140c5849c971566103aaca364cc8355debf85717304c7d0dfa2c5aed87",
+      "evals/cases.md": "683ad47dd55b917df724e3847e299c9d24c5600002125b4a4dcc7a1b6f2c2229",
+      "origin.json": "8ed817948cc8601395232b8797824ef0ec1500be593e5119482eb1e384c36245",
       "references/build-and-install.md": "d165d00b69534ac586734c109117e5bcbbab8254cd04386f346aa38a048d172e",
-      "references/method-evidence.md": "e548d373ea20fdca21da91153119eae541baa3fcef58a9195d7ece46995f2d5a",
-      "references/research-method.md": "3ed64f38fe513a386ea08a54a23ef94ac71d4820a23a7ff0fef723f502902e65"
+      "references/method-evidence.md": "7e46d07b4fb04fc82fe9fcdd3562bed9b5b52413d6e2f6dfb4f74ff1c4030f1f",
+      "references/research-method.md": "b71ff583f67be3e0868132447abdcd8431a9b4dacfb94bf672365da6a8a2999a"
     },
     "source_name": "research-to-skill",
     "source_sha256": {
-      "SKILL.md": "5f37472a62936f5dc1fa2aaeffa1d98df4f5be1e4c6033449b34447617d03681",
+      "SKILL.md": "59ab177d76bdaf54b79a00453838591d3d515352de654bf86a4ebeba48b1fd61",
       "agents/openai.yaml": "209b4c11b6d999f21261b85a8ac73fee3cc5471bb65e897bdb55c01ded4137c1",
       "assets/evidence-template.md": "60f97e89f844bf982fdbabe7900cbe7de22bf2e4664b649ba6d716fe1508a139",
-      "evals/cases.md": "040fa3a88b3a0fab9108913fb751b7182312ef9534285c88e0bbf0e2111b731e",
-      "origin.json": "2ac7ab140c5849c971566103aaca364cc8355debf85717304c7d0dfa2c5aed87",
-      "references/build-and-install.md": "85241e2ce388d04decd65cbba2d90b74f01d642d77d36ecd993938568d071fa3",
-      "references/method-evidence.md": "4e78f95c0d2440083d1278ec65962cd32be9899be95c79d707e27e7a8fd0e5d4",
-      "references/research-method.md": "3ed64f38fe513a386ea08a54a23ef94ac71d4820a23a7ff0fef723f502902e65"
+      "evals/cases.md": "683ad47dd55b917df724e3847e299c9d24c5600002125b4a4dcc7a1b6f2c2229",
+      "origin.json": "8ed817948cc8601395232b8797824ef0ec1500be593e5119482eb1e384c36245",
+      "references/build-and-install.md": "d165d00b69534ac586734c109117e5bcbbab8254cd04386f346aa38a048d172e",
+      "references/method-evidence.md": "7e46d07b4fb04fc82fe9fcdd3562bed9b5b52413d6e2f6dfb4f74ff1c4030f1f",
+      "references/research-method.md": "b71ff583f67be3e0868132447abdcd8431a9b4dacfb94bf672365da6a8a2999a"
     },
     "title": "Research to Skill",
-    "transformation": "Public identifier replacement and entrypoint heading; no rule changes. Added source reuse and final evidence checks."
+    "transformation": "Public identifier replacement and entrypoint heading; no rule changes."
   },
   "stateful-evidence-reasoning": {
     "published_sha256": {
